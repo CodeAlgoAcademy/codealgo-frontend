@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
-import { SALE } from "constants/promo";
+import { SALE, saleIsOn } from "constants/promo";
 
 // Sale strip above the navbar on the public pages. "Claim offer" goes to the
 // signup page set in constants/promo.ts.
@@ -13,7 +13,7 @@ const SaleBanner = () => {
    // browser: the banner disappears on its own once the sale is over.
    const [over, setOver] = useState(false);
    useEffect(() => {
-      setOver(Date.now() > Date.parse(SALE.endsAt));
+      setOver(!saleIsOn());
    }, []);
 
    if (over) return null;
