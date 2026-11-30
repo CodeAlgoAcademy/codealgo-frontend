@@ -7,6 +7,7 @@ import { loadStripe, StripeElementsOptions } from "@stripe/stripe-js";
 import http from "../../axios.config";
 import { IPlan, PlanPrice } from "types/interfaces/pricing.interface";
 import { checkCoupon } from "utils/coupon";
+import { SALE, saleIsOn } from "constants/promo";
 import {
    QuickSignupState,
    getQuickSignup,
@@ -86,13 +87,30 @@ export default function JoinPage() {
    useEffect(() => {
       if (!router.isReady) return;
       const fromUrl = typeof router.query.code === "string" ? router.query.code : "";
-      const code = (fromUrl || region?.code || DEFAULT_CODE).trim().toUpperCase();
-      setRequestedCode(code);
-      checkCoupon(code).then((res) => {
-         if (res.ok && res.data.discount?.type === "percentage") {
-            setDiscount({ code: res.data.code || code, percent: Number(res.data.discount.value) });
-         }
-      });
+      const usual = (region?.code || DEFAULT_CODE).trim().toUpperCase();
+      // While a site-wide sale is running (constants/promo.ts) its code replaces
+      // the page's usual one, so the ad pages match the banner. ?code= still wins.
+      const code = (fromUrl || (saleIsOn() ? SALE.code : usual)).trim().toUpperCase();
+      let cancelled = false;
+
+      const use = (wanted: string, fallback?: string) => {
+         setRequestedCode(wanted);
+         checkCoupon(wanted).then((res) => {
+            if (cancelled) return;
+            if (res.ok && res.data.discount?.type === "percentage") {
+               setDiscount({ code: res.data.code || wanted, percent: Number(res.data.discount.value) });
+            } else if (!res.ok && res.reason === "invalid" && fallback && fallback !== wanted) {
+               // The sale code is not set up (or has been switched off): keep the
+               // usual discount, and do not send checkout a code it will reject.
+               use(fallback);
+            }
+         });
+      };
+      use(code, fromUrl ? undefined : usual);
+
+      return () => {
+         cancelled = true;
+      };
    }, [router.isReady, router.query.code, region?.code]);
 
    const plan = useMemo(() => {
