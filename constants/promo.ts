@@ -12,7 +12,7 @@
 // date. To run another sale, change the values here and the banner text
 // (saleBannerText) in locales/*/home.json.
 export const SALE = {
-   code: "CYBER50",
+   code: "HOLIDAY",
    percentOff: 50,
    // Where "Claim offer" goes: the one-page signup built for the ad campaign.
    claimUrl: "/join/midwest",
