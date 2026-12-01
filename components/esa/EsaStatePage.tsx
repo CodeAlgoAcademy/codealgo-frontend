@@ -167,7 +167,7 @@ const EsaStatePage = ({ state }: { state: EsaState }) => {
                         See how to pay
                      </a>
                   </div>
-                  <p className="mt-6 font-semibold text-mainBlack/70">41,928+ coding problems solved by CodeAlgo students</p>
+                  <p className="mt-6 font-semibold text-mainBlack/70">56,000+ Coding problems solved by students on the CodeAlgo platform to date.</p>
                </div>
 
                <div className="esa-blob">
@@ -215,46 +215,116 @@ const EsaStatePage = ({ state }: { state: EsaState }) => {
          {/* 3. How to pay */}
          <section id="how-to-pay" className="esa-section">
             <div className="esa-wrap">
-               <p className="esa-eyebrow mx-auto">
-                  <SpriteIcon name="wallet" className="h-5 w-5" />
-                  Pay through ClassWallet
-               </p>
-               <h2 className="esa-h2">How to pay with your {state.acronym} funds</h2>
-               <p className="esa-lead">Three steps, and no money out of your own pocket.</p>
-
-               <ol className="mt-12 grid gap-6 md:grid-cols-3">
-                  <li className="esa-step">
-                     <h3>Log in to ClassWallet</h3>
-                     <p>Sign in to ClassWallet from your {state.fundName} account.</p>
-                  </li>
-                  <li className="esa-step">
-                     <h3>Find CodeAlgo Academy</h3>
-                     <p>
-                        Find {state.listingName} under {state.classWalletOption || "[Pay Vendor / Direct Pay / Marketplace]"}
+               {state.paymentWays ? (
+                  <>
+                     <p className="esa-eyebrow mx-auto">
+                        <SpriteIcon name="wallet" className="h-5 w-5" />
+                        {state.state} {state.acronym} families
                      </p>
-                  </li>
-                  <li className="esa-step">
-                     <h3>Submit the payment</h3>
-                     <p>Once it is approved, we email your child&apos;s login the same day.</p>
-                  </li>
-               </ol>
+                     <h2 className="esa-h2">
+                        {state.paymentWaysHeading || `How to pay with your ${state.acronym} funds`}
+                     </h2>
 
-               {ESA_CARD_PAYMENTS !== false && (
-                  <div className="esa-note">
-                     <h3 className="font-tiltWarp text-2xl">
-                        Prefer to pay by card? {ESA_CARD_PAYMENTS === null && <Pending what="card payments" />}
-                     </h3>
-                     <p className="mt-2 text-lg text-mainBlack/80">
-                        Pay by card and we&apos;ll email an itemized invoice and receipt to upload in ClassWallet for reimbursement. It
-                        lists our vendor name, address and contact, a unique invoice number and date, your student&apos;s full name, and
-                        each item with its dates and cost.
+                     <div className="mt-12 grid items-start gap-6 md:grid-cols-3">
+                        {state.paymentWays.map((way) => (
+                           <details key={way.title} className="esa-way">
+                              <summary>
+                                 <span className="esa-way-title">{way.title}</span>
+                                 <SpriteIcon name="chevron-right" className="esa-way-chevron" />
+                              </summary>
+                              <div className="esa-way-body">
+                                 <ol className="esa-way-steps">
+                                    {way.steps.map((step, index) => (
+                                       <li key={index}>
+                                          <span className="esa-way-num">{index + 1}</span>
+                                          <span>{step}</span>
+                                       </li>
+                                    ))}
+                                 </ol>
+                                 {way.ctaHref && way.ctaLabel && (
+                                    <div className="mt-6">
+                                       {way.external ? (
+                                          <a
+                                             href={way.ctaHref}
+                                             target="_blank"
+                                             rel="noopener noreferrer"
+                                             className="esa-btn w-full justify-center text-sm md:text-base"
+                                          >
+                                             {way.ctaLabel}
+                                             <SpriteIcon name="arrow-right" className="h-4 w-4" />
+                                          </a>
+                                       ) : (
+                                          <Link href={way.ctaHref}>
+                                             <a className="esa-btn w-full justify-center text-sm md:text-base">
+                                                {way.ctaLabel}
+                                                <SpriteIcon name="arrow-right" className="h-4 w-4" />
+                                             </a>
+                                          </Link>
+                                       )}
+                                    </div>
+                                 )}
+                              </div>
+                           </details>
+                        ))}
+                     </div>
+                  </>
+               ) : (
+                  <>
+                     <p className="esa-eyebrow mx-auto">
+                        <SpriteIcon name="wallet" className="h-5 w-5" />
+                        Pay through ClassWallet
                      </p>
-                  </div>
+                     <h2 className="esa-h2">How to pay with your {state.acronym} funds</h2>
+                     <p className="esa-lead">Three steps, and no money out of your own pocket.</p>
+
+                     <ol className="mt-12 grid gap-6 md:grid-cols-3">
+                        <li className="esa-step">
+                           <h3>Log in to ClassWallet</h3>
+                           <p>Sign in to ClassWallet from your {state.fundName} account.</p>
+                        </li>
+                        <li className="esa-step">
+                           <h3>Find CodeAlgo Academy</h3>
+                           <p>
+                              Find {state.listingName} under {state.classWalletOption || "[Pay Vendor / Direct Pay / Marketplace]"}
+                           </p>
+                        </li>
+                        <li className="esa-step">
+                           <h3>Submit the payment</h3>
+                           <p>Once it is approved, we email your child&apos;s login the same day.</p>
+                        </li>
+                     </ol>
+
+                     {ESA_CARD_PAYMENTS !== false && (
+                        <div className="esa-note">
+                           <h3 className="font-tiltWarp text-2xl">
+                              Prefer to pay by card? {ESA_CARD_PAYMENTS === null && <Pending what="card payments" />}
+                           </h3>
+                           <p className="mt-2 text-lg text-mainBlack/80">
+                              Pay by card and we&apos;ll email an itemized invoice and receipt to upload in ClassWallet for reimbursement. It
+                              lists our vendor name, address and contact, a unique invoice number and date, your student&apos;s full name, and
+                              each item with its dates and cost.
+                           </p>
+                        </div>
+                     )}
+                  </>
                )}
 
                <div className="mt-12 flex flex-col items-center gap-5 text-center">
                   <p className="text-xl font-bold">Need help? We&apos;ll walk you through it on a 5-minute call.</p>
-                  <CallButton />
+                  <div className="flex flex-wrap items-center justify-center gap-4">
+                     <CallButton />
+                     {state.classWalletUrl && (
+                        <a
+                           href={state.classWalletUrl}
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           className="esa-btn esa-btn-outline"
+                        >
+                           <SpriteIcon name="wallet" className="h-5 w-5" />
+                           Open {state.fundName} ClassWallet
+                        </a>
+                     )}
+                  </div>
                </div>
             </div>
          </section>
