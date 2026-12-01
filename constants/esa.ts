@@ -45,6 +45,15 @@ export interface EsaPlan {
 // is listed in ClassWallet once that is confirmed.
 export const ESA_PLANS: EsaPlan[] = [{ name: "Annual plan", yearly: "$195", monthly: "$16.25" }];
 
+export interface EsaPaymentWay {
+   title: string;
+   steps: string[];
+   ctaLabel?: string;
+   ctaHref?: string;
+   /** True when ctaHref points outside codealgoacademy.com (opens in a new tab). */
+   external?: boolean;
+}
+
 export interface EsaState {
    /** URL part: /esa/<slug> */
    slug: string;
@@ -59,6 +68,12 @@ export interface EsaState {
    classWalletOption: string;
    /** The exact vendor name families search for in ClassWallet. */
    listingName: string;
+   /** Direct link to this state's ClassWallet portal for parents, if available. */
+   classWalletUrl?: string;
+   /** Optional custom heading for the "How to pay" section when paymentWays is set. */
+   paymentWaysHeading?: string;
+   /** Optional expandable payment method cards shown in place of the default 3-step list. */
+   paymentWays?: EsaPaymentWay[];
    plans?: EsaPlan[];
 }
 
@@ -71,6 +86,42 @@ export const ESA_STATES: EsaState[] = [
       acronym: "ESA",
       classWalletOption: PENDING,
       listingName: "CodeAlgo Academy",
+      classWalletUrl: "https://classwallet.com/arizona-esa/",
+      paymentWaysHeading: "Three easy ways to pay with ESA funds",
+      paymentWays: [
+         {
+            title: "Pay with your ESA debit card",
+            steps: [
+               "Choose your child's CodeAlgo Academy plan on our pricing page and head to checkout.",
+               "Enter your Arizona ESA prepaid debit card just like a regular debit card.",
+               "Save your emailed itemized receipt in case you need to upload documentation in your Arizona ESA ClassWallet account.",
+            ],
+            ctaLabel: "View plans & sign up",
+            ctaHref: "/pricing",
+         },
+         {
+            title: "Pay out of pocket, get reimbursed",
+            steps: [
+               "Sign up and pay for your child's CodeAlgo plan with your personal credit or debit card.",
+               "We email an itemized invoice and receipt listing our vendor name, address and contact, a unique invoice number and date, your student's full name, and each item with its dates and cost.",
+               "Log in to your Arizona ESA ClassWallet account and upload the receipt to request reimbursement.",
+            ],
+            ctaLabel: "Open Arizona ESA ClassWallet",
+            ctaHref: "https://classwallet.com/arizona-esa/",
+            external: true,
+         },
+         {
+            title: "Pay through the ClassWallet platform",
+            steps: [
+               "Open the Arizona ESA ClassWallet portal and sign in to your family account.",
+               "Find CodeAlgo Academy in ClassWallet and submit payment directly from your ESA funds — no money out of your own pocket.",
+               "Once your payment is approved, we email your child's login the same day.",
+            ],
+            ctaLabel: "Go to Arizona ESA ClassWallet",
+            ctaHref: "https://classwallet.com/arizona-esa/",
+            external: true,
+         },
+      ],
    },
    {
       slug: "arkansas",

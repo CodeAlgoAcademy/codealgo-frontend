@@ -1285,6 +1285,40 @@ a {
    .esa-note {
       @apply mx-auto mt-8 max-w-3xl rounded-3xl border-[3px] border-dashed border-mainBlack/60 bg-white/70 p-7;
    }
+   /* Expandable payment option cards (e.g. Arizona's three ways to pay). */
+   .esa-way {
+      @apply rounded-3xl border-[3px] border-mainBlack bg-white transition hover:shadow-[5px_5px_0_0_#191919];
+   }
+   .esa-way[open] {
+      @apply shadow-[5px_5px_0_0_#191919];
+   }
+   .esa-way summary {
+      @apply flex min-h-[175px] cursor-pointer list-none flex-col items-center justify-center gap-4 px-7 py-8 text-center;
+   }
+   .esa-way summary::-webkit-details-marker {
+      display: none;
+   }
+   .esa-way-title {
+      @apply font-tiltWarp text-2xl leading-snug text-mainBlack;
+   }
+   .esa-way-chevron {
+      @apply h-5 w-5 rotate-90 text-mainBlack/80 transition-transform duration-200;
+   }
+   .esa-way[open] .esa-way-chevron {
+      @apply -rotate-90;
+   }
+   .esa-way-body {
+      @apply border-t-2 border-mainBlack/10 px-7 pb-7 pt-5 text-left;
+   }
+   .esa-way-steps {
+      @apply space-y-3 text-base leading-relaxed text-mainBlack/80;
+   }
+   .esa-way-steps li {
+      @apply flex gap-3;
+   }
+   .esa-way-num {
+      @apply mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full border-2 border-mainBlack bg-mainOrange font-tiltWarp text-xs text-mainBlack;
+   }
    /* "What your child learns": text on top, illustration in an outlined box. */
    .esa-learn {
       @apply flex flex-col text-center;
