@@ -1,3 +1,5 @@
+import { ESA_LINKS_VISIBLE } from "constants/esa";
+
 export interface NavbarLink {
    name: string;
    subMenu?: boolean;
@@ -48,4 +50,6 @@ export const links: NavbarLink[] = [
       name: "pricing",
       route: "/pricing",
    },
+   // Shown once the ESA pages are ready for the public, see constants/esa.ts.
+   ...(ESA_LINKS_VISIBLE ? [{ name: "payWithEsa", route: "/esa" }] : []),
 ];

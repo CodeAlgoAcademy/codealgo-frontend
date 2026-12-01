@@ -1,4 +1,6 @@
 import OptimizedImage from "@/components/UI/OptimizedImage";
+import Link from "next/link";
+import { ESA_LINKS_VISIBLE } from "constants/esa";
 import React from "react";
 import { useRouter } from "next/router";
 import { useTranslation } from "react-i18next";
@@ -47,6 +49,11 @@ const Hero = () => {
                      >
                         {t("parentsExplorePlans")}
                      </button>
+                     {ESA_LINKS_VISIBLE && (
+                        <Link href="/esa">
+                           <a className="text-center text-base font-semibold text-mainColor underline">{t("heroEsaLink")}</a>
+                        </Link>
+                     )}
                   </div>
                </div>
 

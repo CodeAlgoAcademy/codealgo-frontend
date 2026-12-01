@@ -1,4 +1,5 @@
 import { GetServerSideProps } from "next";
+import { ESA_LIVE, ESA_STATES } from "constants/esa";
 import { posts } from "public/blog.data";
 import { articles } from "public/data";
 
@@ -32,6 +33,8 @@ const staticPaths = [
 export const getServerSideProps: GetServerSideProps = async ({ res }) => {
    const paths = [
       ...staticPaths,
+      // The ESA pages join the sitemap when they go public, see constants/esa.ts.
+      ...(ESA_LIVE ? ["/esa", ...ESA_STATES.map((state) => `/esa/${state.slug}`)] : []),
       ...articles.map((article) => `/press${article.detailPage}`),
       ...posts.filter((post) => post.detailPage).map((post) => `/blog${post.detailPage}`),
    ];
