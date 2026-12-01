@@ -1189,3 +1189,167 @@ a {
       @apply rounded-full border-2 border-white px-5 py-1.5 text-sm font-bold uppercase tracking-wide transition-colors hover:bg-white hover:text-mainRed md:text-lg;
    }
 }
+
+/* "Pay with ESA" pages (pages/esa, components/esa/EsaStatePage.tsx).
+   CodeAlgo's own colours throughout (the main* colours in tailwind.config.js),
+   with thick dark outlines and a hard offset shadow on cards and buttons. */
+@layer components {
+   .esa-page {
+      @apply bg-[#F5FAFF] font-workSans text-mainBlack;
+   }
+   .esa-wrap {
+      @apply mx-auto w-full max-w-6xl px-6;
+   }
+   .esa-hero {
+      @apply overflow-hidden py-14 md:py-20;
+   }
+   .esa-section {
+      @apply py-16 md:py-24;
+   }
+   .esa-eyebrow {
+      @apply mb-5 flex w-fit items-center gap-2 rounded-full bg-mainColor/10 px-4 py-1.5 text-base font-bold text-mainColor;
+   }
+   .esa-card-icon {
+      @apply flex h-14 w-14 items-center justify-center rounded-2xl border-2 border-mainBlack bg-mainColor;
+   }
+   .esa-h1 {
+      @apply font-tiltWarp text-4xl leading-[1.05] md:text-6xl;
+   }
+   .esa-h2 {
+      @apply text-center font-tiltWarp text-3xl leading-tight text-mainBlack md:text-5xl;
+   }
+   .esa-lead {
+      @apply mx-auto mt-4 max-w-2xl text-center text-lg text-mainBlack/80 md:text-xl;
+   }
+   .esa-pill {
+      @apply mx-auto mb-5 block w-fit rounded-xl border-2 border-mainBlack bg-white px-5 py-2 text-base font-bold text-mainBlack;
+   }
+   .esa-btn {
+      @apply inline-flex items-center gap-2 rounded-2xl border-2 border-mainBlack bg-mainRed px-6 py-3.5 text-base font-bold text-white shadow-[4px_4px_0_0_#191919] transition hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0_0_#191919] md:text-lg;
+   }
+   .esa-btn-outline {
+      @apply bg-white text-mainBlack;
+   }
+   .esa-btn-light {
+      @apply bg-white text-mainBlack;
+   }
+   /* Hero media: a colour blob with the phone video and two characters on it. */
+   .esa-blob {
+      @apply relative mx-auto flex w-full max-w-[520px] items-center justify-center rounded-[3.5rem] px-6 py-10;
+      background: linear-gradient(135deg, #2073fa 0%, #412281 60%, #ff88af 100%);
+   }
+   .esa-phone {
+      @apply relative z-10 aspect-[9/16] w-full max-w-[250px] rounded-[2rem] border-[10px] border-mainBlack bg-mainBlack object-cover shadow-2xl;
+   }
+   .esa-float {
+      @apply absolute z-20 hidden drop-shadow-lg sm:block;
+   }
+   /* Strip under the hero. */
+   .esa-strip {
+      @apply bg-mainBlack py-6 text-white;
+   }
+   .esa-seal {
+      @apply flex items-center gap-3 rounded-full border-2 border-mainBlack bg-white py-2 pl-2 pr-6 text-left text-mainBlack shadow-[3px_3px_0_0_#F59E0B];
+   }
+   .esa-seal-icon {
+      @apply flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-mainColor text-white;
+   }
+   .esa-seal strong {
+      @apply block text-lg font-bold leading-tight;
+   }
+   .esa-seal small {
+      @apply block text-xs font-bold uppercase tracking-wide text-mainColor;
+   }
+   .esa-trust {
+      @apply flex items-center gap-2 text-lg font-bold;
+   }
+   /* Outlined cards. */
+   .esa-card {
+      @apply block rounded-3xl border-[3px] border-mainBlack bg-white p-7 transition hover:-translate-y-1 hover:shadow-[6px_6px_0_0_#191919];
+   }
+   /* Numbered steps: the number comes from a CSS counter on the list. */
+   ol > .esa-step {
+      counter-increment: esa-step;
+      @apply rounded-3xl border-[3px] border-mainBlack bg-white p-7 text-center;
+   }
+   ol > .esa-step::before {
+      content: counter(esa-step);
+      @apply mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full border-2 border-mainBlack bg-mainOrange font-tiltWarp text-2xl;
+   }
+   .esa-step h3 {
+      @apply font-tiltWarp text-2xl;
+   }
+   .esa-step p {
+      @apply mt-3 text-lg text-mainBlack/80;
+   }
+   .esa-note {
+      @apply mx-auto mt-8 max-w-3xl rounded-3xl border-[3px] border-dashed border-mainBlack/60 bg-white/70 p-7;
+   }
+   /* "What your child learns": text on top, illustration in an outlined box. */
+   .esa-learn {
+      @apply flex flex-col text-center;
+   }
+   .esa-learn h3 {
+      @apply font-tiltWarp text-2xl md:text-3xl;
+   }
+   .esa-learn-art {
+      @apply mt-6 flex h-56 items-center justify-center rounded-3xl border-[3px] border-mainBlack bg-white p-6;
+   }
+   .esa-learn-art img {
+      @apply max-h-full w-auto object-contain;
+   }
+   /* Yellow band with slightly tilted video cards. */
+   .esa-videos {
+      @apply bg-mainOrange;
+   }
+   .esa-clip {
+      @apply aspect-[9/16] w-full rounded-3xl border-[3px] border-mainBlack bg-black object-cover;
+   }
+   .esa-videos figure:nth-child(odd) .esa-clip {
+      @apply -rotate-2;
+   }
+   .esa-videos figure:nth-child(even) .esa-clip {
+      @apply rotate-2;
+   }
+   /* Dark band, the same look as the charter-schools section on the homepage:
+      black, with a slanted panel of the brand blue on the left. */
+   .esa-dark {
+      @apply relative overflow-hidden bg-black py-20 text-white md:py-28;
+   }
+   .esa-dark::before {
+      content: "";
+      clip-path: polygon(0 0, 100% 0, 72% 100%, 0 100%);
+      @apply pointer-events-none absolute -left-24 top-0 h-full w-72 bg-mainColor/20 lg:w-96;
+   }
+   .esa-dark > * {
+      @apply relative;
+   }
+   .esa-plan {
+      @apply w-full max-w-sm rounded-3xl border-[3px] border-mainBlack bg-white p-8 text-center text-mainBlack shadow-[6px_6px_0_0_#191919];
+   }
+   .esa-faq details {
+      @apply mb-4 rounded-2xl border-[3px] border-mainBlack bg-white px-6 py-4;
+   }
+   .esa-faq summary {
+      @apply flex cursor-pointer list-none items-center justify-between gap-4 text-lg font-bold;
+   }
+   .esa-faq summary::-webkit-details-marker {
+      display: none;
+   }
+   .esa-faq summary::after {
+      content: "+";
+      @apply flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-mainRed text-xl font-bold leading-none text-white;
+   }
+   .esa-faq details[open] summary::after {
+      content: "\2212";
+   }
+   .esa-faq details p {
+      @apply mt-3 text-lg leading-relaxed text-mainBlack/80;
+   }
+   .esa-closing {
+      @apply mx-auto mb-16 max-w-[1400px] rounded-[3rem] border-[3px] border-mainBlack bg-mainRed px-6 py-16 text-center text-white md:py-20;
+   }
+   .esa-pending {
+      @apply rounded bg-yellow-200 px-1 text-sm font-semibold text-yellow-900;
+   }
+}

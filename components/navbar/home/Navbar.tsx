@@ -31,7 +31,7 @@ const Navbar = () => {
          <SaleBanner />
          <nav className="sticky top-0 left-0 z-[1001] bg-mainBlack px-6 py-4 font-workSans" ref={navbarRef}>
         <div className="mx-auto flex items-center justify-between">
-          <ul className="flex items-center gap-6">
+          <ul className="flex items-center gap-4 2xl:gap-6">
             <Link href={"/"}>
               <img
                 src={"/assets/landing/logo_white.png"}
@@ -41,7 +41,7 @@ const Navbar = () => {
               />
             </Link>
 
-            <div className="flex items-center gap-4 xl:gap-6 max-lg:hidden">
+            <div className="flex items-center gap-3 2xl:gap-6 max-xl:hidden">
               {links.map((link, index) => {
                 return (
                   <Fragment key={index}>
@@ -104,7 +104,7 @@ const Navbar = () => {
             </AnimatePresence>
           </ul>
 
-          <div className="flex items-center gap-2 xl:gap-4 max-lg:hidden">
+          <div className="flex items-center gap-2 2xl:gap-4 max-xl:hidden">
             <LanguageSwitcher variant="navbar" />
             <button type="button" onClick={() => push("/login")} className="nav-btn nav-btn-filled">
               <span className="no-contrast-adjust">{t("login")}</span>
@@ -120,7 +120,7 @@ const Navbar = () => {
           </div>
           <SpriteIcon
             name="menu"
-            className="text-white lg:hidden"
+            className="text-white xl:hidden"
             size={28}
             onClick={() => setShowMobileNav(true)}
           />
