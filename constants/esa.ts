@@ -9,7 +9,7 @@
 // are kept out of Google, the sitemap, the navbar and the homepage, so a
 // placeholder can never reach a parent by accident. Flip it to true once every
 // PENDING below has a real value.
-export const ESA_LIVE = false;
+export const ESA_LIVE = true;
 
 // Whether the "Pay with ESA" link in the navbar and the link under the homepage
 // buttons are shown. Always on when running the site locally (npm run dev), so
