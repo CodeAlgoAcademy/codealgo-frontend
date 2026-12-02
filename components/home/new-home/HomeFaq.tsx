@@ -1,4 +1,5 @@
 import React from "react";
+import Head from "next/head";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { faqSections } from "constants/faq";
@@ -25,8 +26,24 @@ const HomeFaq = () => {
       },
    ];
 
+   // Same questions as the markup below, so Google can show them as FAQ results.
+   const faqJsonLd = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: groups.flatMap((group) =>
+         group.items.map((item) => ({
+            "@type": "Question",
+            name: item.question,
+            acceptedAnswer: { "@type": "Answer", text: item.answer },
+         })),
+      ),
+   };
+
    return (
       <section className="home-faq">
+         <Head>
+            <script key="home-faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+         </Head>
          <h2>{t("homeFaqHeading")}</h2>
          <p>{t("homeFaqIntro")}</p>
          <div>

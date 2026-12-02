@@ -4,7 +4,7 @@ import { cn } from "utils";
 // Browsers keep the sprite file cached. Raise this whenever icons are added
 // (after running scripts/build-icon-sprite.js) so returning visitors fetch the
 // new file instead of showing blank spots where the new icons should be.
-const SPRITE_VERSION = 3;
+const SPRITE_VERSION = 4;
 
 interface SpriteIconProps extends Omit<SVGProps<SVGSVGElement>, "name"> {
    /** Symbol id in public/assets/icons.svg, see scripts/build-icon-sprite.js. */

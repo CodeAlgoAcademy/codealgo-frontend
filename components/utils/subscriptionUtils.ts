@@ -16,9 +16,10 @@ export const getActiveSubscriptionChildren = (billing_history: Subscription[] | 
   return activeSub.children.map(child => child.id);
 };
 
-// Free trial is paused for the holiday ads. Set NEXT_PUBLIC_FREE_TRIAL_ENABLED=true
-// (and FREE_TRIAL_ENABLED=True on the backend) to bring it back.
-export const FREE_TRIAL_ENABLED = process.env.NEXT_PUBLIC_FREE_TRIAL_ENABLED === "true";
+// New plans start with a 3 day free trial. Set NEXT_PUBLIC_FREE_TRIAL_ENABLED=false
+// (and FREE_TRIAL_ENABLED=False on the backend) to charge up front instead.
+// The length lives on the backend (FREE_TRIAL_DAYS), the copy says 3 days.
+export const FREE_TRIAL_ENABLED = process.env.NEXT_PUBLIC_FREE_TRIAL_ENABLED !== "false";
 
 // Mirrors get_subscription_eligibility on the backend: one free trial per account,
 // ever, so any past subscription that had a trial end date uses it up.

@@ -44,6 +44,72 @@ const INSTANCES = 3;
 /** Instance ids. Also what the keep-warm cron walks, so none of them is cold. */
 const INSTANCE_IDS = Array.from({ length: INSTANCES }, (_, i) => `web-${i}`);
 
+/**
+ * Grandranker hosts the blog on blog.codealgoacademy.com. Serving it under
+ * codealgoacademy.com/blog puts the posts on the main domain, so they count
+ * toward it in search instead of toward a separate subdomain.
+ */
+const BLOG_ORIGIN = "https://blog.codealgoacademy.com";
+const BLOG_PUBLIC = "https://codealgoacademy.com/blog";
+
+/** Older posts still built by Next in pages/blog. Everything else under /blog is Grandranker. */
+const LOCAL_BLOG_POSTS = new Set([
+  "/blog/How-coding-helps-kids",
+  "/blog/Python-vs-Scratch",
+  "/blog/2024-startups-to-watch",
+  "/blog/code-and-play",
+  "/blog/urgent-need-for-diversity-and-inclusion-in-coding",
+  "/blog/guidance-in-coding",
+]);
+
+/** Off topic posts that were taken down. Sent to the blog home instead of a 404. */
+const RETIRED_BLOG_POSTS = new Set(["/blog/vaccination-for-kids"]);
+
+const REWRITE_TYPES = /text\/html|xml|json|text\/plain|rss|atom/i;
+
+function isBlogPath(pathname: string): boolean {
+  return pathname === "/blog" || pathname.startsWith("/blog/");
+}
+
+async function proxyBlog(request: Request, url: URL): Promise<Response> {
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return new Response("method not allowed", { status: 405, headers: { allow: "GET, HEAD" } });
+  }
+
+  const upstream = new URL(url.pathname.slice("/blog".length) || "/", BLOG_ORIGIN);
+  upstream.search = url.search;
+
+  const res = await fetch(upstream.toString(), {
+    method: request.method,
+    headers: {
+      accept: request.headers.get("accept") ?? "*/*",
+      "accept-language": request.headers.get("accept-language") ?? "",
+      "user-agent": request.headers.get("user-agent") ?? "",
+    },
+    redirect: "manual",
+    cf: { cacheTtl: 300, cacheEverything: true },
+  });
+
+  const headers = new Headers(res.headers);
+  const location = headers.get("location");
+  if (location) headers.set("location", location.split(BLOG_ORIGIN).join(BLOG_PUBLIC));
+
+  // Every link Grandranker writes is absolute (canonical, og:url, sitemap,
+  // post links), so a plain string swap moves the whole blog over.
+  const type = headers.get("content-type") ?? "";
+  if (request.method === "HEAD" || !REWRITE_TYPES.test(type)) {
+    return new Response(res.body, { status: res.status, headers });
+  }
+
+  const body = (await res.text())
+    .split(BLOG_ORIGIN).join(BLOG_PUBLIC)
+    // JSON-LD sometimes escapes its slashes.
+    .split(BLOG_ORIGIN.replace(/\//g, "\\/")).join(BLOG_PUBLIC.replace(/\//g, "\\/"));
+  headers.delete("content-length");
+  headers.delete("content-encoding");
+  return new Response(body, { status: res.status, headers });
+}
+
 /** Whatever the installed @cloudflare/containers expects as its ctx argument. */
 type ContainerCtx = ConstructorParameters<typeof Container>[0];
 
@@ -111,6 +177,13 @@ export default {
     if (url.protocol === "http:" && PUBLIC_HOSTS.has(url.hostname)) {
       url.protocol = "https:";
       return Response.redirect(url.toString(), 301);
+    }
+
+    if (RETIRED_BLOG_POSTS.has(url.pathname)) {
+      return Response.redirect(`${url.origin}/blog`, 301);
+    }
+    if (isBlogPath(url.pathname) && !LOCAL_BLOG_POSTS.has(url.pathname)) {
+      return proxyBlog(request, url);
     }
 
     // Random rather than round robin: there is no shared counter to keep at

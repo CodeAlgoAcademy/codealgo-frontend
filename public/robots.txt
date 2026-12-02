@@ -1,8 +1,30 @@
-# Public marketing pages are open to every crawler, including AI search bots.
+# Public marketing pages are open to every crawler.
 # Dashboards and one-off account flows are kept out of the crawl.
+#
+# Cloudflare puts its managed block in front of this file. That block stops AI
+# training crawlers (GPTBot, ClaudeBot, Applebot-Extended, ...) and is kept on
+# purpose. The answer engines below are a different thing: they fetch a page
+# when a parent asks ChatGPT, Claude or Perplexity a question and link back to
+# it, so they are allowed. Our short summary for them is at /llms.txt.
 #
 # /teachers and /parents are prefix matches, so the public resource pages that
 # share the prefix are allowed back in. Crawlers use the longest matching rule.
+
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /teachers
+Disallow: /parents
+Disallow: /organizers
+Disallow: /payment
+Disallow: /r/
+Allow: /teachers-resources
+Allow: /parents-resources
 
 User-agent: *
 Allow: /

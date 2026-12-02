@@ -169,7 +169,7 @@ const Step1SelectPlan: React.FC<Step1Props> = ({ selectedPriceId, setSelectedPri
    interval="mo"
    trialText={
       showTrial
-         ? t("sevenDayFreeTrial")
+         ? t("threeDayFreeTrial")
          : undefined
    }
    billingText={t("billedYearly", {
@@ -193,7 +193,7 @@ const Step1SelectPlan: React.FC<Step1Props> = ({ selectedPriceId, setSelectedPri
                                  title={`${plan.name} ${t("monthly")}`}
                                  price={monthlyPrice.amount_in_cent / 100}
                                  interval="mo"
-                                 trialText={showTrial ? t("sevenDayFreeTrial") : undefined}
+                                 trialText={showTrial ? t("threeDayFreeTrial") : undefined}
                                  billingText={t("billedMonthly", { amount: monthlyPrice.amount_in_cent / 100 })}
                                  selected={selectedPriceId === monthlyPrice.id}
                                  disabled={isPlanChanging(monthlyPrice.id)}

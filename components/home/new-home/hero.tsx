@@ -9,8 +9,9 @@ const Hero = () => {
    const { push } = useRouter();
    const { t } = useTranslation("home");
 
-   const toSignUp = () => push("/signup");
-   const toPricing = () => push("/pricing");
+   // Parents and homeschool families first. Schools have their own page.
+   const toTrial = () => push("/signup/parent");
+   const toEducators = () => push("/for-educators");
 
    return (
       <header className="relative isolate overflow-hidden bg-white py-8 sm:py-3">
@@ -18,12 +19,14 @@ const Hero = () => {
             <div className="flex flex-col-reverse items-center gap-12 lg:flex-row lg:justify-center lg:gap-16">
                {/* Left Column: Text & Buttons */}
                <div className="w-full max-w-lg sm:py-14 lg:w-full">
-                  <h1 className="mb-5 text-3xl font-bold leading-[1.1] text-gray-900 sm:text-4xl md:text-5xl">{t("TheroTitle")}</h1>
-                  <h2 className="mb-4 text-2xl font-bold leading-[1.1] text-gray-900 sm:text-2xl md:text-2xl">{t("TheroTitle2")}</h2>
+                  <h1 className="mb-4 text-3xl font-bold leading-[1.1] text-gray-900 sm:text-4xl md:text-5xl">{t("TheroTitle")}</h1>
+                  <p className="mb-6 inline-flex items-center gap-2 rounded-full bg-[#eaf2ff] px-4 py-1.5 text-base font-semibold text-mainColor">
+                     {t("ThereDescription3")}
+                  </p>
+                  <h2 className="mb-4 text-xl font-bold leading-snug text-gray-900 md:text-2xl">{t("TheroTitle2")}</h2>
 
                   <p className="mb-2 text-lg text-gray-600">{t("TheroDescription")}</p>
                   <p className="mb-2 text-lg text-gray-600">{t("ThereDescription2")}</p>
-                  <p className="mb-2 text-lg text-gray-600">{t("ThereDescription3")}</p>
                   <p className="relative mb-8 inline-block text-lg text-gray-600">
                      {t("TheroFreeLine")}
                      <svg
@@ -38,16 +41,16 @@ const Hero = () => {
 
                   <div className="flex w-full max-w-sm flex-col gap-5">
                      <button
-                        onClick={toSignUp}
+                        onClick={toTrial}
                         className="w-full rounded-xl bg-mainOrange px-8 py-4 text-base font-bold text-[#0F3D5C] shadow-sm transition-opacity hover:opacity-90"
                      >
-                        {t("teachersSignUpFree")}
+                        {t("heroCtaTrial")}
                      </button>
                      <button
-                        onClick={toPricing}
+                        onClick={toEducators}
                         className="w-full rounded-xl border border-mainRed bg-[#f3dad9] px-8 py-4 text-base font-bold text-[#0F3D5C] transition-colors hover:bg-[#DCE9F3]"
                      >
-                        {t("parentsExplorePlans")}
+                        {t("heroCtaEducators")}
                      </button>
                      {ESA_LINKS_VISIBLE && (
                         <Link href="/esa">

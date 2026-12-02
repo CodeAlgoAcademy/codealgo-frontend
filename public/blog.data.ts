@@ -10,6 +10,5 @@ export const posts: Post[] = [
    { id: "startupsToWatch", image: "/assets/blog/2024-startups-to-watch.jpg", detailPage: "/2024-startups-to-watch" },
    { id: "codeAndPlay", image: "/assets/blog/codingfun.png", detailPage: "/code-and-play" },
    { id: "diversityInCoding", image: "/assets/blog/diversity-in-tech.png", detailPage: "/urgent-need-for-diversity-and-inclusion-in-coding" },
-   { id: "vaccinationForKids", image: "/assets/blog/cdc-TDoPeUSOD1c-unsplash.jpg", detailPage: "/vaccination-for-kids" },
    { id: "guidanceInCoding", image: "/assets/blog/nutrition.png", detailPage: "/guidance-in-coding" },
 ];

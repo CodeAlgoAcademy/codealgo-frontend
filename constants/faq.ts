@@ -77,7 +77,7 @@ export const faqSections: { title: string; items: { question: string; answer: st
             ? [
                  {
                     question: "Is there a free trial?",
-                    answer: "Yes, a free trial is available, allowing you to explore the platform and evaluate its suitability for your or your child's needs. This trial offers an excellent opportunity to experience CodeAlgo Academy before committing to a subscription.",
+                    answer: "Yes. New family plans start with a 3-day free trial, so your child can play and you can see how it fits before you pay. No credit card is required to start.",
                  },
               ]
             : []),

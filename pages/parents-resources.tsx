@@ -56,7 +56,7 @@ const ParentsResources = () => {
           <div className="flex flex-col items-center gap-12 lg:flex-row">
             <div className="lg:w-1/2">
               <h1 className="mb-4 text-3xl font-black text-gray-900 md:text-5xl">
-                Supporting your child's coding journey
+                Parent resources and how-to guides
               </h1>
               <p className="text-lg text-gray-600">
                 Empowering parents with the tools and knowledge to help their children succeed in tech.

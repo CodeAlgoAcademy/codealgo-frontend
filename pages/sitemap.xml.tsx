@@ -1,14 +1,14 @@
 import { GetServerSideProps } from "next";
 import { ESA_LIVE, ESA_STATES } from "constants/esa";
 import { posts } from "public/blog.data";
-import { articles } from "public/data";
 
 const SITE_URL = "https://codealgoacademy.com";
 
 // Public, indexable pages. Dashboards, payment, email verification and referral
-// links are left out on purpose and disallowed in public/robots.txt. Press and
-// blog entries come from the same lists the /press and /blog index pages render,
-// so a new article shows up here without touching this file.
+// links are left out on purpose and disallowed in public/robots.txt. The press
+// detail pages are noindex (see _app.tsx) so only /press itself is listed.
+// Blog posts come from two places: the few older posts still built in this repo,
+// and Grandranker's sitemap, which the Worker serves under /blog.
 const staticPaths = [
    "/",
    "/about",
@@ -30,14 +30,33 @@ const staticPaths = [
    "/login",
 ];
 
+const GRANDRANKER_SITEMAP = "https://blog.codealgoacademy.com/sitemap.xml";
+
+// Grandranker posts, rewritten to /blog/<slug>. A slow or broken blog must not
+// take the sitemap down with it, so any failure just leaves them out this time.
+async function grandrankerPaths(): Promise<string[]> {
+   const controller = new AbortController();
+   const timer = setTimeout(() => controller.abort(), 3000);
+   try {
+      const res = await fetch(GRANDRANKER_SITEMAP, { signal: controller.signal });
+      if (!res.ok) return [];
+      const xml = await res.text();
+      return Array.from(xml.matchAll(/<loc>\s*https?:\/\/blog\.codealgoacademy\.com(\/[^<\s]*)?\s*<\/loc>/g))
+         .map((m) => m[1] || "")
+         .filter((slug) => slug && slug !== "/")
+         .map((slug) => `/blog${slug}`);
+   } catch {
+      return [];
+   } finally {
+      clearTimeout(timer);
+   }
+}
+
 export const getServerSideProps: GetServerSideProps = async ({ res }) => {
-   const paths = [
-      ...staticPaths,
-      // The ESA pages join the sitemap when they go public, see constants/esa.ts.
-      ...(ESA_LIVE ? ["/esa", ...ESA_STATES.map((state) => `/esa/${state.slug}`)] : []),
-      ...articles.map((article) => `/press${article.detailPage}`),
-      ...posts.filter((post) => post.detailPage).map((post) => `/blog${post.detailPage}`),
-   ];
+   const localPosts = posts.filter((post) => post.detailPage).map((post) => `/blog${post.detailPage}`);
+   // The ESA pages join the sitemap when they go public, see constants/esa.ts.
+   const esaPaths = ESA_LIVE ? ["/esa", ...ESA_STATES.map((state) => `/esa/${state.slug}`)] : [];
+   const paths = Array.from(new Set([...staticPaths, ...esaPaths, ...localPosts, ...(await grandrankerPaths())]));
 
    const xml = [
       '<?xml version="1.0" encoding="UTF-8"?>',

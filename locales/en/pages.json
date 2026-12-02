@@ -17,7 +17,7 @@
   "pricingTitle": "Coding Classes Pricing for Kids | CodeAlgo Academy",
   "choosePlan": "Choose the plan that is right for you",
   "noPlan": "No Plan",
-  "sevenDayFreeTrial": "7-Day Free Trial",
+  "threeDayFreeTrial": "3-Day Free Trial",
   "save20Percent": "Save 50%",
   "save50Percent": "Save 50%",
   "tryForFree": "Try For Free",
@@ -44,7 +44,7 @@
   "monthlyPlanTitle": "{{planName}} Monthly Plan",
   "billedYearly": "${{amount}} Billed yearly",
   "billedMonthly": "${{amount}} Billed monthly",
-  "pricingDescription": "Affordable online coding classes for kids ages 6-18. Flexible monthly and annual plans. Start free today — no credit card required.",
+  "pricingDescription": "Online coding, math, and AI literacy for kids in grades K-8. Monthly and annual plans. Start a 3-day free trial, no credit card required.",
   "districtInquiryMailSubject": "District Bulk Purchase Inquiry - {{name}}",
   "districtInquiryMailBody": "District Bulk Purchase Request\n\nName: {{name}}\nEmail: {{email}}\nCategory: {{category}}\nSchool/District: {{institutionName}}\nNumber of Schools: {{studentCount}}\n\nDetails:\n{{message}}",
   "schoolInquiryMailSubject": "School Plan Request from {{name}}",
@@ -287,7 +287,7 @@
     }
   },
   "pricingIntroNoTrial": "CodeAlgo Academy teaches coding, math, and AI literacy through 3D games that kids want to keep playing. Families pay monthly or yearly and get the full game right away. Schools and districts get custom pricing based on the number of students and schools.",
-  "pricingIntro": "CodeAlgo Academy teaches coding, math, and AI literacy through 3D games that kids want to keep playing. Families can start with a 7-day free trial and then pay monthly or yearly. Schools and districts get custom pricing based on the number of students and schools.",
+  "pricingIntro": "CodeAlgo Academy teaches coding, math, and AI literacy through 3D games that kids want to keep playing. Families can start with a 3-day free trial and then pay monthly or yearly. Schools and districts get custom pricing based on the number of students and schools.",
   "pricingIncludes": {
     "heading": "What every family plan includes",
     "intro": "Monthly and annual plans give your child the same learning experience. The annual plan simply costs less over the year.",
@@ -328,7 +328,7 @@
       {
         "trial": true,
         "question": "Is there a free trial?",
-        "answer": "Yes. You can start with a free trial and explore CodeAlgo Academy before you choose a plan. No credit card is required to start."
+        "answer": "Yes. New family plans start with a 3-day free trial so you can explore CodeAlgo Academy before you pay. No credit card is required to start."
       },
       {
         "question": "Can I pay monthly or yearly?",

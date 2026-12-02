@@ -48,6 +48,7 @@ const icons = {
    facebook: bs.BsFacebook,
    instagram: bs.BsInstagram,
    x: bs.BsTwitterX,
+   tiktok: bs.BsTiktok,
    bag: bs.BsBagFill,
    "pin-map": bs.BsPinMapFill,
    menu: bi.BiMenu,
