@@ -18,8 +18,8 @@ export const SALE: {
    claimUrl: string;
    endsAt: string | null;
 } = {
-   code: "HOLIDAY",
-   percentOff: 50,
+   code: "HOLIDAY20",
+   percentOff: 20,
    // Where "Claim offer" goes: the one-page signup built for the ad campaign.
    claimUrl: "/join/midwest",
    // null keeps the banner and sale code active without auto-expiring.
