@@ -4,6 +4,7 @@ import Link from "next/link";
 import { AnimatePresence } from "framer-motion";
 import AccessibilityMenu from "./accessibility/menu";
 import { cn } from "utils";
+import SaleBanner from "@/components/home/new-home/SaleBanner";
 import SpriteIcon from "@/components/UI/SpriteIcon";
 import MobileNavbar from "./mobile-navbar";
 import { useRouter } from "next/router";
@@ -27,6 +28,7 @@ const Navbar = () => {
 
    return (
       <>
+         <SaleBanner />
          <nav className="sticky top-0 left-0 z-[1001] bg-mainBlack px-6 py-4 font-workSans" ref={navbarRef}>
         <div className="mx-auto flex items-center justify-between">
           <ul className="flex items-center gap-4 2xl:gap-6">
