@@ -86,7 +86,7 @@ const Footer = () => {
             },
             {
                title: t("blog"),
-               href: "http://blog.codealgoacademy.com/",
+               href: "/blog",
             },
             {
                title: t("contactUs"),
@@ -127,6 +127,7 @@ const Footer = () => {
                         target="_blank"
                         rel="noopener noreferrer"
                         className="social-link"
+                        aria-label={social.label}
                         key={index}
                      >
                         {social.icon}
@@ -144,11 +145,9 @@ const Footer = () => {
 };
 
 export const socials = [
-   { link: "https://www.youtube.com/@codealgoacademy6800", icon: <SpriteIcon name="youtube" /> },
-   { link: "https://linkedin.com/company/codealgo", icon: <SpriteIcon name="linkedin" /> },
-   { link: "https://facebook.com/stcodealgo", icon: <SpriteIcon name="facebook" /> },
-   { link: "https://instagram.com/stcodealgo", icon: <SpriteIcon name="instagram" /> },
-   { link: "https://twitter.com/stcodealgo", icon: <SpriteIcon name="x" /> },
+   { link: "https://www.tiktok.com/@codealgo", icon: <SpriteIcon name="tiktok" />, label: "TikTok" },
+   { link: "https://www.youtube.com/@codealgo_academy", icon: <SpriteIcon name="youtube" />, label: "YouTube" },
+   { link: "https://linkedin.com/company/codealgo", icon: <SpriteIcon name="linkedin" />, label: "LinkedIn" },
 ];
 
 export default Footer;

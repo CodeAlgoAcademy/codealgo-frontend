@@ -34,7 +34,7 @@ const ParentPlans: FC<ParentPlansProps> = ({ plans, t, onSelectPlan }) => {
                         price={Number(yearlyMonthlyEquivalent.toFixed(2))}
                         originalPrice={toDollars(monthlyPrice.amount_in_cent)}
                         interval="mo"
-                        trialText={FREE_TRIAL_ENABLED ? t("sevenDayFreeTrial") : undefined}
+                        trialText={FREE_TRIAL_ENABLED ? t("threeDayFreeTrial") : undefined}
                         billingText={t("billedYearly", {
                            amount: toDollars(yearlyPrice.amount_in_cent),
                         })}
@@ -50,7 +50,7 @@ const ParentPlans: FC<ParentPlansProps> = ({ plans, t, onSelectPlan }) => {
                         title={t("monthlyPlanTitle", { planName: plan.name })}
                         price={toDollars(monthlyPrice.amount_in_cent)}
                         interval="mo"
-                        trialText={FREE_TRIAL_ENABLED ? t("sevenDayFreeTrial") : undefined}
+                        trialText={FREE_TRIAL_ENABLED ? t("threeDayFreeTrial") : undefined}
                         billingText={t("billedMonthly", {
                            amount: toDollars(monthlyPrice.amount_in_cent),
                         })}

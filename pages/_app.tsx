@@ -106,9 +106,11 @@ function MyApp({ Component, pageProps }: AppProps) {
             <Head>
                <title>CodeAlgo Academy | Online Coding Classes for Kids</title>
                <meta name="viewport" content="width=device-width, initial-scale=1" />
-               <meta name="description" content="CodeAlgo Academy teaches kids ages 6-18 to code through fun, game-based lessons. Learn Python, algorithms & more." />
+               <meta name="description" content="CodeAlgo Academy teaches kids in grades K-8 coding, math, and AI literacy through 3D games. Start a 3-day free trial, no credit card required." />
                {pageUrl && <link key="hreflang-en" rel="alternate" hrefLang="en" href={pageUrl} />}
                {pageUrl && <link key="hreflang-default" rel="alternate" hrefLang="x-default" href={pageUrl} />}
+               {/* 20 thin press pages. Kept for people who follow a link, out of the index. */}
+               {path.startsWith("/press/") && <meta key="robots" name="robots" content="noindex, follow" />}
                <script
                   key="organization-schema"
                   type="application/ld+json"

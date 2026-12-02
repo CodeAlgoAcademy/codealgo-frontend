@@ -8,6 +8,7 @@ import { howToGuides, teacherResources } from "@/components/home/const";
 import Link from "next/link";
 import { SimpleAccordion } from "@/components/home/accordion";
 import { useTranslation } from "react-i18next";
+import CharterSchoolsSection from "@/components/home/new-home/CharterSchoolsSection";
 
 const TeachersResources = () => {
    const { t } = useTranslation("pages");
@@ -61,6 +62,8 @@ const TeachersResources = () => {
                </div>
             </div>
          </section>
+
+         <CharterSchoolsSection />
 
          {/* Getting Started Steps */}
          <section className="bg-white py-10 md:py-20">

@@ -18,7 +18,6 @@ import HomeFaq from "@/components/home/new-home/HomeFaq";
 import TeachersSection from "@/components/home/new-home/TeachersSection";
 import ParentsSection from "@/components/home/new-home/ParentsSection";
 import HowItWorks from "@/components/home/new-home/HowItWorks";
-import CharterSchoolsSection from "@/components/home/new-home/CharterSchoolsSection";
 
 const Home: NextPage = () => {
    const jsonLd = {
@@ -30,7 +29,7 @@ const Home: NextPage = () => {
          name: "CodeAlgo Academy",
          url: "https://codealgoacademy.com",
          description:
-            "CodeAlgo Academy teaches kids ages 5-14 coding through fun, game-based lessons, real projects, and interactive learning.",
+            "CodeAlgo Academy teaches kids in grades K-8 coding, math, and AI literacy through 3D games.",
          publisher: { "@id": ORGANIZATION_ID },
       },
    ],
@@ -42,7 +41,7 @@ const Home: NextPage = () => {
 
    <meta
       name="description"
-      content="CodeAlgo Academy teaches kids ages 5-14 to code through fun, game-based lessons. Build real projects, track progress, and learn Python & more. Try free today!"
+      content="CodeAlgo Academy teaches kids in grades K-8 coding, math, and AI literacy through 3D games. Start a 3-day free trial, no credit card required."
    />
 
    <link
@@ -70,7 +69,6 @@ const Home: NextPage = () => {
          <Navbar />
          {/* <WinterBanner /> */}
          <Hero />
-         <CharterSchoolsSection />
          <GetStarted />
          <ValuePropositions />
          {/* <WhatWeBuilt /> */}

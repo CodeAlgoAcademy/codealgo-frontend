@@ -1,14 +1,14 @@
 # CodeAlgo Academy
 
-> CodeAlgo Academy is a game-based coding platform for kids. Students learn block coding, Python, math, and AI literacy through quests and challenges in a 3D game world, while parents and teachers manage accounts, set screen time, and track progress.
+> CodeAlgo Academy is a game-based coding, math, and AI literacy platform for kids in grades K-8 (about ages 5 to 14). Students learn block coding, Python, math, and AI literacy through quests and challenges in a 3D game world, while parents and teachers manage accounts, set screen time, and track progress.
 
-CodeAlgo Academy is based in Kansas City, Missouri, and serves families, classroom teachers, and schools, including charter school networks. Lessons run in any modern web browser, including on school Chromebooks, and adapt to each student's level. The curriculum is aligned with state computer science standards (TEKS, CCSS, B.E.S.T.), and teachers can roster students with Clever or Google Classroom. Parents get a Parent Hub with parental permissions, daily screen time limits, and progress tracking. Monthly and annual plans are available, with a free trial.
+CodeAlgo Academy is based in Kansas City, Missouri. It is built mainly for parents and homeschool families who want screen time that builds math and thinking skills, and it is free for classroom teachers. Kids have solved more than 56,000 coding problems on it across 10 US states. It runs in any modern web browser, including on school Chromebooks, and on iOS and Android, and lessons adapt to each student's level. The curriculum is aligned with state computer science standards (TEKS, CCSS, B.E.S.T.), and teachers can roster students with Clever or Google Classroom. Parents get a Parent Hub with parental permissions, daily screen time limits, and progress tracking. Family plans are monthly or annual and start with a 3-day free trial, no credit card required. Schools and districts get custom pricing.
 
 ## For families
 
 - [For Parents](https://codealgoacademy.com/for-parents): How CodeAlgo works for families, the kids coding curriculum, and how parents track their child's progress.
 - [Parent Resources](https://codealgoacademy.com/parents-resources): Getting-started guide, online safety tips, managing screen time, tracking progress, and family coding activities.
-- [Pricing](https://codealgoacademy.com/pricing): Monthly and annual subscription plans and the free trial.
+- [Pricing](https://codealgoacademy.com/pricing): Monthly and annual family plans, the 3-day free trial, and school pricing.
 - [What's All This Coding About?](https://codealgoacademy.com/learn-more): A beginner's guide to coding, software engineering, and coding careers.
 
 ## For educators and schools
@@ -27,7 +27,9 @@ CodeAlgo Academy is based in Kansas City, Missouri, and serves families, classro
 
 ## Optional
 
-- [Blog](https://codealgoacademy.com/blog): Articles on kids coding education and learning to program.
+- [Blog](https://codealgoacademy.com/blog): Guides for parents and teachers on screen time, math games, STEM curriculum, and AI literacy for K-8.
+- [TikTok](https://www.tiktok.com/@codealgo): Short videos of the game and what kids build.
+- [YouTube](https://www.youtube.com/@codealgo_academy): Gameplay, walkthroughs, and how-to videos.
 - [Student Internships](https://codealgoacademy.com/student-internships): Coding internship opportunities for student developers.
 - [Sign Up](https://codealgoacademy.com/signup): Create a parent, teacher, or student account.
 - [Privacy Policy](https://codealgoacademy.com/privacy-policy): Privacy policy, terms of service, EULA, COPPA compliance, data privacy agreement, and parental consent.

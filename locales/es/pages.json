@@ -17,7 +17,7 @@
   "pricingTitle": "Precios de clases de programación para niños | CodeAlgo Academy",
   "choosePlan": "Elige el plan adecuado para ti",
   "noPlan": "Sin plan",
-  "sevenDayFreeTrial": "Prueba gratis de 7 días",
+  "threeDayFreeTrial": "Prueba gratis de 3 días",
   "save20Percent": "Ahorra 50%",
   "save50Percent": "Ahorra 50%",
   "tryForFree": "Pruébalo gratis",
@@ -44,7 +44,8 @@
   "monthlyPlanTitle": "Plan mensual {{planName}}",
   "billedYearly": "${{amount}} facturados al año",
   "billedMonthly": "${{amount}} facturados al mes",
-  "pricingDescription": "Clases de programación en línea accesibles para niños de 6 a 18 años. Planes mensuales y anuales flexibles. Empieza gratis hoy, sin tarjeta de crédito.",
+  "pricingDescription": "Programación, matemáticas e IA en línea para niños de kínder a 8.º grado. Planes mensuales y anuales. Empieza una prueba gratis de 3 días, sin tarjeta de crédito.",
+  "pricingIntro": "CodeAlgo Academy enseña programación, matemáticas y alfabetización en IA con juegos en 3D que los niños quieren seguir jugando. Las familias pueden empezar con una prueba gratis de 3 días y luego pagar mensual o anualmente. Las escuelas y los distritos reciben precios personalizados según la cantidad de estudiantes y escuelas.",
   "districtInquiryMailSubject": "Consulta de compra al por mayor para distritos - {{name}}",
   "districtInquiryMailBody": "Solicitud de compra al por mayor para distritos\n\nNombre: {{name}}\nCorreo: {{email}}\nCategoría: {{category}}\nEscuela/Distrito: {{institutionName}}\nNúmero de escuelas: {{studentCount}}\n\nDetalles:\n{{message}}",
   "schoolInquiryMailSubject": "Solicitud del plan escolar de {{name}}",
@@ -292,7 +293,7 @@
       {
         "trial": true,
         "question": "¿Hay una prueba gratis?",
-        "answer": "Sí. Puedes empezar con una prueba gratis y explorar CodeAlgo Academy antes de elegir un plan. No necesitas tarjeta de crédito para empezar."
+        "answer": "Sí. Los planes nuevos para familias empiezan con una prueba gratis de 3 días para que explores CodeAlgo Academy antes de pagar. No necesitas tarjeta de crédito para empezar."
       },
       {
         "question": "¿Puedo pagar mensual o anualmente?",

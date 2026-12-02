@@ -17,7 +17,7 @@
   "pricingTitle": "Tarifs des cours de programmation pour enfants | CodeAlgo Academy",
   "choosePlan": "Choisissez le plan qui vous convient",
   "noPlan": "Aucun plan",
-  "sevenDayFreeTrial": "Essai gratuit de 7 jours",
+  "threeDayFreeTrial": "Essai gratuit de 3 jours",
   "save20Percent": "Économisez 50%",
   "save50Percent": "Économisez 50%",
   "tryForFree": "Essayer gratuitement",
@@ -44,7 +44,7 @@
   "monthlyPlanTitle": "{{planName}} Plan mensuel",
   "billedYearly": "${{amount}} Facturé annuellement",
   "billedMonthly": "${{amount}} Facturé mensuellement",
-  "pricingDescription": "Des cours de programmation en ligne abordables pour les enfants de 6 à 18 ans. Plans mensuels et annuels flexibles. Commencez gratuitement dès aujourd'hui — aucune carte de crédit requise.",
+  "pricingDescription": "Programmation, maths et IA en ligne pour les enfants de la maternelle à la 8e année. Forfaits mensuels et annuels. Commencez un essai gratuit de 3 jours, sans carte bancaire.",
   "districtInquiryMailSubject": "Demande d'achat en gros pour district - {{name}}",
   "districtInquiryMailBody": "Demande d'achat en gros pour district\n\nNom : {{name}}\nCourriel : {{email}}\nCatégorie : {{category}}\nÉcole/District : {{institutionName}}\nNombre d'écoles : {{studentCount}}\n\nDétails :\n{{message}}",
   "schoolInquiryMailSubject": "Demande de plan scolaire de {{name}}",
@@ -287,7 +287,7 @@
     }
   },
   "pricingIntroNoTrial": "CodeAlgo Academy enseigne la programmation, les mathématiques et la culture de l'IA grâce à des jeux en 3D auxquels les enfants ont envie de rejouer. Les familles paient au mois ou à l'année et ont accès à tout le jeu tout de suite. Les écoles et les districts bénéficient d'un tarif sur mesure selon le nombre d'élèves et d'écoles.",
-  "pricingIntro": "CodeAlgo Academy enseigne la programmation, les mathématiques et la culture de l'IA grâce à des jeux en 3D auxquels les enfants ont envie de rejouer. Les familles peuvent commencer par un essai gratuit de 7 jours, puis payer au mois ou à l'année. Les écoles et les districts bénéficient d'un tarif sur mesure selon le nombre d'élèves et d'écoles.",
+  "pricingIntro": "CodeAlgo Academy enseigne la programmation, les mathématiques et la culture de l'IA grâce à des jeux en 3D auxquels les enfants ont envie de rejouer. Les familles peuvent commencer par un essai gratuit de 3 jours, puis payer au mois ou à l'année. Les écoles et les districts bénéficient d'un tarif sur mesure selon le nombre d'élèves et d'écoles.",
   "pricingIncludes": {
     "heading": "Ce que comprend chaque plan famille",
     "intro": "Les plans mensuel et annuel offrent la même expérience d'apprentissage à votre enfant. Le plan annuel revient simplement moins cher sur l'année.",
@@ -328,7 +328,7 @@
       {
         "trial": true,
         "question": "Y a-t-il un essai gratuit ?",
-        "answer": "Oui. Vous pouvez commencer par un essai gratuit et découvrir CodeAlgo Academy avant de choisir une offre. Aucune carte bancaire n'est nécessaire pour commencer."
+        "answer": "Oui. Les nouveaux abonnements familiaux commencent par un essai gratuit de 3 jours pour découvrir CodeAlgo Academy avant de payer. Aucune carte bancaire n'est nécessaire pour commencer."
       },
       {
         "question": "Puis-je payer au mois ou à l'année ?",
