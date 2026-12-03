@@ -56,7 +56,11 @@ const nextConfig = {
    // The footer used to link to /about-us, which never existed (the page is
    // pages/about.tsx). Crawlers and backlinks already have the old URL.
    async redirects() {
-      return [{ source: "/about-us", destination: "/about", permanent: true }];
+      return [
+         { source: "/about-us", destination: "/about", permanent: true },
+         { source: "/esa/arkansas", destination: "/efa/arkansas", permanent: true },
+         { source: "/efa", destination: "/esa", permanent: false },
+      ];
    },
    async headers() {
       return [

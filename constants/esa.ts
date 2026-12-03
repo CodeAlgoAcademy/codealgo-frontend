@@ -1,7 +1,8 @@
-// "Pay with ESA" pages: /esa (state picker) and /esa/<state>.
+// "Pay with ESA / EFA" pages: /esa (state picker), /esa/<state> and /efa/<state>.
 //
 // To add a state, add an entry to ESA_STATES. The page, the picker on /esa and
-// the sitemap all read from this list.
+// the sitemap all read from this list (using esaStatePath so ESA states live
+// under /esa/<slug> and EFA states live under /efa/<slug>).
 //
 // Anything still waiting on details from the business is set to PENDING. The
 // page shows those spots as a highlighted "[to be confirmed]" so they are easy
@@ -135,6 +136,9 @@ export const ESA_STATES: EsaState[] = [
 ];
 
 export const esaStateBySlug = (slug: string) => ESA_STATES.find((state) => state.slug === slug);
+
+/** Route path for a state page: /esa/<slug> for ESA states, /efa/<slug> for EFA states. */
+export const esaStatePath = (state: EsaState) => `/${state.acronym.toLowerCase()}/${state.slug}`;
 
 // Short home videos of kids using CodeAlgo, shown on every state page. The
 // one in the hero is muted; the four in "See CodeAlgo at home" play with sound.
