@@ -58,20 +58,20 @@ const AsSeenIs = () => {
             />
          </div>
 
-         {/* New logos */}
-         <div className="mx-auto mt-10 flex max-w-[900px] flex-wrap items-center justify-center gap-10 md:gap-16">
+         {/* New logos, same size boxes so the row lines up on every screen */}
+         <div className="mx-auto mt-6 grid max-w-[900px] grid-cols-3 gap-3 sm:gap-6 md:mt-10 md:gap-10">
             {additionalLogos.map((logo) => (
                <div
                   key={logo.src}
-                  className="logo-box"
+                  className="relative aspect-[40/21] w-full overflow-hidden"
                >
                   <OptimizedImage
                      src={logo.src}
                      alt={logo.alt}
                      fill
                      widths={[256, 640]}
-                     sizes="(max-width: 768px) 180px, 220px"
-                     className="object-contain"
+                     sizes="(max-width: 768px) 33vw, 280px"
+                     className="object-cover"
                   />
                </div>
             ))}
