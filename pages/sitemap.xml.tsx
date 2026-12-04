@@ -1,5 +1,5 @@
 import { GetServerSideProps } from "next";
-import { ESA_LIVE, ESA_STATES } from "constants/esa";
+import { ESA_LIVE, ESA_STATES, esaStatePath } from "constants/esa";
 import { posts } from "public/blog.data";
 
 const SITE_URL = "https://codealgoacademy.com";
@@ -55,7 +55,7 @@ async function grandrankerPaths(): Promise<string[]> {
 export const getServerSideProps: GetServerSideProps = async ({ res }) => {
    const localPosts = posts.filter((post) => post.detailPage).map((post) => `/blog${post.detailPage}`);
    // The ESA pages join the sitemap when they go public, see constants/esa.ts.
-   const esaPaths = ESA_LIVE ? ["/esa", ...ESA_STATES.map((state) => `/esa/${state.slug}`)] : [];
+   const esaPaths = ESA_LIVE ? ["/esa", ...ESA_STATES.map((state) => esaStatePath(state))] : [];
    const paths = Array.from(new Set([...staticPaths, ...esaPaths, ...localPosts, ...(await grandrankerPaths())]));
 
    const xml = [

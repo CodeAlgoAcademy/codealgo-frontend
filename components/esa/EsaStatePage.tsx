@@ -13,6 +13,7 @@ import {
    ESA_PLANS,
    ESA_REFUND_POLICY,
    EsaState,
+   esaStatePath,
 } from "constants/esa";
 
 // A detail the business has not sent yet. Shown highlighted so it is easy to
@@ -108,7 +109,7 @@ const faqFor = (state: EsaState) => [
 ];
 
 const EsaStatePage = ({ state }: { state: EsaState }) => {
-   const url = `${SITE_URL}/esa/${state.slug}`;
+   const url = `${SITE_URL}${esaStatePath(state)}`;
    const title = esaTitle(state);
    const description = esaDescription(state);
    const plans = state.plans ?? ESA_PLANS;

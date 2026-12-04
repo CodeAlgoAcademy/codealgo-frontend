@@ -6,7 +6,7 @@ import Footer from "@/components/home/new-home/footer";
 import SpriteIcon from "@/components/UI/SpriteIcon";
 import { CallButton } from "@/components/esa/EsaStatePage";
 import { SITE_URL } from "constants/seo";
-import { ESA_LIVE, ESA_STATES } from "constants/esa";
+import { ESA_LIVE, ESA_STATES, esaStatePath } from "constants/esa";
 
 const TITLE = "Pay With ESA Funds: Arizona & Arkansas | CodeAlgo Academy";
 const DESCRIPTION =
@@ -45,7 +45,7 @@ const EsaHub = () => {
 
                <div className="mx-auto mt-12 grid max-w-3xl gap-6 sm:grid-cols-2">
                   {ESA_STATES.map((state) => (
-                     <Link key={state.slug} href={`/esa/${state.slug}`}>
+                     <Link key={state.slug} href={esaStatePath(state)}>
                         <a className="esa-card group bg-white text-left">
                            <span className="esa-card-icon">
                               <SpriteIcon name="map-pin" className="h-7 w-7 text-white" />
