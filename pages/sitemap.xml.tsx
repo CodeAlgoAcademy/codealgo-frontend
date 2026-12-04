@@ -41,7 +41,11 @@ async function grandrankerPaths(): Promise<string[]> {
       const res = await fetch(GRANDRANKER_SITEMAP, { signal: controller.signal });
       if (!res.ok) return [];
       const xml = await res.text();
-      return Array.from(xml.matchAll(/<loc>\s*https?:\/\/blog\.codealgoacademy\.com(\/[^<\s]*)?\s*<\/loc>/g))
+      // Grandranker writes either the subdomain or, since the blog URL was set
+      // to the main domain, codealgoacademy.com/blog. Accept both.
+      return Array.from(
+         xml.matchAll(/<loc>\s*https?:\/\/(?:www\.)?(?:blog\.codealgoacademy\.com|codealgoacademy\.com\/blog)(\/[^<\s]*)?\s*<\/loc>/g),
+      )
          .map((m) => m[1] || "")
          .filter((slug) => slug && slug !== "/")
          .map((slug) => `/blog${slug}`);
