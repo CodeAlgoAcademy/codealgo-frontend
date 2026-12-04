@@ -862,5 +862,13 @@
   "mathReportEmpty": "No students in this class yet.",
   "mathReportLoadFailed": "We couldn't load the math report.",
   "mathReportTryAgain": "Try again",
-  "mathReportDetailTitle": "Math report: {{name}}"
+  "mathReportDetailTitle": "Math report: {{name}}",
+  "mathChallengesPastCap": "Challenges past the grade limit",
+  "mathChallengesPastCapHelp": "Kids working well above their grade get short challenges from the next grade up. Turn this on to let those go past the limit above.",
+  "mathAboveGrade": "Working above grade",
+  "mathAboveGradeDetail": "{{grade}} student with {{count}} standards mastered 2+ grades up (highest: {{top}}).",
+  "mathChallengesBeaten": "Challenges beaten: {{count}}",
+  "mathNextChallenge": "Next challenge: {{grade}}",
+  "mathAboveGradeBadge": "Above grade",
+  "mathAboveGradeTip": "{{count}} standards mastered 2+ grades up (highest: {{top}}), {{challenges}} challenges beaten"
 }

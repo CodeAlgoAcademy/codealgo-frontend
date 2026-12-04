@@ -89,6 +89,18 @@ export default function MathReportTable({ rows, isLoading, failed, onRetry, onSe
               >
                 <td className="px-5 py-4">
                   <p className="text-sm font-bold leading-snug text-mainColor">{row.student_name}</p>
+                  {row.above_grade && (
+                    <span
+                      className="mt-1 inline-block rounded border border-amber-200 bg-amber-50 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-amber-700"
+                      title={t("mathAboveGradeTip", {
+                        count: row.above_grade.mastered,
+                        top: row.above_grade.top_grade ? mathGradeLabel(row.above_grade.top_grade, t) : "-",
+                        challenges: row.above_grade.challenges_passed,
+                      })}
+                    >
+                      {t("mathAboveGradeBadge")}
+                    </span>
+                  )}
                   {!row.has_activity && <p className="mt-0.5 text-[10px] text-slate-500">{t("mathReportNoActivity")}</p>}
                 </td>
 

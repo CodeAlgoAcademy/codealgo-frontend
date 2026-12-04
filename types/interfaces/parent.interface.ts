@@ -44,6 +44,7 @@ export interface ICodingAccess {
    math_locked?: boolean;
    math_max_grade?: string;
    math_locked_standards?: string[];
+   math_challenges_past_cap?: boolean;
    played_levels?: IPlayedLevel[];
 }
 

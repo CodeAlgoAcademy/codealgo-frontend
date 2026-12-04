@@ -861,5 +861,13 @@
   "mathReportEmpty": "Aún no hay estudiantes en esta clase.",
   "mathReportLoadFailed": "No pudimos cargar el informe de matemáticas.",
   "mathReportTryAgain": "Intentar de nuevo",
-  "mathReportDetailTitle": "Informe de matemáticas: {{name}}"
+  "mathReportDetailTitle": "Informe de matemáticas: {{name}}",
+  "mathChallengesPastCap": "Retos más allá del límite",
+  "mathChallengesPastCapHelp": "Los alumnos muy por encima de su grado reciben retos cortos del grado siguiente. Actívalo para que pasen el límite de arriba.",
+  "mathAboveGrade": "Por encima de su grado",
+  "mathAboveGradeDetail": "Alumno de {{grade}} con {{count}} estándares dominados 2 grados o más arriba (máximo: {{top}}).",
+  "mathChallengesBeaten": "Retos superados: {{count}}",
+  "mathNextChallenge": "Próximo reto: {{grade}}",
+  "mathAboveGradeBadge": "Sobre su grado",
+  "mathAboveGradeTip": "{{count}} estándares dominados 2 grados o más arriba (máximo: {{top}}), {{challenges}} retos superados"
 }
