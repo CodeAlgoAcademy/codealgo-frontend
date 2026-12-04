@@ -42,6 +42,7 @@ export default function LockModal({ student, onClose }: { student: any; onClose:
    const [mathLocked, setMathLocked] = useState<boolean>(student?.codingAccess?.math_locked || false);
    const [mathMaxGrade, setMathMaxGrade] = useState<string>(student?.codingAccess?.math_max_grade || "");
    const [mathLockedStandards, setMathLockedStandards] = useState<string[]>(student?.codingAccess?.math_locked_standards || []);
+   const [challengesPastCap, setChallengesPastCap] = useState<boolean>(student?.codingAccess?.math_challenges_past_cap || false);
    const [playedMath, setPlayedMath] = useState<IPlayedMathStandard[]>([]);
    const [loading, setLoading] = useState(false);
 
@@ -62,6 +63,7 @@ export default function LockModal({ student, onClose }: { student: any; onClose:
             setMathLocked(access.math_locked || false);
             setMathMaxGrade(access.math_max_grade || "");
             setMathLockedStandards(access.math_locked_standards || []);
+            setChallengesPastCap(access.math_challenges_past_cap || false);
             setPlayedMath(access.played_math_standards || []);
          })
          .catch(() => undefined);
@@ -112,6 +114,7 @@ export default function LockModal({ student, onClose }: { student: any; onClose:
            math_locked: mathLocked,
            math_max_grade: mathMaxGrade,
            math_locked_standards: mathLockedStandards,
+           math_challenges_past_cap: challengesPastCap,
         }
     })).unwrap();
     
@@ -260,6 +263,22 @@ export default function LockModal({ student, onClose }: { student: any; onClose:
                      ))}
                   </select>
                   <p className="px-2 text-[11px] font-medium italic leading-relaxed text-slate-400">{t("mathGradeLimitHelp")}</p>
+                  {mathMaxGrade && (
+                     <div className="flex items-center justify-between gap-4 rounded-3xl border border-slate-100 bg-slate-50 p-5">
+                        <div>
+                           <p className="text-sm font-bold text-slate-700">{t("mathChallengesPastCap")}</p>
+                           <p className="text-[11px] text-slate-400">{t("mathChallengesPastCapHelp")}</p>
+                        </div>
+                        <button
+                           onClick={() => setChallengesPastCap(!challengesPastCap)}
+                           className={`relative h-9 w-16 shrink-0 rounded-full transition-all ${challengesPastCap ? "bg-green-500" : "bg-slate-300"}`}
+                        >
+                           <div
+                              className={`absolute top-1.5 h-6 w-6 rounded-full bg-white shadow-sm transition-all ${challengesPastCap ? "left-8" : "left-1.5"}`}
+                           />
+                        </button>
+                     </div>
+                  )}
                </div>
 
                <div className="space-y-4">

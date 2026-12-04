@@ -42,6 +42,7 @@ const toMathQuestReport = (data: any): IMathQuestReport => ({
   rows: Array.isArray(data?.rows) ? data.rows : [],
   totals: Array.isArray(data?.totals) ? data.totals : [],
   recent_rounds: Array.isArray(data?.recent_rounds) ? data.recent_rounds : [],
+  challenge: data?.challenge ?? null,
 });
 
 export const teacherReportSource: ClassReportSource = {

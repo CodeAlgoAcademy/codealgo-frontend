@@ -862,5 +862,13 @@
   "mathReportEmpty": "Aucun élève dans cette classe pour l'instant.",
   "mathReportLoadFailed": "Impossible de charger le rapport de maths.",
   "mathReportTryAgain": "Réessayer",
-  "mathReportDetailTitle": "Rapport de maths : {{name}}"
+  "mathReportDetailTitle": "Rapport de maths : {{name}}",
+  "mathChallengesPastCap": "Défis au-delà de la limite",
+  "mathChallengesPastCapHelp": "Les élèves bien au-dessus de leur niveau reçoivent de courts défis du niveau suivant. Active ceci pour qu'ils dépassent la limite ci-dessus.",
+  "mathAboveGrade": "Au-dessus de son niveau",
+  "mathAboveGradeDetail": "Élève de {{grade}} avec {{count}} normes maîtrisées 2 niveaux plus haut ou plus (max : {{top}}).",
+  "mathChallengesBeaten": "Défis réussis : {{count}}",
+  "mathNextChallenge": "Prochain défi : {{grade}}",
+  "mathAboveGradeBadge": "Au-dessus du niveau",
+  "mathAboveGradeTip": "{{count}} normes maîtrisées 2 niveaux plus haut ou plus (max : {{top}}), {{challenges}} défis réussis"
 }

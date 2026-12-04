@@ -25,6 +25,8 @@ const TeacherStudentMathQuest = ({ report, isLoading }: IMathQuestProps) => {
   const { t } = useTranslation("teacher");
   const played = report.totals.filter((g) => g.mastered + g.practicing > 0);
   const rows = report.rows;
+  const challenge = report.challenge;
+  const aboveGrade = !!challenge && challenge.mastered_above > 0 && !!challenge.student_grade;
 
   return (
     <ContentBox
@@ -39,6 +41,24 @@ const TeacherStudentMathQuest = ({ report, isLoading }: IMathQuestProps) => {
         <p className="text-sm text-gray-500">{t("mathNoRoundsYet")}</p>
       ) : (
         <div className="flex flex-col gap-5 pr-2">
+          {aboveGrade && challenge && (
+            <div className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3">
+              <p className="text-sm font-bold text-amber-800">{t("mathAboveGrade")}</p>
+              <p className="text-xs text-amber-700">
+                {t("mathAboveGradeDetail", {
+                  grade: mathGradeLabel(challenge.student_grade, t),
+                  count: challenge.mastered_above,
+                  top: challenge.top_grade ? mathGradeLabel(challenge.top_grade, t) : "-",
+                })}
+              </p>
+              <p className="mt-1 text-xs text-amber-700">
+                {t("mathChallengesBeaten", { count: challenge.passed })}
+                {challenge.available && challenge.grade
+                  ? ` · ${t("mathNextChallenge", { grade: mathGradeLabel(challenge.grade, t) })}`
+                  : ""}
+              </p>
+            </div>
+          )}
           <div className="flex flex-col gap-3">
             {played.map((g) => {
               const masteredPct = g.total ? (g.mastered / g.total) * 100 : 0;

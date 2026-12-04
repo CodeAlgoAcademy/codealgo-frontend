@@ -51,6 +51,8 @@ export interface ICodingAccess {
    math_locked?: boolean;
    math_max_grade?: string;
    math_locked_standards?: string[];
+   // Let challenge rounds go past math_max_grade.
+   math_challenges_past_cap?: boolean;
    // Only returned by the teacher / parent endpoint.
    played_levels?: IPlayedLevel[];
    played_math_standards?: IPlayedMathStandard[];
@@ -94,10 +96,22 @@ export interface IMathQuestRound {
    created_at: string;
 }
 
+// Challenges for kids working 2+ grades above their class grade.
+export interface IMathQuestChallenge {
+   available: boolean;
+   grade: string;
+   student_grade: string;
+   top_grade: string;
+   mastered_above: number;
+   passed: number;
+   quiet_until: string | null;
+}
+
 export interface IMathQuestReport {
    rows: IMathQuestRow[];
    totals: IMathQuestGradeTotal[];
    recent_rounds: IMathQuestRound[];
+   challenge?: IMathQuestChallenge | null;
 }
 
 // One student's row on the Math tab of the class report.
@@ -113,6 +127,7 @@ export interface IMathClassSummaryRow {
       score: number;
       completed_at: string | null;
    } | null;
+   above_grade: { mastered: number; top_grade: string; challenges_passed: number } | null;
    last_activity: string | null;
    has_activity: boolean;
 }
