@@ -7,10 +7,11 @@ import { BiMinus, BiPlus } from "react-icons/bi";
 import { cn } from "utils";
 import { useTranslation } from "react-i18next";
 import Head from "next/head";
-import { faqSections } from "constants/faq";
+import { useFaqSections } from "constants/faq";
 
 const FAQ = () => {
    const { t } = useTranslation("pages");
+   const faqSections = useFaqSections();
    const jsonLd = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
