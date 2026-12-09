@@ -2,7 +2,7 @@ import React from "react";
 import Head from "next/head";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
-import { faqSections } from "constants/faq";
+import { useFaqSections } from "constants/faq";
 import { howToGuides, howToGuidesParent } from "@/components/home/const";
 
 // The site's FAQ, on the homepage: the questions from /faq, then the parent
@@ -13,6 +13,7 @@ import { howToGuides, howToGuidesParent } from "@/components/home/const";
 const HomeFaq = () => {
    const { t } = useTranslation("home");
    const { t: tPages } = useTranslation("pages");
+   const faqSections = useFaqSections();
 
    const groups = [
       ...faqSections,

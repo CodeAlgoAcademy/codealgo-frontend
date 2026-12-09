@@ -312,5 +312,117 @@
         "answer": "Escribe a info@codealgoacademy.com o envíanos un mensaje desde nuestra página de contacto, y te ayudaremos con los planes y los pagos."
       }
     ]
-  }
+  },
+  "faqSections": [
+    {
+      "title": "Cuenta",
+      "items": [
+        {
+          "question": "¿Cómo creo una cuenta?",
+          "answer": "Para crear una cuenta, visita el sitio de CodeAlgo Academy, haz clic en \"Registrarse\" y sigue los pasos para completar el registro."
+        },
+        {
+          "question": "¿Qué información necesito para crear una cuenta?",
+          "answer": "Necesitas un correo electrónico válido y algunos datos básicos para completar el formulario de registro. Una vez enviado, tu cuenta se activa."
+        },
+        {
+          "question": "¿Puedo crear una cuenta para mi hijo?",
+          "answer": "Sí, los padres pueden crear cuentas para sus hijos. Tu hijo aprende en un entorno seguro y divertido, y tú puedes administrar y seguir su progreso."
+        },
+        {
+          "question": "¿Cómo inicio sesión en mi cuenta?",
+          "answer": "Ve a la página principal de CodeAlgo Academy, haz clic en \"Iniciar sesión\" e introduce el correo y la contraseña de tu cuenta."
+        },
+        {
+          "question": "¿Qué hago si olvidé mi contraseña?",
+          "answer": "Elige \"¿Olvidaste tu contraseña?\" en la página de inicio de sesión y sigue las instrucciones para restablecerla y recuperar el acceso a tu cuenta."
+        }
+      ]
+    },
+    {
+      "title": "Funciones",
+      "items": [
+        {
+          "question": "¿Cómo empiezo?",
+          "answer": "Solo tienes que registrarte en el sitio. Crea una cuenta para acceder a las lecciones de programación y empieza a explorar el aprendizaje con juegos en 3D de inmediato."
+        },
+        {
+          "question": "¿En qué dispositivos se puede jugar?",
+          "answer": "CodeAlgo Academy funciona en cualquier dispositivo con un navegador web moderno: computadoras de escritorio, portátiles, tabletas o teléfonos. Aprende donde estés."
+        },
+        {
+          "question": "¿Cuánto tiempo se tarda en aprender los conceptos de programación?",
+          "answer": "La plataforma enseña programación de forma interactiva y cada estudiante avanza a su propio ritmo. Con el enfoque en 3D, aprender es intuitivo y divertido, y se avanza más rápido que con métodos tradicionales."
+        },
+        {
+          "question": "¿Puedo guardar mi progreso y continuar después?",
+          "answer": "Sí, tu progreso se guarda. Puedes cerrar sesión y continuar justo donde lo dejaste."
+        },
+        {
+          "question": "¿Hay distintos niveles de dificultad?",
+          "answer": "Sí. La plataforma sirve para todos los niveles. Ya sea que el estudiante esté empezando o busque retos más avanzados, CodeAlgo Academy se adapta a su nivel para mantenerlo motivado."
+        },
+        {
+          "question": "¿Qué tipo de apoyo hay disponible?",
+          "answer": "La retroalimentación está integrada en la plataforma: el estudiante recibe respuestas interactivas mientras avanza en las actividades. Si tienes preguntas, nuestro equipo de soporte está listo para ayudarte."
+        },
+        {
+          "question": "¿Cómo sigo el progreso de mi hijo?",
+          "answer": "CodeAlgo Academy ofrece un panel para padres donde ves el progreso de tu hijo, sus logros y los temas que domina, todo en un solo lugar."
+        }
+      ]
+    },
+    {
+      "title": "Precios",
+      "items": [
+        {
+          "question": "¿Cuánto cuesta una suscripción?",
+          "answer": "CodeAlgo Academy ofrece suscripciones para distintos presupuestos. Consulta nuestra página de Precios para ver los precios actuales y elegir el plan que más te convenga."
+        },
+        {
+          "question": "¿Qué planes de suscripción hay?",
+          "answer": "CodeAlgo Academy ofrece varios planes, mensuales y anuales, para adaptarse a tus necesidades. Encontrarás todos los detalles en nuestra página de Precios."
+        },
+        {
+          "question": "¿Hay una prueba gratuita?",
+          "answer": "Sí. Los nuevos planes familiares empiezan con una prueba gratuita de 3 días, para que tu hijo juegue y veas si le conviene antes de pagar. No se necesita tarjeta de crédito para empezar.",
+          "trial": true
+        },
+        {
+          "question": "¿Puedo cancelar mi suscripción en cualquier momento?",
+          "answer": "Sí, puedes cancelar en cualquier momento. Tienes control total sobre tu suscripción."
+        }
+      ]
+    },
+    {
+      "title": "Comentarios",
+      "items": [
+        {
+          "question": "¿Cómo puedo dar mi opinión o reportar un error?",
+          "answer": "Escribe al equipo de soporte de CodeAlgo Academy a support@codealgoacademy.com."
+        },
+        {
+          "question": "¿Cómo usa la plataforma los comentarios de los usuarios?",
+          "answer": "CodeAlgo Academy usa tus comentarios para mejorar la plataforma y sus cursos."
+        }
+      ]
+    },
+    {
+      "title": "Aspectos legales y cumplimiento",
+      "items": [
+        {
+          "question": "¿Cuál es su política de privacidad?",
+          "answer": "CodeAlgo Academy se compromete a proteger tu privacidad. Nuestra política de privacidad explica cómo se recopilan, usan y protegen los datos personales, de acuerdo con los estándares del sector. Puedes leerla completa en nuestro sitio."
+        },
+        {
+          "question": "¿Cuáles son sus términos de servicio?",
+          "answer": "Los términos de servicio establecen las reglas para usar la plataforma CodeAlgo Academy. Puedes leerlos completos en nuestro sitio."
+        },
+        {
+          "question": "¿Cómo cumplen con las normas de seguridad infantil?",
+          "answer": "La seguridad de los niños es nuestra prioridad. Cumplimos estrictamente las normas de seguridad infantil, con controles parentales completos y sistemas seguros. Puedes consultar el detalle de nuestras prácticas en nuestro sitio."
+        }
+      ]
+    }
+  ]
 }

@@ -347,5 +347,117 @@
         "answer": "Écrivez à info@codealgoacademy.com ou envoyez-nous un message depuis notre page de contact, et nous vous aiderons pour les offres et les paiements."
       }
     ]
-  }
+  },
+  "faqSections": [
+    {
+      "title": "Compte",
+      "items": [
+        {
+          "question": "Comment créer un compte ?",
+          "answer": "Pour créer un compte, rendez-vous sur le site de CodeAlgo Academy, cliquez sur « S'inscrire » et suivez les étapes pour terminer l'inscription."
+        },
+        {
+          "question": "Quelles informations faut-il pour créer un compte ?",
+          "answer": "Il vous faut une adresse e-mail valide et quelques informations de base pour remplir le formulaire d'inscription. Une fois envoyé, votre compte est activé."
+        },
+        {
+          "question": "Puis-je créer un compte pour mon enfant ?",
+          "answer": "Oui, les parents peuvent créer un compte pour leurs enfants. Votre enfant apprend dans un cadre sûr et agréable, et vous pouvez gérer et suivre sa progression."
+        },
+        {
+          "question": "Comment me connecter à mon compte ?",
+          "answer": "Allez sur la page d'accueil de CodeAlgo Academy, cliquez sur « Connexion » et saisissez l'adresse e-mail et le mot de passe de votre compte."
+        },
+        {
+          "question": "Que faire si j'ai oublié mon mot de passe ?",
+          "answer": "Choisissez « Mot de passe oublié ? » sur la page de connexion, puis suivez les instructions pour réinitialiser votre mot de passe et retrouver l'accès à votre compte."
+        }
+      ]
+    },
+    {
+      "title": "Fonctionnalités",
+      "items": [
+        {
+          "question": "Comment commencer ?",
+          "answer": "Il suffit de s'inscrire sur le site. Créez un compte pour accéder aux leçons de programmation et découvrez tout de suite l'apprentissage par le jeu en 3D."
+        },
+        {
+          "question": "Sur quels appareils peut-on jouer ?",
+          "answer": "CodeAlgo Academy fonctionne sur tout appareil doté d'un navigateur web récent : ordinateur de bureau, portable, tablette ou smartphone. Apprenez où que vous soyez."
+        },
+        {
+          "question": "Combien de temps faut-il pour apprendre les notions de programmation ?",
+          "answer": "La plateforme enseigne la programmation de façon interactive, et chaque élève avance à son rythme. Grâce à l'approche en 3D, apprendre devient intuitif et amusant, et on progresse plus vite qu'avec les méthodes classiques."
+        },
+        {
+          "question": "Puis-je sauvegarder ma progression et reprendre plus tard ?",
+          "answer": "Oui, votre progression est sauvegardée. Vous pouvez vous déconnecter et reprendre exactement là où vous vous étiez arrêté."
+        },
+        {
+          "question": "Y a-t-il plusieurs niveaux de difficulté ?",
+          "answer": "Oui. La plateforme convient à tous les niveaux. Que l'élève débute ou cherche des défis plus avancés, CodeAlgo Academy s'adapte à son niveau pour le garder motivé."
+        },
+        {
+          "question": "Quel accompagnement est proposé ?",
+          "answer": "Le retour est intégré à la plateforme : l'élève reçoit des réponses interactives au fil des activités pour apprendre et progresser. Pour toute question, notre équipe d'assistance est là pour vous aider."
+        },
+        {
+          "question": "Comment suivre la progression de mon enfant ?",
+          "answer": "CodeAlgo Academy propose un tableau de bord pour les parents. Vous y voyez la progression de votre enfant, ses réussites et les notions qu'il maîtrise, au même endroit."
+        }
+      ]
+    },
+    {
+      "title": "Tarifs",
+      "items": [
+        {
+          "question": "Combien coûte un abonnement ?",
+          "answer": "CodeAlgo Academy propose des abonnements adaptés à différents budgets. Consultez notre page Tarifs pour les prix à jour et choisissez la formule qui vous convient."
+        },
+        {
+          "question": "Quelles formules d'abonnement existent ?",
+          "answer": "CodeAlgo Academy propose plusieurs formules, mensuelles et annuelles, pour s'adapter à vos besoins. Tous les détails sont sur notre page Tarifs."
+        },
+        {
+          "question": "Y a-t-il un essai gratuit ?",
+          "answer": "Oui. Les nouvelles formules famille commencent par un essai gratuit de 3 jours : votre enfant joue et vous voyez si cela vous convient avant de payer. Aucune carte bancaire n'est requise pour commencer.",
+          "trial": true
+        },
+        {
+          "question": "Puis-je résilier mon abonnement à tout moment ?",
+          "answer": "Oui, vous pouvez résilier à tout moment. Vous gardez le contrôle total de votre abonnement."
+        }
+      ]
+    },
+    {
+      "title": "Avis et signalements",
+      "items": [
+        {
+          "question": "Comment donner mon avis ou signaler un bug ?",
+          "answer": "Écrivez à l'équipe d'assistance de CodeAlgo Academy à support@codealgoacademy.com."
+        },
+        {
+          "question": "Comment la plateforme utilise-t-elle les avis des utilisateurs ?",
+          "answer": "CodeAlgo Academy s'appuie sur vos avis pour améliorer la plateforme et ses cours."
+        }
+      ]
+    },
+    {
+      "title": "Mentions légales et conformité",
+      "items": [
+        {
+          "question": "Quelle est votre politique de confidentialité ?",
+          "answer": "CodeAlgo Academy s'engage à protéger votre vie privée. Notre politique de confidentialité explique comment les données personnelles sont collectées, utilisées et protégées, conformément aux normes du secteur. Vous la trouverez en entier sur notre site."
+        },
+        {
+          "question": "Quelles sont vos conditions d'utilisation ?",
+          "answer": "Les conditions d'utilisation fixent les règles d'usage de la plateforme CodeAlgo Academy. Vous les trouverez en entier sur notre site."
+        },
+        {
+          "question": "Comment respectez-vous les règles de protection des enfants ?",
+          "answer": "La sécurité des enfants est notre priorité. Nous respectons strictement les règles de protection des enfants, avec un contrôle parental complet et des systèmes sécurisés. Le détail de nos pratiques est disponible sur notre site."
+        }
+      ]
+    }
+  ]
 }
