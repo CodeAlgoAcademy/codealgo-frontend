@@ -287,6 +287,41 @@
       }
     }
   },
+  "pricingIntroNoTrial": "CodeAlgo Academy enseña programación, matemáticas y alfabetización en IA con juegos en 3D que los niños quieren seguir jugando. Las familias pagan cada mes o cada año y tienen el juego completo desde el primer día. Las escuelas y los distritos reciben un precio a medida según el número de estudiantes y de escuelas.",
+  "pricingIncludes": {
+    "heading": "Lo que incluye cada plan familiar",
+    "intro": "Los planes mensual y anual ofrecen a tu hijo la misma experiencia de aprendizaje. El plan anual simplemente cuesta menos a lo largo del año.",
+    "items": [
+      {
+        "title": "Lecciones en forma de juego",
+        "description": "Los niños aprenden conceptos reales de programación jugando en niveles en 3D, con comentarios en cada actividad para que puedan corregir sus errores y seguir adelante."
+      },
+      {
+        "title": "Aprendizaje a su ritmo",
+        "description": "El progreso se guarda automáticamente. Tu hijo puede cerrar sesión y continuar donde lo dejó, y los retos se vuelven más difíciles a medida que mejora."
+      },
+      {
+        "title": "Un panel para padres",
+        "description": "Consulta las lecciones completadas, las insignias obtenidas, el tiempo dedicado y las habilidades que tu hijo está desarrollando, todo en un solo lugar."
+      },
+      {
+        "title": "Control parental",
+        "description": "Establece límites de tiempo de pantalla, aprueba solicitudes de amistad y gestiona la cuenta de cada hijo desde tu propia cuenta de padre o madre."
+      },
+      {
+        "title": "Una cuenta para toda la familia",
+        "description": "Añade más de un hijo en una sola cuenta de padre o madre. Cada niño tiene su propio perfil y su propio progreso."
+      },
+      {
+        "title": "Funciona en los dispositivos que ya tienes",
+        "description": "CodeAlgo Academy funciona en un navegador web moderno en computadoras de escritorio, portátiles, Chromebooks y tabletas."
+      }
+    ]
+  },
+  "pricingSchools": {
+    "heading": "Planes para escuelas y distritos",
+    "body": "Los planes escolares incluyen licencias por aula y en volumen, acceso completo al plan de estudios y herramientas para docentes. Los docentes pueden crear clases, añadir estudiantes con Clever, Google Classroom o de forma manual, asignar lecciones y consultar los informes de progreso de cada estudiante. Cambia a la pestaña Escuela de arriba para pedir un presupuesto, o usa el formulario de compra en volumen para distritos de abajo si compras para varias escuelas."
+  },
   "pricingFaq": {
     "heading": "Preguntas sobre precios",
     "items": [

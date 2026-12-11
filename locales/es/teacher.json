@@ -7,6 +7,7 @@
   "messages": "Mensajes",
   "reportsAndSettings": "Informes y configuración",
   "classReport": "Informe de la clase",
+  "reportLoadFailed": "No se pudo cargar este informe. Es posible que tu cuenta no tenga acceso a él para esta clase.",
   "classSettings": "Configuración de la clase",
   "students": "Estudiantes",
   "organization": "Organización",
