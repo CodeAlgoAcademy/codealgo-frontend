@@ -107,11 +107,66 @@ export interface IMathQuestChallenge {
    quiet_until: string | null;
 }
 
+export type IMathDiagnosisStatus =
+   | "behind"
+   | "struggling"
+   | "on_grade"
+   | "above"
+   | "checking"
+   | "working"
+   | "not_enough_data";
+
+// Grade gap diagnosis (academics/math_quest/diagnosis.py). The class report
+// gets this compact shape, one per student.
+export interface IMathDiagnosis {
+   status: IMathDiagnosisStatus;
+   enrolled_grade: string;
+   working_grade: string;
+   focus_grade: string;
+   probe_grade: string;
+   /** Grades behind the enrolled grade. Negative when working above it, null when unknown. */
+   gap: number | null;
+   mastery_band: string;
+   persistence_band: string;
+   independence_band: string;
+   recommended_action: string;
+   flags: string[];
+   summary: string;
+}
+
+export interface IMathDiagnosisGrade {
+   grade: string;
+   state: "secure" | "shaky" | "gap" | "unknown";
+   score: number | null;
+   evidence: number;
+   total: number;
+   mastered: number;
+   weak: number;
+}
+
+export interface IMathDiagnosisStandard {
+   code: string;
+   grade: string;
+   description: string;
+   state: "strong" | "shaky" | "weak" | "unknown";
+   domain?: string;
+   accuracy?: number | null;
+}
+
+// The full diagnosis on one student's report.
+export interface IMathDiagnosisFull extends IMathDiagnosis {
+   grades: IMathDiagnosisGrade[];
+   gap_standards: IMathDiagnosisStandard[];
+   path: string[];
+   path_detail: IMathDiagnosisStandard[];
+}
+
 export interface IMathQuestReport {
    rows: IMathQuestRow[];
    totals: IMathQuestGradeTotal[];
    recent_rounds: IMathQuestRound[];
    challenge?: IMathQuestChallenge | null;
+   diagnosis?: IMathDiagnosisFull | null;
 }
 
 // One student's row on the Math tab of the class report.
@@ -128,6 +183,7 @@ export interface IMathClassSummaryRow {
       completed_at: string | null;
    } | null;
    above_grade: { mastered: number; top_grade: string; challenges_passed: number } | null;
+   diagnosis?: IMathDiagnosis | null;
    last_activity: string | null;
    has_activity: boolean;
 }
