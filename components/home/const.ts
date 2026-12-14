@@ -17,5 +17,5 @@ export const teacherResources = [
   { id: "schedulingTools", icon: "shield-check" },
 ];
 
-export const howToGuidesParent = [1, 2, 3, 4, 5];
-export const howToGuides = [1, 2, 3, 4, 5, 6, 7];
+export const howToGuidesParent = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
+export const howToGuides = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
