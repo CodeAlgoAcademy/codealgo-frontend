@@ -13,6 +13,10 @@ interface Props {
   onSelect: (row: IMathClassSummaryRow) => void;
 }
 
+// The amber "Above grade" badge already says it, so its flag is not repeated.
+const flags = (row: IMathClassSummaryRow) =>
+  (row.diagnosis?.flags ?? []).filter((flag) => !(flag === "above_grade" && row.above_grade));
+
 const scoreColor = (score: number) =>
   score >= 80 ? "text-emerald-600" : score >= 50 ? "text-amber-600" : "text-red-500";
 
@@ -107,9 +111,9 @@ export default function MathReportTable({ rows, isLoading, failed, onRetry, onSe
                       {t("mathAboveGradeBadge")}
                     </span>
                   )}
-                  {row.diagnosis && row.diagnosis.flags.length > 0 && (
+                  {flags(row).length > 0 && (
                     <div className="mt-1 flex flex-wrap gap-1">
-                      {row.diagnosis.flags.map((flag) => (
+                      {flags(row).map((flag) => (
                         <span
                           key={flag}
                           className="rounded border border-emerald-100 bg-emerald-50 px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide text-emerald-700"
