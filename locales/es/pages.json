@@ -236,6 +236,18 @@
   "parentFaqA4": "¡La constancia es la clave! Define un horario de práctica regular, celebra sus logros con él y muestra interés en sus proyectos. Nuestras funciones de juego, como insignias, rachas y tablas de clasificación, ayudan a motivar a los jóvenes estudiantes. ¡Piensen en programar juntos como una actividad familiar!",
   "parentFaqQ5": "¿Cómo contacto al soporte si necesito ayuda?",
   "parentFaqA5": "¡Estamos para ayudarte! Puedes comunicarte con nuestro equipo de soporte por chat en vivo (disponible de 9 AM a 6 PM hora del Este), por correo a support@codealgoacademy.com o en nuestro Centro de ayuda con artículos que puedes buscar.",
+  "parentFaqQ6": "¿Cómo añado otro hijo?",
+  "parentFaqA6": "Abre «Cuentas de estudiantes» en el menú de tu panel de padre o madre y elige «Agregar hijo». Introduce los datos de tu hijo: tendrá su propio perfil y su propio progreso. Gestionas a todos tus hijos desde la misma cuenta.",
+  "parentFaqQ7": "¿Cómo establezco límites de tiempo de pantalla?",
+  "parentFaqA7": "Abre «Tiempo de pantalla» en el menú. Ahí verás las restricciones actuales de tu hijo y podrás cambiarlas justo debajo. El juego respeta los límites que establezcas.",
+  "parentFaqQ8": "¿Cómo elijo qué operaciones matemáticas practica mi hijo?",
+  "parentFaqA8": "Abre «Operaciones básicas» en el menú y elige los conjuntos que quieres que tu hijo practique en el juego. Si su docente le ha asignado conjuntos, también los verás, pero solo el docente puede cambiarlos.",
+  "parentFaqQ9": "¿Cómo controlo a qué partes del juego puede jugar mi hijo?",
+  "parentFaqA9": "Abre «Bloqueo del juego» en el menú. Puedes activar o desactivar Python (programación en línea) y Math Quest, fijar el nivel más alto de programación por bloques que puede alcanzar tu hijo y elegir niveles para repetir.",
+  "parentFaqQ10": "¿Qué son los umbrales de nivel?",
+  "parentFaqA10": "Un umbral de nivel es la puntuación que tu hijo necesita para pasar al siguiente nivel. Abre «Umbral de niveles» en el menú para ajustarlo. Un umbral más alto significa más práctica antes de avanzar.",
+  "parentFaqQ11": "¿Dónde gestiono mi plan y mis pagos?",
+  "parentFaqA11": "Abre «Facturación» en el menú. Ahí verás tu plan actual, podrás añadir o actualizar tu tarjeta, elegir qué hijos cubre el plan y consultar tu historial de facturación.",
   "teacherFaqQ1": "¿Cómo configuro un salón para mis estudiantes?",
   "teacherFaqA1": "Los maestros pueden crear un salón entrando al Panel del maestro y haciendo clic en \"Crear salón\". Escribe el nombre de tu clase y el grado, y haz clic en enviar.",
   "teacherFaqQ2": "¿Cómo agrego estudiantes a mi salón?",
@@ -250,6 +262,16 @@
   "teacherFaqA6": "Ve a Informes > Progreso de los estudiantes en tu panel. Selecciona estudiantes individuales o clases completas, elige el rango de fechas y haz clic en Generar informe. Los informes se pueden exportar como PDF o compartir directamente por correo con los padres.",
   "teacherFaqQ7": "¿Cómo gestiono las cuentas de los estudiantes?",
   "teacherFaqA7": "En la Configuración del salón puedes agregar, quitar o editar perfiles de estudiantes. Restablece contraseñas, cambia estudiantes de clase y define rutas de aprendizaje individuales. Para clases grandes está disponible la importación masiva por CSV.",
+  "teacherFaqQ8": "¿Cómo imprimo las tarjetas de acceso de mis estudiantes?",
+  "teacherFaqA8": "Haz clic en «Imprimir accesos» en la parte superior de tu panel de docente. Obtendrás un PDF con la lista de tus estudiantes y una tarjeta de acceso para cada uno, con su usuario, su contraseña y un código QR que pueden escanear para iniciar sesión. Así los más pequeños pueden entrar solos con el código QR.",
+  "teacherFaqQ9": "¿Cómo asigno práctica de operaciones matemáticas?",
+  "teacherFaqA9": "Abre «Salón» y luego «Tareas de matemáticas». Elige los conjuntos de operaciones que quieres que practique tu clase, o activa «Práctica adaptativa» para que CodeAlgo elija las operaciones adecuadas para cada estudiante. Los estudiantes practican dentro del juego. Para detenerla, elige «Pausar práctica».",
+  "teacherFaqQ10": "¿Dónde veo los resultados de toda mi clase?",
+  "teacherFaqA10": "Abre «Informes y configuración» y luego «Informe de la clase». Cambia entre las pestañas Programación por bloques, Python y Matemáticas para ver el nivel, el dominio y la actividad reciente de cada estudiante, y elige «Ver detalles» para consultar el historial completo de un estudiante.",
+  "teacherFaqQ11": "¿Cómo establezco el tiempo de pantalla o los límites de nivel para toda la clase?",
+  "teacherFaqA11": "Abre «Informes y configuración» y luego «Configuración de la clase». Usa «Restricciones de tiempo de pantalla en bloque» para fijar el tiempo de pantalla de todos los estudiantes a la vez, y «Configuración de umbrales de nivel en bloque» para fijar la puntuación necesaria antes de pasar al siguiente nivel.",
+  "teacherFaqQ12": "¿Cómo le hago una prueba de Math Quest a un estudiante?",
+  "teacherFaqA12": "Cada estudiante hace una prueba inicial la primera vez que abre Math Quest y luego una prueba rápida aproximadamente una vez al mes. Para lanzar una tú mismo, selecciona al estudiante en tu panel, busca la tarjeta «Pruebas de Math Quest», elige el tipo de prueba y el grado, y haz clic en «Activar prueba». Aparecerá la próxima vez que abra Math Quest.",
   "contactHelp": {
     "heading": "¿Cómo podemos ayudarte?",
     "intro": "Elige el tema más cercano a tu pregunta. Puedes enviarnos un mensaje con el formulario de arriba o escribir a info@codealgoacademy.com; cuantos más detalles incluyas, más rápido podremos ayudarte.",
@@ -286,6 +308,41 @@
         "link": "Prensa y medios"
       }
     }
+  },
+  "pricingIntroNoTrial": "CodeAlgo Academy enseña programación, matemáticas y alfabetización en IA con juegos en 3D que los niños quieren seguir jugando. Las familias pagan cada mes o cada año y tienen el juego completo desde el primer día. Las escuelas y los distritos reciben un precio a medida según el número de estudiantes y de escuelas.",
+  "pricingIncludes": {
+    "heading": "Lo que incluye cada plan familiar",
+    "intro": "Los planes mensual y anual ofrecen a tu hijo la misma experiencia de aprendizaje. El plan anual simplemente cuesta menos a lo largo del año.",
+    "items": [
+      {
+        "title": "Lecciones en forma de juego",
+        "description": "Los niños aprenden conceptos reales de programación jugando en niveles en 3D, con comentarios en cada actividad para que puedan corregir sus errores y seguir adelante."
+      },
+      {
+        "title": "Aprendizaje a su ritmo",
+        "description": "El progreso se guarda automáticamente. Tu hijo puede cerrar sesión y continuar donde lo dejó, y los retos se vuelven más difíciles a medida que mejora."
+      },
+      {
+        "title": "Un panel para padres",
+        "description": "Consulta las lecciones completadas, las insignias obtenidas, el tiempo dedicado y las habilidades que tu hijo está desarrollando, todo en un solo lugar."
+      },
+      {
+        "title": "Control parental",
+        "description": "Establece límites de tiempo de pantalla, aprueba solicitudes de amistad y gestiona la cuenta de cada hijo desde tu propia cuenta de padre o madre."
+      },
+      {
+        "title": "Una cuenta para toda la familia",
+        "description": "Añade más de un hijo en una sola cuenta de padre o madre. Cada niño tiene su propio perfil y su propio progreso."
+      },
+      {
+        "title": "Funciona en los dispositivos que ya tienes",
+        "description": "CodeAlgo Academy funciona en un navegador web moderno en computadoras de escritorio, portátiles, Chromebooks y tabletas."
+      }
+    ]
+  },
+  "pricingSchools": {
+    "heading": "Planes para escuelas y distritos",
+    "body": "Los planes escolares incluyen licencias por aula y en volumen, acceso completo al plan de estudios y herramientas para docentes. Los docentes pueden crear clases, añadir estudiantes con Clever, Google Classroom o de forma manual, asignar lecciones y consultar los informes de progreso de cada estudiante. Cambia a la pestaña Escuela de arriba para pedir un presupuesto, o usa el formulario de compra en volumen para distritos de abajo si compras para varias escuelas."
   },
   "pricingFaq": {
     "heading": "Preguntas sobre precios",
