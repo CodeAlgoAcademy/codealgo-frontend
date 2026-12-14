@@ -113,6 +113,7 @@ const getStudentMathQuestProgressByTeacher = async (studentId: string, classId: 
       totals: Array.isArray(data?.totals) ? data.totals : [],
       recent_rounds: Array.isArray(data?.recent_rounds) ? data.recent_rounds : [],
       challenge: data?.challenge ?? null,
+      diagnosis: data?.diagnosis ?? null,
     };
   } catch (error) {
     console.error(error);

@@ -4,6 +4,7 @@ import { ClassReportSource, teacherReportSource } from "services/classReportSour
 import { IMathQuestReport } from "types/interfaces/teacherstudent.interface";
 import TeacherStudentMathQuest from "@/components/Teachers/students/studentsprogress/mathQuest";
 import MathTests from "@/components/Teachers/students/studentsprogress/mathTests";
+import { MathDiagnosisPanel } from "@/components/Teachers/report/mathDiagnosis";
 
 interface Props {
   classId: string | number;
@@ -16,8 +17,8 @@ interface Props {
 
 const emptyReport: IMathQuestReport = { rows: [], totals: [], recent_rounds: [] };
 
-// One student's math in full: every Math Quest standard they have played and
-// their tests. Reuses the cards from the student progress page.
+// One student's math in full: the grade gap diagnosis, every Math Quest
+// standard they have played and their tests. Reuses the cards from the student progress page.
 export default function MathDetailModal({ classId, studentId, studentName, onClose, source = teacherReportSource }: Props) {
   const { t } = useTranslation("teacher");
   const titleId = useId();
@@ -77,6 +78,7 @@ export default function MathDetailModal({ classId, studentId, studentName, onClo
         </header>
 
         <div className="grid flex-1 grid-cols-1 gap-6 overflow-y-auto p-6 lg:grid-cols-2">
+          {!loading && <MathDiagnosisPanel diagnosis={report.diagnosis} />}
           <TeacherStudentMathQuest report={report} isLoading={loading} />
           <MathTests studentId={studentId} fetchTests={source.mathTests} readOnly={!source.canManageMathTests} />
         </div>
