@@ -5,6 +5,7 @@ import { RootState } from "store/store";
 import { getStudents } from "store/studentSlice"; // Import your fetch action
 import LockModal from "./lockModal";
 import SkipPinCard from "./SkipPinCard";
+import ShowMeHowCard from "./ShowMeHowCard";
 import { useAppDispatch } from "store/hooks";
 import { BaseStudent } from "types/interfaces/teacherstudent.interface";
 import { fetchAllClassAccess, updateCodingAccess } from "store/teacherStudentSlice";
@@ -63,6 +64,7 @@ useEffect(() => {
             <p className="text-slate-500">{t("gameAccessDescription")}</p>
          </header>
          <SkipPinCard />
+         <ShowMeHowCard />
          {students.length > 0 && (
             <div className="mb-6 flex items-center justify-between rounded-3xl border border-slate-100 bg-white p-6 shadow-sm">
                <div className="pr-4">
