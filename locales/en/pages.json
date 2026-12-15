@@ -751,5 +751,45 @@
         }
       ]
     }
-  ]
+  ],
+  "regionalFaq": {
+    "afriqueFrancophone": {
+      "title": "Questions for French-speaking Africa",
+      "intro": "Answers to the questions families and schools in French-speaking Africa ask us most often.",
+      "items": [
+        {
+          "question": "Why is the product designed for a specific age range?",
+          "answer": "CodeAlgo was designed using research in education science, developmental psychology and cognitive learning, to offer a learning experience suited to children's abilities and to the different stages of their development.\n\nThis approach was shaped in particular by our research work with LeanLab Education and by our involvement in initiatives connected to the National Science Foundation (NSF). These experiences helped us better understand learners' needs and the importance of designing learning environments that fit their development, their skills and their pace of learning.\n\nResearch published by the National Academies of Sciences, Engineering, and Medicine (How People Learn II, 2018) also highlights that learning is shaped by cognitive development, prior experience and each learner's own context.\n\nWith this in mind, CodeAlgo offers an experience designed for a target age range and grade levels, with progressive content, exercises and challenges in math, coding and artificial intelligence.\n\nThis age range is above all a teaching guide, not a limit on learning or a restriction on access. Our goal is to provide a relevant, progressive and engaging experience, while recognizing that every child develops at their own pace."
+        },
+        {
+          "question": "What happens when students go past the age range?",
+          "answer": "At CodeAlgo, we see age as an indicator of development, but it should not be a limit on learning. Our approach favors progress based on the skills each student has gained, their level of mastery and their pace of learning.\n\nThis philosophy follows the principles of personalized learning and learning progressions, which are supported by research in education science. Our work with LeanLab Education and our involvement in initiatives connected to the National Science Foundation have also strengthened our thinking on designing learning experiences centered on learners' real needs.\n\nSo when a student goes past the original target age range, they can keep using CodeAlgo as long as the content and challenges match their skill level and learning goals.\n\nIn the long term, our ambition is to grow CodeAlgo into a learning environment that supports students over several years, with increasingly advanced paths in math, coding, artificial intelligence and problem solving.\n\nOur goal is not simply to support children up to a certain age, but to help them build the lasting skills they will need to succeed in an increasingly digital world."
+        },
+        {
+          "question": "How many users does the annual cost cover?",
+          "answer": "CodeAlgo Academy offers pricing options designed for both families and schools.\n\nFor parents, individual subscriptions give children access to the platform so they can build their skills in math, coding and artificial intelligence at their own pace.\n\nFor schools, we offer institutional licenses based on the number of students, the school's learning needs and the computer equipment required.\n\nEvery option gives access to an interactive learning environment with activities, progressive exercises and tools to follow students' performance and progress.\n\nTo see our plans and current prices, please visit our official page: [See CodeAlgo Academy pricing](/pricing)\n\nCustom offers are also available for schools with specific needs or a large number of students."
+        },
+        {
+          "question": "What computer equipment do I need to use CodeAlgo?",
+          "answer": "CodeAlgo Academy was designed to work on different types of devices, so it is easy to use both at home and at school.\n\nThe platform works with a range of devices, including:\n- Computers (PC and Mac).\n- Tablets (iPad and other compatible tablets).\n- Chromebooks.\n- Phones (iPhone and Android devices).\n\nAnother advantage of CodeAlgo is its flexible connectivity: the platform can be used with or without an internet connection, depending on the technical setup and the features available offline.\n\nFor families, this means children can reach their activities on the compatible devices they already have.\n\nFor schools, this flexibility makes CodeAlgo easier to roll out, even where internet access is limited or unreliable.\n\nOur goal is to make digital learning accessible to as many people as possible, whatever equipment they have and however good their internet connection is."
+        },
+        {
+          "question": "Do I need an internet connection to use CodeAlgo?",
+          "answer": "No. CodeAlgo Academy can be used with or without an internet connection, depending on the features available offline.\n\nThis flexibility lets students keep learning even where internet access is limited or unreliable.\n\nFor families and schools alike, this makes the platform easier to reach and helps reduce barriers caused by connectivity.\n\nOur goal is to make digital learning accessible to as many people as possible, whatever equipment they have and however good their internet connection is."
+        },
+        {
+          "question": "How do I access the CodeAlgo Academy platform?",
+          "answer": "CodeAlgo Academy is available on several platforms, so families and schools can choose the way of accessing it that suits them best.\n\nYou can access CodeAlgo in three ways:\n1. On the web: directly from a compatible web browser, on a computer, tablet or phone. [Go to CodeAlgo Academy – Log in](/login)\n2. On the Apple App Store: search for CodeAlgo Academy or download the app directly. [Download on the App Store](https://apps.apple.com/us/app/codealgo/id6753643848)\n3. On the Google Play Store: search for CodeAlgo Academy or download the app directly. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.DevAlgo.codealgoacademy)\n\nWhichever way you choose, users find their learning environment and continue their progress on compatible devices.\n\nThe platform is designed to meet the needs of families, teachers and schools."
+        },
+        {
+          "question": "Does computer equipment need to be replaced every year?",
+          "answer": "Computer equipment is an initial investment meant to make it easier to roll out CodeAlgo in the school.\n\nThe terms for purchasing, owning, managing, maintaining and replacing equipment are agreed with each school as part of the contract.\n\nEquipment the school has already acquired is therefore not meant to be billed again each year.\n\nFrom the second year, the school mainly renews its annual CodeAlgo license and the related services, without paying again for the equipment it already has."
+        },
+        {
+          "question": "Can the subscription grow with the number of students?",
+          "answer": "Yes. CodeAlgo offers a scalable plan that lets schools start with an option that fits their enrollment and increase capacity as the program grows.\n\nSchools can gradually bring in more students and expand their use of the platform according to their learning needs and their growth.\n\nFor schools with a large number of students or specific needs, custom proposals can be prepared based on enrollment, the equipment required and the rollout goals."
+        }
+      ]
+    }
+  }
 }

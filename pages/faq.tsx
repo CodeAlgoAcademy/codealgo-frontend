@@ -7,11 +7,18 @@ import { BiMinus, BiPlus } from "react-icons/bi";
 import { cn } from "utils";
 import { useTranslation } from "react-i18next";
 import Head from "next/head";
-import { useFaqSections } from "constants/faq";
+import { useFaqSections, useRegionalFaq } from "constants/faq";
+import { useVisitorRegion } from "hooks/useVisitorRegion";
+import FaqAnswer from "@/components/faq/FaqAnswer";
 
 const FAQ = () => {
    const { t } = useTranslation("pages");
    const faqSections = useFaqSections();
+   // Extra questions for visitors in a region such as French-speaking Africa.
+   // Shown after load, so they are left out of the structured data below,
+   // which describes the page every visitor gets.
+   const region = useVisitorRegion();
+   const regionalFaq = useRegionalFaq(region);
    const jsonLd = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -61,6 +68,16 @@ const FAQ = () => {
                   ))}
                </section>
             ))}
+
+            {region && regionalFaq && (
+               <section id={region.slug} className="mx-auto mt-14 max-w-[700px] space-y-3 rounded-3xl border-2 border-mainColor/30 bg-mainColor/5 p-6">
+                  <h2 className="font-thabit text-[1.5rem] font-bold">{regionalFaq.title}</h2>
+                  <p className="!mb-6 text-[.95rem] text-black/70">{regionalFaq.intro}</p>
+                  {regionalFaq.items.map((item) => (
+                     <SingleAccordion key={item.question} question={item.question} answer={item.answer} />
+                  ))}
+               </section>
+            )}
          </div>
 
          <Footer />
@@ -104,7 +121,9 @@ const SingleAccordion: FC<AccordionProps> = ({ question, answer }) => {
             )}
          >
             <div className="overflow-hidden">
-               <p className="px-3 py-1 text-[.9rem]">{answer}</p>
+               <div className="space-y-3 px-3 py-1 text-[.9rem]">
+                  <FaqAnswer text={answer ?? ""} />
+               </div>
             </div>
          </div>
       </article>
