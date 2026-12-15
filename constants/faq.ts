@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { FREE_TRIAL_ENABLED } from "@/components/utils/subscriptionUtils";
+import { Region } from "constants/regions";
 
 export type FaqSection = { title: string; items: { question: string; answer: string }[] };
 
@@ -21,4 +22,15 @@ export function useFaqSections(): FaqSection[] {
          .filter((item) => FREE_TRIAL_ENABLED || !item.trial)
          .map(({ question, answer }) => ({ question, answer })),
    }));
+}
+
+export type RegionalFaq = FaqSection & { intro: string };
+
+// The extra FAQ section for a region (see constants/regions.ts), in the
+// current language, or null when there is no region or no text for it.
+export function useRegionalFaq(region: Region | null): RegionalFaq | null {
+   const { t } = useTranslation("pages");
+   if (!region) return null;
+   const faq = t(`regionalFaq.${region.id}`, { returnObjects: true }) as unknown as RegionalFaq;
+   return faq && Array.isArray(faq.items) ? faq : null;
 }
