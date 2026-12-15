@@ -5,11 +5,13 @@ import DropCapsParagraph from "@/components/press/DropCapsParagraph";
 import ImagesContainer from "@/components/press/ImagesContainer";
 import React from "react";
 import { useTranslation } from "react-i18next";
+import BlogHead from "@/components/blog/BlogHead";
 
 export default function HowCodingHelpsKids() {
    const { t } = useTranslation("blog");
    return (
       <section className="press-page min-h-screen w-full bg-[#f7f8ff] font-thabit">
+         <BlogHead slug="How-coding-helps-kids" />
          <Navbar />
 
          <div className="mx-auto mb-14 mt-8 max-w-[1100px] rounded-md bg-white p-3 px-6 shadow-md">

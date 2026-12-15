@@ -48,9 +48,9 @@ const Pricing = () => {
    const jsonLd = {
    "@context": "https://schema.org",
    "@type": "WebPage",
-   name: "Pricing | CodeAlgo Academy",
+   name: "CodeAlgo Academy Pricing: Coding & Math Plans for Kids",
    description:
-      "Explore CodeAlgo Academy pricing plans for parents and schools.",
+      "CodeAlgo Academy plans for families and schools: coding, math and AI games for grades K-8. Pay monthly or yearly. 3-day free trial, no credit card.",
    url: "https://codealgoacademy.com/pricing",
    isPartOf: {
       "@type": "WebSite",

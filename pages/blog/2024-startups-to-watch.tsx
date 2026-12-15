@@ -8,11 +8,13 @@ import Link from "@/components/press/Link";
 import RelatedArticles from "@/components/press/RelatedArticles";
 import React from "react";
 import { useTranslation } from "react-i18next";
+import BlogHead from "@/components/blog/BlogHead";
 
 export default function StartupsToWatch() {
    const { t } = useTranslation("blog");
    return (
       <section className="press-page min-h-screen w-full bg-[#f7f8ff] font-thabit">
+         <BlogHead slug="2024-startups-to-watch" />
          <Navbar />
 
          <div className="mx-auto mb-14 mt-8 max-w-[1100px] rounded-md bg-white p-3 px-6 shadow-md">
