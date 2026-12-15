@@ -1,4 +1,5 @@
 import { getReferral, getVisitorId } from "./referral";
+import { capturePostHog } from "./posthog";
 
 /**
  * First party analytics for admin.codealgoacademy.com.
@@ -589,6 +590,9 @@ export function onRouteChange() {
 
 /** Custom event. Keep props flat and small (strings, numbers, booleans). */
 export function track(name: string, props?: Record<string, string | number | boolean | null | undefined>) {
-   if (typeof window === "undefined" || !enabled) return;
+   if (typeof window === "undefined") return;
+   // PostHog applies its own opt outs and student rules, see utils/posthog.ts.
+   capturePostHog(name, props);
+   if (!enabled) return;
    push({ t: "custom", n: clip(name, 80), props: props || undefined });
 }

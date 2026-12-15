@@ -22,6 +22,7 @@ import i18n, { detectLanguage, loadTranslations, syncLanguageToBackend } from ".
 import { captureReferral } from "utils/referral";
 import { trackSiteVisit } from "utils/siteVisit";
 import { initAnalytics, onRouteChange } from "utils/siteTracker";
+import { initPostHog, onPostHogRouteChange } from "utils/posthog";
 import { socials } from "@/components/home/new-home/footer";
 import { organizationSchema, SITE_URL } from "constants/seo";
 
@@ -91,6 +92,16 @@ function MyApp({ Component, pageProps }: AppProps) {
       router.events.on("routeChangeComplete", onRouteChange);
       return () => {
          router.events.off("routeChangeComplete", onRouteChange);
+      };
+   }, [router.events]);
+
+   // PostHog product analytics, see utils/posthog.ts. Does nothing unless
+   // NEXT_PUBLIC_POSTHOG_KEY is set, and never tracks students.
+   useEffect(() => {
+      initPostHog();
+      router.events.on("routeChangeComplete", onPostHogRouteChange);
+      return () => {
+         router.events.off("routeChangeComplete", onPostHogRouteChange);
       };
    }, [router.events]);
 
