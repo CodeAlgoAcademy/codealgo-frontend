@@ -6,11 +6,13 @@ import Header from "@/components/press/Header";
 import ImagesContainer from "@/components/press/ImagesContainer";
 import React from "react";
 import { useTranslation } from "react-i18next";
+import BlogHead from "@/components/blog/BlogHead";
 
 const CodeAlgoJoinsGoodieNation = () => {
    const { t } = useTranslation("blog");
    return (
       <section className="min-h-screen w-full bg-[#f7f8ff] font-thabit">
+         <BlogHead slug="urgent-need-for-diversity-and-inclusion-in-coding" />
          <Navbar />
          <Header
             body={t("diversityInCoding.title")}

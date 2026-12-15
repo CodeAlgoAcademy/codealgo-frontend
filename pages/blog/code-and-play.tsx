@@ -5,11 +5,13 @@ import Header from "@/components/press/Header";
 import ImagesContainer from "@/components/press/ImagesContainer";
 import React from "react";
 import { useTranslation } from "react-i18next";
+import BlogHead from "@/components/blog/BlogHead";
 
 const CoDesigResearchProgram = () => {
    const { t } = useTranslation("blog");
    return (
       <section className="min-h-screen w-full bg-[#f7f8ff] font-thabit">
+         <BlogHead slug="code-and-play" />
          <Navbar />
          <Header
             body={t("codeAndPlay.subtitle")}
