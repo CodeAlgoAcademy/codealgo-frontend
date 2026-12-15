@@ -481,5 +481,315 @@
         }
       ]
     }
-  ]
+  ],
+  "guides": {
+    "about": {
+      "heading": "Cómo funciona CodeAlgo Academy",
+      "intro": "CodeAlgo Academy es una plataforma de aprendizaje donde los niños adquieren habilidades reales de programación jugando. La usan familias en casa y docentes en el aula, y se basa en unas pocas ideas sencillas.",
+      "topics": [
+        {
+          "title": "Aprender jugando",
+          "body": "Las lecciones ocurren dentro de un juego en 3D. Los estudiantes resuelven retos escribiendo instrucciones para su personaje, y el juego responde al instante: ven qué funcionó y corrigen lo que no. Los niños se mantienen motivados porque quieren llegar al siguiente nivel, y mientras tanto practican conceptos reales de programación."
+        },
+        {
+          "title": "De los bloques a Python",
+          "body": "Los principiantes empiezan con la programación por bloques: unen instrucciones y aprenden cómo funcionan las secuencias, los bucles y las condiciones. Cuando están listos, pasan a Python y empiezan a escribir código real. La forma de pensar es la misma de una etapa a otra, así que cada paso se apoya en el anterior."
+        },
+        {
+          "title": "Programación, matemáticas e IA juntas",
+          "body": "Programar es una forma práctica de usar las matemáticas. Mientras juegan, los estudiantes cuentan, miden, detectan patrones y razonan paso a paso, y descubren cómo funciona la inteligencia artificial y cómo usarla de forma responsable. El objetivo son niños que resuelven problemas con confianza, no solo niños que siguen instrucciones."
+        },
+        {
+          "title": "Pensado para las familias",
+          "body": "Los padres crean una cuenta, añaden un perfil para cada hijo y siguen su progreso desde un panel para padres. Pueden ver lo que su hijo ha completado y cuánto tiempo ha dedicado, y pueden fijar límites de tiempo de pantalla que se adapten a su hogar."
+        },
+        {
+          "title": "Pensado para el aula",
+          "body": "Los docentes crean sus clases y añaden a sus estudiantes con Clever, Google Classroom o de forma manual. Los más pequeños pueden iniciar sesión con tarjetas impresas con código QR. Los informes de progreso muestran quién necesita apoyo y quién está listo para más, y CodeAlgo funciona en el navegador, en los Chromebooks y computadoras que las escuelas ya tienen."
+        },
+        {
+          "title": "Con quién trabajamos",
+          "body": "CodeAlgo Academy la usan padres que enseñan en casa, docentes de aula, y también escuelas, distritos, redes de escuelas chárter y programas extraescolares. Sea cual sea el entorno, el objetivo es el mismo: dar a cada niño una oportunidad justa de aprender cómo se crea la tecnología y la confianza para crearla por sí mismo. Si quieres llevar CodeAlgo a tu familia o a tu escuela, nuestro equipo estará encantado de ayudarte a empezar."
+        },
+        {
+          "title": "Un camino hacia oportunidades reales",
+          "body": "Nuestro trabajo no termina en el último nivel. Los estudiantes aprenden a pensar los problemas, a escribir programas reales y después a poner esas habilidades en práctica en prácticas con empresas. Estamos en Kansas City, Missouri, y nos comprometemos a abrir las carreras tecnológicas a estudiantes que con demasiada frecuencia han quedado fuera de ellas."
+        }
+      ]
+    },
+    "parents": {
+      "heading": "Guía para padres: programar en casa",
+      "intro": "No necesitas saber programar para ayudar a tu hijo a aprender. Lo que más importa es una rutina constante, un entorno seguro y un padre o una madre que muestre interés. Estos son los hábitos que más ayudan.",
+      "topics": [
+        {
+          "title": "Cómo empezar",
+          "body": "Crea primero tu cuenta de padre o madre y luego añade un perfil para cada hijo. Siéntate con tu hijo durante la primera sesión para ver cómo funciona el juego y cómo es una lección. Deja que él maneje el ratón o la tableta mientras tú haces preguntas. Diez o quince minutos bastan para un primer intento, y parar mientras todavía es divertido hace que quiera volver."
+        },
+        {
+          "title": "Seguridad en línea",
+          "body": "Mantén el dispositivo en una habitación común, como la cocina o la sala, sobre todo con los más pequeños. Usa una contraseña que tu hijo pueda recordar pero que otros no puedan adivinar, y recuérdale que nunca la comparta. Revisad juntos las solicitudes de amistad y hablad de por qué solo nos conectamos con personas que conocemos. Haz que sea normal que tu hijo te cuente cuando algo en internet le parezca raro."
+        },
+        {
+          "title": "Gestionar el tiempo de pantalla",
+          "body": "Las sesiones cortas y regulares funcionan mejor que una larga. Veinte o treinta minutos, tres o cuatro veces por semana, es un buen ritmo para la mayoría de los niños. Acordad el horario de antemano para que haya menos discusiones a la hora de parar. Puedes fijar límites de tiempo de pantalla desde tu cuenta, y ayuda equilibrar la programación con el juego al aire libre, la lectura y el descanso."
+        },
+        {
+          "title": "Seguir el progreso",
+          "body": "Abre tu panel de padres una vez por semana y mira lo que tu hijo completó, cuánto tiempo dedicó y qué habilidades está desarrollando. Busca tendencias con el tiempo: una semana con poco progreso suele significar que un nivel es demasiado difícil o que el interés está bajando. Usa lo que ves para iniciar una conversación, no para vigilarlo."
+        },
+        {
+          "title": "Fomentar el aprendizaje",
+          "body": "Elogia el esfuerzo y la constancia más que la rapidez. Cuando tu hijo se atasque, pregúntale qué ha probado y qué podría cambiar, en lugar de darle la respuesta. Equivocarse con el código y corregirlo es como aprende todo programador, así que trata los errores como una parte normal del trabajo. Celebra las insignias y los niveles terminados, y pide a tu hijo que te enseñe lo que ha aprendido."
+        },
+        {
+          "title": "Cuando tu hijo se frustra",
+          "body": "Todo el que aprende se encuentra alguna vez con un nivel que parece imposible. Cuando pase, propón un breve descanso y luego volved a leer el problema juntos en voz alta. Pide a tu hijo que explique paso a paso lo que debería hacer el código, porque decirlo en voz alta a menudo revela el error. Si sigue atascado, no pasa nada por dejar el nivel para otro día. Recuérdale un reto que antes le parecía difícil y ahora le parece fácil. Aprender a seguir adelante a pesar de la frustración es una de las cosas más útiles que enseña la programación."
+        },
+        {
+          "title": "Actividades de programación en familia",
+          "body": "Las ideas de la programación encajan en la vida diaria. Pide a tu hijo que escriba instrucciones exactas, paso a paso, para preparar un sándwich; luego síguelas al pie de la letra y reíros de lo que sale mal. Dibujad un laberinto en papel y guiaos el uno al otro usando solo «adelante», «izquierda» y «derecha». Turnaos en un nivel o dejad que un hermano mayor guíe a uno menor. Estos juegos desarrollan la misma forma de pensar que las lecciones."
+        }
+      ]
+    },
+    "educators": {
+      "heading": "Guía para docentes: programar en el aula",
+      "intro": "No necesitas formación en informática para enseñar con CodeAlgo Academy. La plataforma aporta el contenido, y tu tiempo se dedica a los estudiantes. Estas prácticas ayudan a que una clase de programación funcione bien desde la primera semana.",
+      "topics": [
+        {
+          "title": "Planificar con el plan de estudios",
+          "body": "Empieza por decidir qué quieres que tus estudiantes sepan hacer al final del periodo y planifica hacia atrás. Usa la guía del plan de estudios para ver en qué orden llegan los conceptos y dónde se conectan las lecciones con estándares como TEKS, CCSS y B.E.S.T. Combina la programación con una materia que ya enseñas, como matemáticas, para que apoye tus planes en lugar de competir con ellos."
+        },
+        {
+          "title": "Gestionar el aula",
+          "body": "Crea tu clase antes de la primera sesión y añade a tus estudiantes con Clever, Google Classroom o de forma manual. Imprime tarjetas de acceso con código QR para los más pequeños, para que iniciar sesión no se coma la lección. Acordad rutinas sencillas: dónde se guardan los dispositivos, qué hacer cuando alguien se atasca y cómo pedir ayuda. Muchos docentes usan la regla «pregunta a tres compañeros antes que a mí»."
+        },
+        {
+          "title": "Usar las herramientas de evaluación",
+          "body": "Revisa los datos de progreso durante la lección, no solo después. Un vistazo muestra quién va muy por delante y quién lleva demasiado tiempo en el mismo nivel. Úsalo para decidir con quién hablar brevemente hoy. Pide a los estudiantes que expliquen su solución en voz alta: un estudiante que puede describir la lógica la ha entendido."
+        },
+        {
+          "title": "Planes de lección que funcionan",
+          "body": "Una buena lección de programación tiene tres partes. Empieza con un calentamiento de cinco minutos, lejos de la pantalla, que presente la idea del día. Deja después la mayor parte del tiempo para que los estudiantes avancen por los niveles a su ritmo, ya que las rutas adaptativas mantienen a cada uno en la dificultad adecuada. Termina pidiendo a dos o tres estudiantes que compartan lo que resolvieron y lo que les costó."
+        },
+        {
+          "title": "Compartir los informes de progreso",
+          "body": "Los informes de progreso son más útiles cuando llevan a la acción. Revísalos cada semana o cada dos semanas para detectar a los estudiantes que necesitan apoyo y a los que están listos para un reto más difícil. Llévalos a las reuniones con familias y a las conversaciones con la dirección, para que familias y responsables vean el progreso a lo largo del tiempo y no solo una nota final."
+        },
+        {
+          "title": "Apoyar a cada estudiante",
+          "body": "Una clase de programación siempre tiene niveles de experiencia muy distintos, desde quien nunca ha escrito una línea hasta quien programa en casa. Deja que los estudiantes avancen a su ritmo en lugar de mantener a todos en el mismo nivel. Empareja a un estudiante seguro con otro que duda, y alternad quién maneja el teclado para que ambos sigan implicados. A quienes terminan pronto, pídeles que resuelvan el mismo nivel de otra forma o que expliquen su solución a un compañero. A quienes les cuesta, acorta el objetivo del día y celebra cada nivel que completen."
+        },
+        {
+          "title": "Programar el tiempo de programación",
+          "body": "La constancia importa más que la duración. Dos o tres sesiones de veinte a treinta minutos por semana suelen dar un progreso más estable que un único bloque largo. Pon la programación en el horario como un espacio fijo y ten un plan alternativo para los días en que fallen los dispositivos o la red. CodeAlgo funciona en el navegador, en los Chromebooks y computadoras que tu escuela ya tiene."
+        }
+      ]
+    },
+    "pricing": {
+      "heading": "Cómo elegir el plan adecuado",
+      "intro": "El plan adecuado depende de quién va a aprender y durante cuánto tiempo. Así puedes pensarlo antes de suscribirte.",
+      "topics": [
+        {
+          "title": "¿Mensual o anual?",
+          "body": "Los dos planes familiares dan a tu hijo el mismo juego, las mismas lecciones y las mismas herramientas para padres. El plan mensual es la opción flexible si quieres ver cómo responde tu hijo a la programación antes de comprometerte. El plan anual cuesta menos en doce meses y conviene a las familias que ya saben que la programación formará parte de su rutina semanal. Aprender a programar es una habilidad gradual, así que la mayoría de los niños aprovechan más una práctica constante durante muchos meses que un esfuerzo corto."
+        },
+        {
+          "title": "Si tienes más de un hijo",
+          "body": "Cada niño aprende en su propio perfil, con su propio progreso, niveles y logros, así que hermanos de distintas edades pueden avanzar a ritmos diferentes. Gestionas a todos tus hijos desde una sola cuenta, lo que significa un solo acceso para ti y un solo lugar para ver cómo va cada uno."
+        },
+        {
+          "title": "Qué esperar después de suscribirte",
+          "body": "Elige un plan arriba e inicia sesión en tu cuenta de padre o madre para completar el pago. Después añade el perfil de tu hijo y ya puede empezar a jugar. La primera semana es un buen momento para hacer una sesión con él, fijar un horario regular y acordar el tiempo de pantalla. A partir de ahí, un vistazo semanal a tu panel basta para seguir su progreso."
+        },
+        {
+          "title": "Elegir como escuela o distrito",
+          "body": "Las escuelas suelen empezar con una pregunta sencilla: ¿cuántos estudiantes y cuántas aulas? Ten esas cifras a mano cuando pidas un presupuesto, junto con los grados que participan y si usas Clever o Google Classroom para las listas de estudiantes. Los distritos que compran para varias escuelas deben usar el formulario de compra en volumen, para que el precio refleje el número total de escuelas."
+        },
+        {
+          "title": "Preguntas antes de decidir",
+          "body": "Algunas preguntas facilitan la elección. ¿Cuántos niños van a aprender y qué edad tienen? ¿Cuántos días por semana pueden practicar de verdad? ¿Quieres probar la programación durante poco tiempo primero o lo planeas para todo el curso escolar? Si eres docente o directivo, ¿quién más tiene que aprobar la compra y cuándo empieza tu año presupuestario? Tener estas respuestas te ayudará a elegir con confianza y ayudará a nuestro equipo a darte un presupuesto preciso."
+        },
+        {
+          "title": "Sacar el máximo partido a tu plan",
+          "body": "Elijas el plan que elijas, los resultados llegan con el uso regular. Dos o tres sesiones cortas por semana, un padre, una madre o un docente que siga el progreso y un poco de ánimo cuando un nivel parezca difícil harán más por un niño que cualquier función. Si no sabes qué plan te conviene, envíanos un mensaje y te ayudaremos a decidir."
+        }
+      ]
+    },
+    "devForum": {
+      "heading": "Cómo aprovechar al máximo un taller",
+      "intro": "Un taller funciona mejor cuando se planifica en torno a los objetivos de tu escuela. Un poco de preparación antes de la sesión y un plan claro para después ayudan a que la formación se traslade a la enseñanza diaria.",
+      "topics": [
+        {
+          "title": "Antes de la sesión",
+          "body": "Decide qué quieres que los docentes sepan hacer al terminar. Comparte tus grados, los dispositivos que usáis y cómo se gestionan las listas de estudiantes, para que la sesión se adapte a vuestra configuración. Pide a los docentes que traigan una computadora portátil y, si ya tienen clases, sus listas reales de estudiantes. Trabajar con las cuentas de sus propios estudiantes hace la práctica mucho más útil que una demostración."
+        },
+        {
+          "title": "Durante la sesión",
+          "body": "Espera trabajo práctico, no una charla. Los docentes aprovechan más el tiempo que dedican a crear ellos mismos una clase, asignar una lección y leer un informe de progreso. También ayuda jugar algunos niveles como estudiante, porque ver lo que ven los alumnos facilita ayudarlos después. Anima a hacer preguntas sobre vuestras propias aulas a medida que surjan."
+        },
+        {
+          "title": "Después de la sesión",
+          "body": "Planifica una primera lección de programación en la semana siguiente, mientras la formación está fresca. Elige a uno o dos docentes como referentes para sus compañeros y fija un breve seguimiento unas semanas después para compartir lo que funciona. Las escuelas que programan un repaso cada trimestre suelen mantener el impulso, sobre todo cuando llega personal nuevo."
+        },
+        {
+          "title": "Quién debería asistir",
+          "body": "Los talleres son más eficaces cuando las personas que usarán la plataforma aprenden juntas. Invita a los docentes que darán las lecciones e incluye a alguien de la dirección o de coordinación, para que las decisiones sobre horarios y dispositivos puedan tomarse allí mismo. Si tu escuela tiene personal técnico que gestiona las listas de estudiantes o los Chromebooks, tráelo también. Una sesión compartida significa que todos escuchan las mismas indicaciones, y los docentes salen sabiendo a quién preguntar cuando surja una duda."
+        },
+        {
+          "title": "Preguntas que vale la pena hacer",
+          "body": "Ven con situaciones reales de tus aulas. ¿Cómo agrupar a estudiantes con distinta experiencia? ¿Cómo es un buen primer mes? ¿Cómo compartimos el progreso con las familias? Cuanto más concreta sea la pregunta, más útil será la respuesta para tu equipo."
+        },
+        {
+          "title": "Elegir la sesión adecuada",
+          "body": "Los equipos que no conocen la plataforma deberían empezar por la introducción. Los docentes que ya usan CodeAlgo desde hace un tiempo sacarán más provecho de la sesión de buenas prácticas, y el inicio rápido es ideal para un equipo con poco tiempo. Si tu equipo tiene experiencias diferentes, avísanos y te sugeriremos cómo dividir el grupo."
+        }
+      ]
+    },
+    "internships": {
+      "heading": "Cómo destacar al presentar tu solicitud",
+      "intro": "Las empresas no esperan que los estudiantes lo sepan todo. Buscan personas que piensen con claridad, sigan aprendiendo y trabajen bien con los demás. Estos hábitos te ayudarán a demostrarlo.",
+      "topics": [
+        {
+          "title": "Guarda un registro de lo que creas",
+          "body": "Cada vez que termines un proyecto o resuelvas un problema difícil, anota qué era, qué probaste y qué funcionó al final. Una lista corta de ejemplos reales es el comienzo de un portafolio. Cuando alguien te pregunte qué sabes hacer, tendrás historias concretas que contar en lugar de una respuesta general."
+        },
+        {
+          "title": "Practica explicar tu código",
+          "body": "Saber explicar tu razonamiento importa tanto como llegar a la respuesta correcta. Elige un problema que hayas resuelto y descríbelo en voz alta a un familiar, un docente o un amigo: cuál era el objetivo, cómo lo dividiste en pasos y dónde te atascaste. Si ellos te entienden, un entrevistador también lo hará."
+        },
+        {
+          "title": "Acostúmbrate a estar atascado",
+          "body": "Los programadores profesionales pasan gran parte del día arreglando cosas que todavía no funcionan. Cuando tu código falle, lee el error, cambia una sola cosa cada vez y vuelve a probar. Aprender a mantener la calma y avanzar paso a paso en un problema es una de las habilidades más valiosas que puedes aportar a un equipo."
+        },
+        {
+          "title": "Crea buenos hábitos de trabajo desde ahora",
+          "body": "Sé puntual, termina lo que empiezas y pide ayuda cuando la necesites. Practica escribir mensajes claros y educados, porque gran parte del trabajo en tecnología se hace por escrito. Hacer un nivel con un compañero es una buena práctica del trabajo en equipo que exige cualquier práctica profesional."
+        },
+        {
+          "title": "Prepara un currículum sencillo",
+          "body": "Una página es suficiente. Incluye tu escuela, los lenguajes de programación que has usado, las horas de programación que has completado y dos o tres proyectos de los que estés orgulloso. Pide a un docente o a un familiar que lo lea y revise los errores antes de enviarlo."
+        },
+        {
+          "title": "Sigue aprendiendo mientras esperas",
+          "body": "No dejes de practicar después de presentar tu solicitud. Sigue resolviendo problemas y ampliando tu registro de proyectos, para estar listo para hablar de tu trabajo más reciente cuando una empresa se ponga en contacto contigo."
+        },
+        {
+          "title": "Haz buenas preguntas",
+          "body": "Una entrevista va en las dos direcciones. Lleva algunas preguntas sobre en qué trabajan los becarios, de quién aprenden y cómo es un día normal. La curiosidad demuestra que te importa el trabajo y no solo el puesto."
+        }
+      ]
+    },
+    "learnMore": {
+      "heading": "Cómo empezar a aprender a programar",
+      "intro": "Cualquiera puede aprender a programar, y no hace falta ser un genio de las matemáticas ni tener una computadora cara. Lo que necesitas es un buen punto de partida y práctica regular. Este es un camino que funciona para la mayoría de los principiantes.",
+      "topics": [
+        {
+          "title": "Empieza con bloques",
+          "body": "La programación por bloques te permite crear programas uniendo bloques de colores en lugar de escribir. Aprendes las grandes ideas, como las secuencias, los bucles y las condiciones, sin preocuparte por la ortografía o la puntuación. Es la forma más fácil de ver cómo una computadora sigue instrucciones, y es por donde empiezan muchos programadores jóvenes."
+        },
+        {
+          "title": "Pasa a un lenguaje real",
+          "body": "Cuando las ideas te resulten familiares, prueba un lenguaje de texto. Python es una primera opción popular porque su código se lee casi como inglés. La lógica que aprendiste con bloques sigue siendo la misma; solo cambia la forma de escribirla, así que el salto es más pequeño de lo que parece."
+        },
+        {
+          "title": "Practica poco, pero a menudo",
+          "body": "Programar es una habilidad, como tocar un instrumento o practicar un deporte. Veinte minutos varias veces por semana valen más que una sesión larga al mes. Cada vez que practicas, tu cerebro detecta patrones más rápido y recuerda mejor cómo encajan las piezas."
+        },
+        {
+          "title": "Aprende a disfrutar corrigiendo errores",
+          "body": "Todos los programadores cometen errores, incluso los expertos. Un error en el código se llama bug, y encontrarlo y corregirlo se llama depuración. Cuando algo no funcione, lee el mensaje, cambia una cosa y vuelve a intentarlo. Cada bug que corriges te enseña algo que no olvidarás."
+        },
+        {
+          "title": "Crea cosas que te importen",
+          "body": "Aprendes más rápido cuando haces algo que de verdad quieres. Puede ser un juego sencillo, un cuestionario para tus amigos o un dibujo hecho con código. Empieza por algo pequeño, termínalo y luego mejóralo un poco. Los proyectos pequeños terminados enseñan más que los grandes que nunca se acaban."
+        },
+        {
+          "title": "Usa las matemáticas y la lógica por el camino",
+          "body": "La programación y las matemáticas se ayudan entre sí. Contar, los patrones, las coordenadas y resolver las cosas paso a paso aparecen en el código. Muchos estudiantes descubren que las matemáticas tienen más sentido después de usarlas para mover un personaje o subir una puntuación."
+        },
+        {
+          "title": "Lo que necesitas para empezar",
+          "body": "Puedes empezar con muy poco. Basta una computadora, un Chromebook o una tableta con navegador web, y no tienes que instalar nada complicado. Reserva un horario regular, busca un lugar tranquilo para concentrarte y ten un cuaderno a mano para tus ideas y lo que quieras recordar. Lo más importante que puedes traer es curiosidad. Si te gusta resolver acertijos, construir cosas o preguntarte cómo funcionan, ya piensas como un programador."
+        },
+        {
+          "title": "Aprende con otras personas",
+          "body": "Comparte lo que creas con tu familia, tus compañeros o un docente. Explicar tu código a otra persona te ayuda a entenderlo mejor, y ver cómo otros resolvieron el mismo problema te da nuevas ideas. La mayor parte del software del mundo lo crean equipos, así que aprender juntos es una buena práctica para la vida real."
+        }
+      ]
+    },
+    "caseStudies": {
+      "heading": "Por qué programar impulsa el progreso en matemáticas",
+      "intro": "La programación y las matemáticas se basan en los mismos hábitos de pensamiento. Por eso el tiempo dedicado a resolver problemas de programación puede reflejarse en progreso en la clase de matemáticas, y por eso analizamos los resultados de matemáticas junto con la actividad de programación.",
+      "topics": [
+        {
+          "title": "Los problemas se dividen en pasos",
+          "body": "Para escribir un programa, un estudiante tiene que dividir una tarea en pasos pequeños y ponerlos en el orden correcto. Es la misma habilidad que exige un problema de varios pasos o un cálculo largo. Practicarla en un juego, donde cada paso da una respuesta inmediata, hace que el hábito sea más fácil de llevar a las matemáticas."
+        },
+        {
+          "title": "Las matemáticas se usan, no solo se estudian",
+          "body": "En un reto de programación, los números tienen una tarea. Los estudiantes cuentan movimientos, trabajan con coordenadas y ángulos, usan variables y repiten patrones con bucles. Usar un concepto para alcanzar un objetivo le da sentido, y los estudiantes recuerdan mejor una idea que han puesto en práctica."
+        },
+        {
+          "title": "Los errores forman parte del aprendizaje",
+          "body": "El código rara vez funciona a la primera. Los estudiantes aprenden a probar una idea, ver qué salió mal y volver a intentarlo sin rendirse. Esa constancia importa en matemáticas, donde muchos estudiantes se detienen en la primera respuesta incorrecta. La programación les da un espacio seguro para practicar equivocarse y recuperarse."
+        },
+        {
+          "title": "Cada estudiante trabaja en su nivel",
+          "body": "Cuando los retos se ajustan al grado del estudiante y se adaptan a medida que mejora, quienes van atrasados pueden ponerse al día sin quedarse fuera, y quienes van adelantados siguen teniendo retos. El trabajo constante en el nivel de dificultad adecuado es lo que produce progreso a lo largo de un semestre."
+        },
+        {
+          "title": "La confianza abre la siguiente puerta",
+          "body": "Un estudiante que ha resuelto cientos de problemas empieza a verse como alguien capaz de hacer cosas difíciles. Esa confianza influye en los cursos que elige, en si sigue con las matemáticas y en si una carrera tecnológica le parece posible. Las habilidades importan, y creer que esas habilidades están a su alcance también."
+        },
+        {
+          "title": "Qué ayuda a las escuelas a ver progreso",
+          "body": "Las escuelas que más progresan suelen compartir algunas prácticas. Dan a la programación un lugar fijo en la semana en lugar de tratarla como un premio ocasional. Los docentes revisan los datos de progreso e intervienen pronto cuando un estudiante se estanca. La dirección se mantiene implicada y protege los dispositivos y el tiempo. Las familias saben lo que están creando sus hijos. Nada de esto es complicado, pero tiene que ser constante, y la práctica constante es lo que convierte una herramienta prometedora en resultados medibles."
+        },
+        {
+          "title": "Cómo leer los resultados de esta página",
+          "body": "Las cifras de arriba provienen de los registros de la plataforma y de informes de evaluación compartidos por escuelas asociadas, y cada una indica su fuente. Los datos de progreso corresponden a las escuelas y periodos que se muestran. Los resultados en cualquier escuela dependen de con qué frecuencia practican los estudiantes y de cómo se usa el programa en clase, así que compartimos estas cifras como prueba de lo que puede lograr un uso constante."
+        }
+      ]
+    }
+  },
+  "regionalFaq": {
+    "afriqueFrancophone": {
+      "title": "Preguntas para el África francófona",
+      "intro": "Respuestas a las preguntas que más nos hacen las familias y las escuelas del África francófona.",
+      "items": [
+        {
+          "question": "¿Por qué el producto está pensado para una franja de edad?",
+          "answer": "CodeAlgo se diseñó a partir de la investigación en ciencias de la educación, psicología del desarrollo y aprendizaje cognitivo, para ofrecer una experiencia educativa adaptada a las capacidades y a las distintas etapas del desarrollo de los niños.\n\nEste enfoque se nutrió en particular de nuestro trabajo de investigación con LeanLab Education y de nuestra participación en iniciativas vinculadas a la National Science Foundation (NSF). Estas experiencias nos ayudaron a entender mejor las necesidades de los estudiantes y la importancia de diseñar entornos educativos adaptados a su desarrollo, sus habilidades y su ritmo de aprendizaje.\n\nLas investigaciones publicadas por las National Academies of Sciences, Engineering, and Medicine (How People Learn II, 2018) también destacan que el aprendizaje depende del desarrollo cognitivo, de las experiencias previas y del contexto de cada estudiante.\n\nCon esta perspectiva, CodeAlgo ofrece una experiencia pensada para una franja de edad y unos grados concretos, con contenidos, ejercicios y retos progresivos de matemáticas, programación e inteligencia artificial.\n\nEsta franja es ante todo una referencia pedagógica, no un límite al aprendizaje ni una restricción de acceso. Nuestro objetivo es garantizar una experiencia relevante, progresiva y estimulante, reconociendo que cada niño avanza a su propio ritmo."
+        },
+        {
+          "question": "¿Qué pasa cuando los estudiantes superan la franja de edad?",
+          "answer": "En CodeAlgo consideramos que la edad es un indicador de desarrollo, pero no debe ser un límite para aprender. Nuestro enfoque prioriza un avance basado en las habilidades adquiridas, el nivel de dominio y el ritmo de aprendizaje de cada estudiante.\n\nEsta filosofía sigue los principios del aprendizaje personalizado y de las progresiones de aprendizaje, respaldados por la investigación en ciencias de la educación. Nuestro trabajo con LeanLab Education y nuestra participación en iniciativas vinculadas a la National Science Foundation también han reforzado nuestra reflexión sobre cómo diseñar experiencias educativas centradas en las necesidades reales de los estudiantes.\n\nAsí, cuando un estudiante supera la franja de edad prevista, puede seguir usando CodeAlgo mientras los contenidos y los retos correspondan a su nivel de habilidades y a sus objetivos de aprendizaje.\n\nA largo plazo, nuestra ambición es convertir CodeAlgo en un entorno de aprendizaje que acompañe a los estudiantes durante varios años, con itinerarios cada vez más avanzados de matemáticas, programación, inteligencia artificial y resolución de problemas.\n\nNuestro objetivo no es solo acompañar a los niños hasta cierta edad, sino ayudarles a desarrollar de forma duradera las habilidades que necesitarán para tener éxito en un mundo cada vez más digital."
+        },
+        {
+          "question": "¿A cuántos usuarios cubre el costo anual?",
+          "answer": "CodeAlgo Academy ofrece opciones de precio pensadas tanto para familias como para escuelas.\n\nPara los padres, las suscripciones individuales dan a los niños acceso a la plataforma para desarrollar sus habilidades de matemáticas, programación e inteligencia artificial a su propio ritmo.\n\nPara las escuelas, ofrecemos licencias institucionales adaptadas al número de estudiantes, a las necesidades pedagógicas y al equipo informático necesario.\n\nCada opción da acceso a un entorno de aprendizaje interactivo con actividades, ejercicios progresivos y herramientas para seguir el rendimiento y el progreso de los estudiantes.\n\nPara consultar nuestros planes y precios actualizados, visita nuestra página oficial: [Ver los precios de CodeAlgo Academy](/pricing)\n\nTambién hay ofertas personalizadas para escuelas con necesidades específicas o con muchos estudiantes."
+        },
+        {
+          "question": "¿Qué equipo informático se necesita para usar CodeAlgo?",
+          "answer": "CodeAlgo Academy se diseñó para funcionar en distintos tipos de dispositivos, para que sea fácil de usar tanto en casa como en la escuela.\n\nLa plataforma es compatible con varios equipos, entre ellos:\n- Computadoras (PC y Mac).\n- Tabletas (iPad y otras tabletas compatibles).\n- Chromebooks.\n- Teléfonos (iPhone y dispositivos Android).\n\nOtra ventaja de CodeAlgo es su flexibilidad de conexión: la plataforma puede usarse con o sin conexión a internet, según la configuración técnica y las funciones disponibles sin conexión.\n\nPara las familias, esto permite que los niños accedan a sus actividades en los dispositivos compatibles que ya tienen.\n\nPara las escuelas, esta flexibilidad facilita la implantación de CodeAlgo, incluso donde el acceso a internet es limitado o irregular.\n\nNuestro objetivo es hacer que el aprendizaje digital llegue al mayor número de personas posible, sea cual sea el equipo disponible o la calidad de la conexión a internet."
+        },
+        {
+          "question": "¿Se necesita conexión a internet para usar CodeAlgo?",
+          "answer": "No. CodeAlgo Academy puede usarse con o sin conexión a internet, según las funciones disponibles sin conexión.\n\nEsta flexibilidad permite a los estudiantes seguir aprendiendo incluso donde el acceso a internet es limitado o irregular.\n\nTanto para las familias como para las escuelas, esto facilita el acceso a la plataforma y ayuda a reducir los obstáculos relacionados con la conectividad.\n\nNuestro objetivo es hacer que el aprendizaje digital llegue al mayor número de personas posible, sea cual sea el equipo disponible o la calidad de la conexión a internet."
+        },
+        {
+          "question": "¿Cómo accedo a la plataforma CodeAlgo Academy?",
+          "answer": "CodeAlgo Academy está disponible en varias plataformas, para que familias y escuelas elijan la forma de acceso que mejor les convenga.\n\nPuedes acceder a CodeAlgo de tres formas:\n1. En la web: directamente desde un navegador compatible, en computadora, tableta o teléfono. [Ir a CodeAlgo Academy – Iniciar sesión](/login)\n2. En el App Store de Apple: busca CodeAlgo Academy o descarga la aplicación directamente. [Descargar en el App Store](https://apps.apple.com/us/app/codealgo/id6753643848)\n3. En Google Play Store: busca CodeAlgo Academy o descarga la aplicación directamente. [Descargar en Google Play](https://play.google.com/store/apps/details?id=com.DevAlgo.codealgoacademy)\n\nSea cual sea la forma de acceso, los usuarios encuentran su entorno de aprendizaje y continúan su progreso en los dispositivos compatibles.\n\nLa plataforma está pensada para responder a las necesidades de familias, docentes y escuelas."
+        },
+        {
+          "question": "¿Hay que renovar el equipo informático cada año?",
+          "answer": "El equipo informático es una inversión inicial destinada a facilitar la implantación de CodeAlgo en la escuela.\n\nLas condiciones de adquisición, propiedad, gestión, mantenimiento y renovación del equipo se acuerdan con cada escuela en el contrato.\n\nPor lo tanto, el equipo ya adquirido no se vuelve a facturar cada año.\n\nA partir del segundo año, la escuela renueva principalmente su licencia anual de CodeAlgo y los servicios asociados, sin volver a pagar el equipo que ya tiene."
+        },
+        {
+          "question": "¿Puede crecer la suscripción con el número de estudiantes?",
+          "answer": "Sí. CodeAlgo ofrece un plan escalable que permite a las escuelas empezar con una opción adaptada a su número de estudiantes y aumentar la capacidad a medida que crece el programa.\n\nAsí, las escuelas pueden incorporar progresivamente a más estudiantes y ampliar el uso de la plataforma según sus necesidades pedagógicas y su crecimiento.\n\nPara escuelas con muchos estudiantes o con necesidades específicas, se pueden preparar propuestas personalizadas según el número de estudiantes, el equipo necesario y los objetivos de implantación."
+        }
+      ]
+    }
+  }
 }
