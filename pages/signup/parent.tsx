@@ -18,8 +18,10 @@ import { checkEmail } from "utils/checkmail";
 import Link from "next/link";
 import { checkPolicy, unCheckPolicy } from "store/policySlice";
 import { ILocalStorageItems } from "types/interfaces/localstorage.interface";
+import { useTranslation } from "react-i18next";
 
 export default function Parent() {
+   const { t } = useTranslation("auth");
    const dispatch = useDispatch();
    const router = useRouter();
    const credentials = useSelector((state: RootState) => state?.user?.auth);
@@ -88,15 +90,15 @@ export default function Parent() {
                         required={true}
                      />
                      <label htmlFor="privacy" className="ml-2 inline-block cursor-pointer underline">
-                        <Link href={"/privacy-policy"}> I accept the terms and condition</Link>
+                        <Link href={"/privacy-policy"}>{t("signupPage.acceptTerms")}</Link>
                      </label>
                   </div>
                   <button className="mt-6 block  h-[2.5rem] w-full rounded-xl bg-mainRed text-center font-bold text-white" type="submit">
-                     Continue
+                     {t("signupPage.continue")}
                   </button>
                   {!isFirstStep && (
                      <button className="mt-4 block w-full text-center" type="button" onClick={back}>
-                        Back
+                        {t("signupPage.back")}
                      </button>
                   )}
                   {isFirstStep && <GoogleBtn />}
@@ -115,8 +117,8 @@ export default function Parent() {
                         <FiCheckCircle />
                      </span>
                      <p className="text-center text-[20px]">
-                        An email verification link has been sent to your email address <span className="font-[800]">{credentials?.email}</span>
-                        <span className="mt-2 block font-bold">Please check your email and verify before proceeding</span>
+                        {t("signupPage.emailSent")} <span className="font-[800]">{credentials?.email}</span>
+                        <span className="mt-2 block font-bold">{t("signupPage.checkEmail")}</span>
                      </p>
                   </div>
                   <button
@@ -130,7 +132,7 @@ export default function Parent() {
                         router.push("/login/parent?redirect=add-student");
                      }}
                   >
-                     Got it!
+                     {t("signupPage.gotIt")}
                   </button>
                </div>
             </div>

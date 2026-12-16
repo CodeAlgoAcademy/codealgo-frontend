@@ -791,5 +791,46 @@
         }
       ]
     }
-  }
+  },
+  "parentKit": {
+    "badge": "Ressources pour les parents",
+    "title": "Aidez votre enfant à développer les compétences de demain",
+    "body": "Recevez des activités de programmation pratiques, des conseils sur l'IA, des ressources d'apprentissage et des idées simples pour aider votre enfant à prendre confiance avec la technologie.",
+    "imageAlt": "Élèves apprenant la programmation en classe",
+    "formTitle": "Recevez des ressources gratuites pour les parents",
+    "formBody": "Rejoignez notre communauté de parents et recevez des ressources pratiques directement dans votre boîte mail.",
+    "emailLabel": "Adresse e-mail",
+    "emailPlaceholder": "Saisissez votre adresse e-mail",
+    "submit": "Recevoir les ressources gratuites",
+    "privacy": "Nous respectons votre vie privée. Désinscription possible à tout moment."
+  },
+  "parentHub": {
+    "heroTitle": "Ressources et guides pratiques pour les parents",
+    "heroBody": "Donner aux parents les outils et les connaissances pour aider leurs enfants à réussir dans la technologie.",
+    "videoFallback": "Votre navigateur ne prend pas en charge la vidéo.",
+    "quickStart": "Démarrage rapide",
+    "startTitle": "Lancez votre enfant en quelques minutes",
+    "startBody": "Quelques étapes simples pour commencer l'aventure de la programmation de votre enfant en toute confiance.",
+    "step1Title": "Créez un compte parent",
+    "step1Body": "Inscrivez-vous pour accéder au contrôle parental, au suivi des progrès et aux ressources d'accompagnement de votre enfant.",
+    "step2Title": "Créez le profil de votre enfant",
+    "step2Body": "Ajoutez le profil de votre enfant avec des réglages adaptés à son âge et choisissez un parcours qui correspond à ses centres d'intérêt.",
+    "step3Title": "Apprenez ensemble",
+    "step3Body": "Regardez votre enfant découvrir la programmation grâce à des leçons ludiques et interactives, et suivez ses progrès depuis votre tableau de bord.",
+    "whyTitle": "Pourquoi CodeAlgo est important pour votre enfant",
+    "whyBody": "CodeAlgo Academy offre un environnement sûr et stimulant où les enfants développent leur esprit critique, leur créativité et leur confiance en programmant concrètement.",
+    "ageTitle": "Un apprentissage adapté à l'âge",
+    "ageBody": "Un programme soigneusement conçu qui évolue avec les capacités et les intérêts de votre enfant.",
+    "safeTitle": "Un environnement d'apprentissage sûr",
+    "safeBody": "Un contrôle parental solide et des contenus surveillés garantissent une expérience en ligne sécurisée.",
+    "futureTitle": "Des compétences pour l'avenir",
+    "futureBody": "Développer la résolution de problèmes et la pensée informatique qui préparent les enfants au monde de demain.",
+    "resourcesTitle": "Des ressources pour accompagner votre enfant à la maison",
+    "resourcesBody": "Tout ce qu'il vous faut pour guider, encourager et célébrer le parcours de programmation de votre enfant.",
+    "faqTitle": "Vos questions fréquentes… et nos réponses !",
+    "faqBody": "Des réponses rapides pour accompagner en toute confiance l'apprentissage de la programmation de votre enfant."
+  },
+  "verifiedSuccess": "Votre compte a bien été vérifié",
+  "verifyBackToLogin": "Retour à la connexion",
+  "verifyLinkInvalid": "Oups ! Ce lien n'est plus valide : votre compte a déjà été vérifié."
 }

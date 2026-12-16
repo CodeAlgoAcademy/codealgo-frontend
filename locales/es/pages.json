@@ -791,5 +791,46 @@
         }
       ]
     }
-  }
+  },
+  "parentKit": {
+    "badge": "Recursos para padres",
+    "title": "Ayuda a tu hijo a desarrollar habilidades para el futuro",
+    "body": "Recibe actividades prácticas de programación, consejos sobre IA, recursos de aprendizaje e ideas sencillas para que tu hijo gane confianza con la tecnología.",
+    "imageAlt": "Estudiantes aprendiendo programación en clase",
+    "formTitle": "Recibe recursos gratis para padres",
+    "formBody": "Únete a nuestra comunidad de padres y recibe recursos prácticos directamente en tu correo.",
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "Escribe tu correo electrónico",
+    "submit": "Recibir recursos gratis",
+    "privacy": "Respetamos tu privacidad. Puedes darte de baja cuando quieras."
+  },
+  "parentHub": {
+    "heroTitle": "Recursos y guías prácticas para padres",
+    "heroBody": "Damos a los padres las herramientas y los conocimientos para ayudar a sus hijos a triunfar en la tecnología.",
+    "videoFallback": "Tu navegador no puede reproducir el video.",
+    "quickStart": "Inicio rápido",
+    "startTitle": "Haz que tu hijo empiece en minutos",
+    "startBody": "Pasos sencillos para comenzar con confianza la aventura de programación de tu hijo.",
+    "step1Title": "Crea una cuenta de padre",
+    "step1Body": "Regístrate para acceder a los controles parentales, el seguimiento del progreso y los recursos de apoyo para el aprendizaje de tu hijo.",
+    "step2Title": "Configura el perfil de tu hijo",
+    "step2Body": "Agrega el perfil de tu hijo con ajustes adecuados a su edad y elige una ruta de aprendizaje que coincida con sus intereses.",
+    "step3Title": "Aprendan juntos",
+    "step3Body": "Mira cómo tu hijo descubre la programación con lecciones divertidas e interactivas mientras sigues su progreso desde tu panel.",
+    "whyTitle": "Por qué CodeAlgo es importante para tu hijo",
+    "whyBody": "CodeAlgo Academy ofrece un entorno seguro y motivador donde los niños desarrollan pensamiento crítico, creatividad y confianza programando de forma práctica.",
+    "ageTitle": "Aprendizaje adecuado a su edad",
+    "ageBody": "Un plan de estudios cuidadosamente diseñado que crece con las habilidades e intereses de tu hijo.",
+    "safeTitle": "Un entorno de aprendizaje seguro",
+    "safeBody": "Controles parentales sólidos y contenido supervisado garantizan una experiencia en línea segura.",
+    "futureTitle": "Habilidades para el futuro",
+    "futureBody": "Desarrolla la resolución de problemas y el pensamiento computacional que preparan a los niños para el mundo del mañana.",
+    "resourcesTitle": "Recursos para apoyar a tu hijo en casa",
+    "resourcesBody": "Todo lo que necesitas para guiar, animar y celebrar el camino de tu hijo en la programación.",
+    "faqTitle": "Tus preguntas frecuentes… ¡respondidas!",
+    "faqBody": "Respuestas rápidas para apoyar con confianza la educación en programación de tu hijo."
+  },
+  "verifiedSuccess": "Tu cuenta se verificó correctamente",
+  "verifyBackToLogin": "Volver a iniciar sesión",
+  "verifyLinkInvalid": "¡Ups! Este enlace ya no es válido: tu cuenta ya fue verificada."
 }

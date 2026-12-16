@@ -56,17 +56,17 @@ const ParentsResources = () => {
           <div className="flex flex-col items-center gap-12 lg:flex-row">
             <div className="lg:w-1/2">
               <h1 className="mb-4 text-3xl font-black text-gray-900 md:text-5xl">
-                Parent resources and how-to guides
+                {t("parentHub.heroTitle")}
               </h1>
               <p className="text-lg text-gray-600">
-                Empowering parents with the tools and knowledge to help their children succeed in tech.
+                {t("parentHub.heroBody")}
               </p>
             </div>
             <div className="lg:w-1/2">
               <div className="relative overflow-hidden rounded-xl">
                 <video controls className="h-auto w-full rounded-3xl object-cover">
                   <source src="https://res.cloudinary.com/dg2vox5g0/video/upload/v1766998728/adparentsdashboard_qvnnju.mp4" type="video/mp4" />
-                  Your browser does not support the video.
+                  {t("parentHub.videoFallback")}
                 </video>
               </div>
             </div>
@@ -79,31 +79,31 @@ const ParentsResources = () => {
         <div>
           <div className="mb-12 text-center">
             <span className="mb-4 inline-block rounded-full bg-mainColor/10 px-4 py-2 text-xs font-semibold uppercase tracking-wide text-mainColor">
-              Quick Start
+              {t("parentHub.quickStart")}
             </span>
             <h2 className="mb-4 text-3xl font-bold text-gray-900 md:text-4xl">
-              Get your child started in minutes
+              {t("parentHub.startTitle")}
             </h2>
             <p className="mx-auto max-w-2xl text-lg text-gray-600">
-              Simple steps to begin your child's coding adventure with confidence and ease.
+              {t("parentHub.startBody")}
             </p>
           </div>
           <div className="mx-auto grid max-w-5xl gap-12 md:grid-cols-3">
             {[
               {
                 step: "01",
-                title: "Create Parent Account",
-                description: "Sign up to access parental controls, progress tracking, and support resources for your child's learning.",
+                title: t("parentHub.step1Title"),
+                description: t("parentHub.step1Body"),
               },
               {
                 step: "02",
-                title: "Set Up Child Profile",
-                description: "Add your child's profile with age-appropriate settings and choose a learning path that matches their interests.",
+                title: t("parentHub.step2Title"),
+                description: t("parentHub.step2Body"),
               },
               {
                 step: "03",
-                title: "Start Learning Together",
-                description: "Watch your child explore coding through fun, interactive lessons while you monitor their progress from your dashboard.",
+                title: t("parentHub.step3Title"),
+                description: t("parentHub.step3Body"),
               },
             ].map((item, index) => (
               <div key={index} className="group relative text-center">
@@ -128,33 +128,33 @@ const ParentsResources = () => {
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
             <h2 className="mb-4 text-3xl font-bold text-gray-900 md:text-4xl">
-              Why CodeAlgo Matters for Your Child
+              {t("parentHub.whyTitle")}
             </h2>
             <p className="mx-auto max-w-3xl text-lg text-gray-600">
-              CodeAlgo Academy provides a safe, engaging environment where children develop critical thinking skills, creativity, and confidence through hands-on coding experiences.
+              {t("parentHub.whyBody")}
             </p>
           </div>
 
           <div className="mx-auto grid max-w-5xl gap-8 md:grid-cols-3">
             <div className="info-card">
               <SpriteIcon name="check-circle" size={48} className="mx-auto mb-4 text-mainColor" />
-              <h3 className="mb-2 text-xl font-bold">Age-Appropriate Learning</h3>
+              <h3 className="mb-2 text-xl font-bold">{t("parentHub.ageTitle")}</h3>
               <p className="text-gray-600">
-                Carefully designed curriculum that grows with your child's abilities and interests.
+                {t("parentHub.ageBody")}
               </p>
             </div>
             <div className="info-card">
               <SpriteIcon name="check-circle" size={48} className="mx-auto mb-4 text-mainColor" />
-              <h3 className="mb-2 text-xl font-bold">Safe Learning Environment</h3>
+              <h3 className="mb-2 text-xl font-bold">{t("parentHub.safeTitle")}</h3>
               <p className="text-gray-600">
-                Robust parental controls and monitored content ensure a secure online experience.
+                {t("parentHub.safeBody")}
               </p>
             </div>
             <div className="info-card">
               <SpriteIcon name="check-circle" size={48} className="mx-auto mb-4 text-mainColor" />
-              <h3 className="mb-2 text-xl font-bold">Future-Ready Skills</h3>
+              <h3 className="mb-2 text-xl font-bold">{t("parentHub.futureTitle")}</h3>
               <p className="text-gray-600">
-                Build problem-solving abilities and computational thinking that prepare kids for tomorrow's world.
+                {t("parentHub.futureBody")}
               </p>
             </div>
           </div>
@@ -166,10 +166,10 @@ const ParentsResources = () => {
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
             <h2 className="mb-4 text-3xl font-bold text-gray-900 md:text-4xl">
-              Resources to support your child at home
+              {t("parentHub.resourcesTitle")}
             </h2>
             <p className="mx-auto max-w-xl text-lg text-gray-600">
-              Everything you need to guide, encourage, and celebrate your child's coding journey.
+              {t("parentHub.resourcesBody")}
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -197,10 +197,10 @@ const ParentsResources = () => {
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
             <h2 className="mb-4 text-3xl font-bold text-gray-900 md:text-5xl">
-              Your Frequently Asked Questions… Answered!
+              {t("parentHub.faqTitle")}
             </h2>
             <p className="mx-auto max-w-2xl text-lg text-gray-600">
-              Quick answers to help you support your child's coding education with confidence.
+              {t("parentHub.faqBody")}
             </p>
           </div>
           <div className="mx-auto max-w-3xl space-y-4">

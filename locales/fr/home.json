@@ -257,5 +257,10 @@
       "role": "Enseignante de 2e année",
       "achievement": "CodeAlgo offre des opportunités, du mentorat, des compétences de vie et des alternatives positives pour les jeunes."
     }
-  ]
+  ],
+  "parentsNotReady": "Pas encore prêt à vous inscrire ?",
+  "parentsNewsletterBody": "Recevez gratuitement des activités de programmation, des conseils sur l'IA et des ressources pratiques pour aider votre enfant à apprendre la technologie.",
+  "parentsResourcesButton": "Recevoir les ressources pour parents",
+  "parentsResourcesNote": "Ressources gratuites pour les parents. Désinscription à tout moment.",
+  "parentsEmailPlaceholder": "Adresse e-mail"
 }
