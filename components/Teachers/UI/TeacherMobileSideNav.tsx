@@ -1,4 +1,5 @@
 import React from "react";
+import { resetPostHog } from "utils/posthog";
 import { TbLayoutDashboard, TbClipboardText } from "react-icons/tb";
 import { FaUserGraduate } from "react-icons/fa";
 import { HiOutlineCalendar } from "react-icons/hi";
@@ -58,6 +59,7 @@ const TeacherMobileSideNav = ({ className }: { className?: string }) => {
    const logout = () => {
       localStorage.removeItem("token");
       localStorage.removeItem("token_timestamp");
+      resetPostHog();
       dispatch(resetAuthUser());
       router.push("/login");
    };

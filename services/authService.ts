@@ -9,6 +9,7 @@ import { ILoginReducerArg, IUser } from "types/interfaces";
 import { ILocalStorageItems } from "types/interfaces/localstorage.interface";
 import { referralHeaders } from "utils/referral";
 import { track } from "utils/siteTracker";
+import { resetPostHog } from "utils/posthog";
 
 // Same account type string getTokens stores, for analytics only.
 function roleOf(user: any): string {
@@ -473,6 +474,7 @@ export const resendEmail: any = createAsyncThunk("/auth/resend-email", async (em
 export const logout: any = createAsyncThunk("/auth/logout", async (_, thunkApi) => {
    localStorage.removeItem("token");
    localStorage.removeItem("token_timestamp");
+   resetPostHog();
    thunkApi.dispatch(resetAuthUser());
    window.location.href = "/login";
 });

@@ -1,4 +1,5 @@
 import React from "react";
+import { resetPostHog } from "utils/posthog";
 import NavButton from "./NavButton";
 import { GrOrganization } from "react-icons/gr";
 import { SlOrganization } from "react-icons/sl";
@@ -30,6 +31,7 @@ const ParentMobileSideNav = ({ className }: { className?: string }) => {
    const logout = () => {
       localStorage.removeItem("token");
       localStorage.removeItem("token_timestamp");
+      resetPostHog();
       dispatch(resetAuthUser());
       router.push("/login");
    };

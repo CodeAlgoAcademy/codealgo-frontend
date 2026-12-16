@@ -38,6 +38,7 @@
       "next": "^12.3.4",
       "pdf-lib": "^1.17.1",
       "postcss-loader": "^7.0.2",
+      "posthog-js": "^1.462.0",
       "qrcode": "^1.5.4",
       "react": "^18.2.0",
       "react-awesome-reveal": "^4.2.3",
