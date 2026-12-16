@@ -257,5 +257,10 @@
       "role": "2nd Grade Teacher",
       "achievement": "CodeAlgo provides opportunities, mentorship, life skills, and positive alternatives for young people."
     }
-  ]
+  ],
+  "parentsNotReady": "Not ready to sign up yet?",
+  "parentsNewsletterBody": "Get free coding activities, AI tips, and practical resources to help your child learn technology.",
+  "parentsResourcesButton": "Get Parent Resources",
+  "parentsResourcesNote": "Free resources for parents. Unsubscribe anytime.",
+  "parentsEmailPlaceholder": "Email address"
 }

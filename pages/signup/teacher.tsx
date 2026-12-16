@@ -15,8 +15,10 @@ import Form3 from "@/components/stepForm/general/Form3";
 import { checkEmail } from "utils/checkmail";
 import Link from "next/link";
 import { checkPolicy, unCheckPolicy } from "store/policySlice";
+import { useTranslation } from "react-i18next";
 
 export default function Teacher() {
+   const { t } = useTranslation("auth");
    const dispatch = useDispatch();
    const router = useRouter();
    const { email } = useSelector((state: RootState) => state.user.auth);
@@ -71,22 +73,22 @@ export default function Teacher() {
                      required={true}
                   />
                   <label htmlFor="privacy" className="ml-2 inline-block cursor-pointer underline">
-                     <Link href={"/privacy-policy"}> I accept the terms and condition</Link>
+                     <Link href={"/privacy-policy"}>{t("signupPage.acceptTerms")}</Link>
                   </label>
                </div>
                {!teacherSignUpStep && (
                   <button className="mt-6 block  h-[2.5rem] w-full rounded-xl bg-mainRed text-center font-bold text-white" type="submit">
-                     Continue
+                     {t("signupPage.continue")}
                   </button>
                )}
                {teacherSignUpStep && (
                   <button className="mt-6 block  h-[2.5rem] w-full rounded-xl bg-mainRed text-center font-bold text-white" type="submit">
-                     Sign up
+                     {t("signupPage.signUp")}
                   </button>
                )}
                {!isFirstStep && (
                   <button className="mt-4 block w-full text-center " type="button" onClick={back}>
-                     Back
+                     {t("signupPage.back")}
                   </button>
                )}
                {isFirstStep && <GoogleBtn />}

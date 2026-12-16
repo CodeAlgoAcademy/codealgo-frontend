@@ -791,5 +791,46 @@
         }
       ]
     }
-  }
+  },
+  "parentKit": {
+    "badge": "Parent Resources",
+    "title": "Help Your Child Build Skills for the Future",
+    "body": "Get practical coding activities, AI tips, learning resources, and simple ideas to help your child become more confident with technology.",
+    "imageAlt": "Students learning coding in class",
+    "formTitle": "Get free parent resources",
+    "formBody": "Join our parent community and receive practical resources directly in your inbox.",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "Enter your email address",
+    "submit": "Get Free Parent Resources",
+    "privacy": "We respect your privacy. Unsubscribe at any time."
+  },
+  "parentHub": {
+    "heroTitle": "Parent resources and how-to guides",
+    "heroBody": "Empowering parents with the tools and knowledge to help their children succeed in tech.",
+    "videoFallback": "Your browser does not support the video.",
+    "quickStart": "Quick Start",
+    "startTitle": "Get your child started in minutes",
+    "startBody": "Simple steps to begin your child's coding adventure with confidence and ease.",
+    "step1Title": "Create Parent Account",
+    "step1Body": "Sign up to access parental controls, progress tracking, and support resources for your child's learning.",
+    "step2Title": "Set Up Child Profile",
+    "step2Body": "Add your child's profile with age-appropriate settings and choose a learning path that matches their interests.",
+    "step3Title": "Start Learning Together",
+    "step3Body": "Watch your child explore coding through fun, interactive lessons while you monitor their progress from your dashboard.",
+    "whyTitle": "Why CodeAlgo Matters for Your Child",
+    "whyBody": "CodeAlgo Academy provides a safe, engaging environment where children develop critical thinking skills, creativity, and confidence through hands-on coding experiences.",
+    "ageTitle": "Age-Appropriate Learning",
+    "ageBody": "Carefully designed curriculum that grows with your child's abilities and interests.",
+    "safeTitle": "Safe Learning Environment",
+    "safeBody": "Robust parental controls and monitored content ensure a secure online experience.",
+    "futureTitle": "Future-Ready Skills",
+    "futureBody": "Build problem-solving abilities and computational thinking that prepare kids for tomorrow's world.",
+    "resourcesTitle": "Resources to support your child at home",
+    "resourcesBody": "Everything you need to guide, encourage, and celebrate your child's coding journey.",
+    "faqTitle": "Your Frequently Asked Questions… Answered!",
+    "faqBody": "Quick answers to help you support your child's coding education with confidence."
+  },
+  "verifiedSuccess": "Your account has been verified successfully",
+  "verifyBackToLogin": "Back to login",
+  "verifyLinkInvalid": "Oops! This link is no longer valid — your account has already been verified."
 }

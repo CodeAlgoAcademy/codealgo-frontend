@@ -30,12 +30,11 @@ const ParentsSection = () => {
                   {/* Newsletter */}
                   <div className="mt-8 max-w-lg border-t border-white/20 pt-6">
                      <p className="mb-2 font-workSans text-base font-semibold text-white">
-                        Not ready to sign up yet?
+                        {t("parentsNotReady")}
                      </p>
 
                      <p className="mb-4 font-workSans text-sm leading-relaxed text-white/70">
-                        Get free coding activities, AI tips, and practical
-                        resources to help your child learn technology.
+                        {t("parentsNewsletterBody")}
                      </p>
 
                      <form
@@ -47,8 +46,8 @@ const ParentsSection = () => {
                            type="email"
                            name="email_address"
                            required
-                           aria-label="Email Address"
-                           placeholder="Email address"
+                           aria-label={t("parentsEmailPlaceholder")}
+                           placeholder={t("parentsEmailPlaceholder")}
                            className="min-w-0 flex-1 rounded-xl border border-white/20 bg-white px-4 py-3 font-workSans text-sm text-black outline-none transition placeholder:text-gray-500 focus:border-mainRed"
                         />
 
@@ -56,12 +55,12 @@ const ParentsSection = () => {
                            type="submit"
                            className="whitespace-nowrap rounded-xl bg-mainOrange px-5 py-3 font-workSans text-sm font-semibold text-[#0F3D5C] transition hover:opacity-90"
                         >
-                           Get Parent Resources
+                           {t("parentsResourcesButton")}
                         </button>
                      </form>
 
                      <p className="mt-3 font-workSans text-xs text-white/50">
-                        Free resources for parents. Unsubscribe anytime.
+                        {t("parentsResourcesNote")}
                      </p>
                   </div>
                </div>
