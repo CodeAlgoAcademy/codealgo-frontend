@@ -7,8 +7,10 @@ import { AuthButton } from "@/components/UI/Button";
 import { useDispatch } from "react-redux";
 import { closePreloader, openPreloader } from "store/fetchSlice";
 import { errorResolver } from "utils/errorResolver";
+import { useTranslation } from "react-i18next";
 
 const ChangePassword = () => {
+   const { t } = useTranslation("auth");
    const [modalOpened, setModalOpened] = useState<boolean>(false);
    const [email, setEmail] = useState<string>("");
 
@@ -16,7 +18,7 @@ const ChangePassword = () => {
 
    const handleSubmit = async (e: ChangeEvent<HTMLFormElement>) => {
       e.preventDefault();
-      dispatch(openPreloader({ loadingText: "Please wait" }));
+      dispatch(openPreloader({ loadingText: t("passwordPage.pleaseWait") }));
       try {
          await http.post("/auth/password-reset/", {
             email,
@@ -35,8 +37,8 @@ const ChangePassword = () => {
          <AuthLayout>
             <>
                <div className="text-center">
-                  <h1 className="text-[26px] font-bold">Forgot Password</h1>
-                  <p className="text-gray-800">Enter your email address to reset your password</p>
+                  <h1 className="text-[26px] font-bold">{t("passwordPage.title")}</h1>
+                  <p className="text-gray-800">{t("passwordPage.enterEmail")}</p>
                </div>
                <form data-testid="form" className="mt-6 flex w-full flex-col gap-y-2" onSubmit={handleSubmit}>
                   <div className="w-full">
@@ -48,10 +50,10 @@ const ChangePassword = () => {
                         type="email"
                         required
                         className="auth-input"
-                        placeholder="Enter Your Email Address"
+                        placeholder={t("passwordPage.emailPlaceholder")}
                      />
                   </div>
-                  <AuthButton text="Reset Password" />
+                  <AuthButton text={t("passwordPage.resetButton")} />
                </form>
             </>
          </AuthLayout>
@@ -67,7 +69,7 @@ const ChangePassword = () => {
                         <i className="text-[22px] text-mainRed">
                            <FaPaperPlane />
                         </i>{" "}
-                        Password Reset
+                        {t("passwordPage.modalTitle")}
                      </span>
                      <span
                         className="cursor-pointer text-[22px] font-bold text-[darkred]"
@@ -79,7 +81,7 @@ const ChangePassword = () => {
                      </span>
                   </div>
                   <div className="mt-8 text-center text-[22px] font-bold">
-                     <h1>A password reset link has been sent to your email!</h1>
+                     <h1>{t("passwordPage.linkSent")}</h1>
                   </div>
                </div>
             </section>

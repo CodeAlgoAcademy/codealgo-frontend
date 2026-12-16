@@ -279,5 +279,10 @@
       "role": "Maestra de 2.º grado",
       "achievement": "CodeAlgo ofrece oportunidades, mentoría, habilidades para la vida y alternativas positivas para los jóvenes."
     }
-  ]
+  ],
+  "parentsNotReady": "¿Aún no estás listo para registrarte?",
+  "parentsNewsletterBody": "Recibe gratis actividades de programación, consejos sobre IA y recursos prácticos para ayudar a tu hijo a aprender tecnología.",
+  "parentsResourcesButton": "Recibir recursos para padres",
+  "parentsResourcesNote": "Recursos gratis para padres. Date de baja cuando quieras.",
+  "parentsEmailPlaceholder": "Correo electrónico"
 }

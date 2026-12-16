@@ -169,7 +169,7 @@ export default function LearnMore() {
     </div>
     <div className="md:w-1/2">
       <div className="bg-white p-6 rounded-lg shadow-md">
-        <h3 className="text-xl font-bold mb-4 text-center font-thabit">Typical Starting Salaries</h3>
+        <h3 className="text-xl font-bold mb-4 text-center font-thabit">{t("typicalStartingSalaries")}</h3>
         <div className="space-y-4">
           {salaryByRegion.map((region, index) => (
             <div key={index}>

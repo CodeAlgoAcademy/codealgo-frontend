@@ -8,8 +8,10 @@ import { FaArrowLeft } from "react-icons/fa";
 import { useDispatch } from "react-redux";
 import { closePreloader, openErrorModal, openPreloader } from "store/fetchSlice";
 import { errorResolver } from "utils/errorResolver";
+import { useTranslation } from "react-i18next";
 
 const ResetPassword = () => {
+   const { t } = useTranslation("auth");
    const dispatch = useDispatch();
    const router = useRouter();
    const [password, setPassword] = useState<string>("");
@@ -19,9 +21,9 @@ const ResetPassword = () => {
    const handleSubmit = async (e: ChangeEvent<HTMLFormElement>) => {
       e.preventDefault();
       if (password !== confirmPassword) {
-         dispatch(openErrorModal({ errorText: ["Passwords do not match"] }));
+         dispatch(openErrorModal({ errorText: [t("passwordPage.noMatch")] }));
       } else {
-         dispatch(openPreloader({ loadingText: "Changing Password" }));
+         dispatch(openPreloader({ loadingText: t("passwordPage.changing") }));
          try {
             await http.patch("/auth/password-reset/change/", {
                password: password,
@@ -41,8 +43,8 @@ const ResetPassword = () => {
          <AuthLayout>
             <>
                <div className="text-center">
-                  <h1 className="text-[26px] font-bold">Forgot Password</h1>
-                  <p className="text-gray-800">Enter your new password</p>
+                  <h1 className="text-[26px] font-bold">{t("passwordPage.title")}</h1>
+                  <p className="text-gray-800">{t("passwordPage.enterNew")}</p>
                </div>
                <form className="mt-6 flex w-full flex-col gap-y-4" onSubmit={handleSubmit}>
                   <div className="w-full">
@@ -55,7 +57,7 @@ const ResetPassword = () => {
                         type="password"
                         required
                         className="auth-input"
-                        placeholder="Enter Your New Password"
+                        placeholder={t("passwordPage.newPlaceholder")}
                      />
                   </div>
                   <div className="w-full">
@@ -68,13 +70,13 @@ const ResetPassword = () => {
                         type="password"
                         required
                         className="auth-input"
-                        placeholder="Confirm Your New Password"
+                        placeholder={t("passwordPage.confirmPlaceholder")}
                      />
                      {password !== "" && confirmPassword !== "" && password !== confirmPassword && (
-                        <p className="mt-2 text-[14px] text-red-600">Passwords do not match!</p>
+                        <p className="mt-2 text-[14px] text-red-600">{t("passwordPage.noMatch")}</p>
                      )}
                   </div>
-                  <AuthButton text="Reset Password" />
+                  <AuthButton text={t("passwordPage.resetButton")} />
                </form>
             </>
          </AuthLayout>
@@ -85,14 +87,14 @@ const ResetPassword = () => {
             >
                <div className={`relative z-20 mx-auto w-[90vw] max-w-[500px] rounded-md bg-white p-8 shadow-md`}>
                   <div className="text-center text-[22px] font-bold">
-                     <h1>Password reset was successful!</h1>
+                     <h1>{t("passwordPage.success")}</h1>
                   </div>
                   <Link href="/login">
                      <button className="mt-6 flex w-full items-center justify-center gap-x-4 rounded-md bg-mainRed py-3 font-bold text-white shadow-md">
                         <i>
                            <FaArrowLeft />
                         </i>
-                        Return to login
+                        {t("passwordPage.returnToLogin")}
                      </button>
                   </Link>
                </div>
