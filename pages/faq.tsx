@@ -2,7 +2,7 @@ import Banner from "@/components/home/new-home/banner";
 import Footer from "@/components/home/new-home/footer";
 import Navbar from "@/components/navbar/home/Navbar";
 import Image from "next/image";
-import React, { FC, useState } from "react";
+import React, { FC, useEffect, useState } from "react";
 import { BiMinus, BiPlus } from "react-icons/bi";
 import { cn } from "utils";
 import { useTranslation } from "react-i18next";
@@ -19,6 +19,13 @@ const FAQ = () => {
    // which describes the page every visitor gets.
    const region = useVisitorRegion();
    const regionalFaq = useRegionalFaq(region);
+   // The regional section only exists after load, so a link to it
+   // (/faq?region=afrique-francophone#afrique-francophone, from the footer)
+   // has nothing to jump to when the page opens. Scroll once it is there.
+   useEffect(() => {
+      if (!region || !regionalFaq || window.location.hash !== `#${region.slug}`) return;
+      document.getElementById(region.slug)?.scrollIntoView({ behavior: "smooth", block: "start" });
+   }, [region, regionalFaq]);
    const jsonLd = {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -70,7 +77,7 @@ const FAQ = () => {
             ))}
 
             {region && regionalFaq && (
-               <section id={region.slug} className="mx-auto mt-14 max-w-[700px] space-y-3 rounded-3xl border-2 border-mainColor/30 bg-mainColor/5 p-6">
+               <section id={region.slug} className="mx-auto mt-14 scroll-mt-28 max-w-[700px] space-y-3 rounded-3xl border-2 border-mainColor/30 bg-mainColor/5 p-6">
                   <h2 className="font-thabit text-[1.5rem] font-bold">{regionalFaq.title}</h2>
                   <p className="!mb-6 text-[.95rem] text-black/70">{regionalFaq.intro}</p>
                   {regionalFaq.items.map((item) => (
