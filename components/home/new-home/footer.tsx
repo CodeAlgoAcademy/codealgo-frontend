@@ -49,6 +49,12 @@ const Footer = () => {
                href: "/faq",
             },
             {
+               // Opens the FAQ with the French-speaking Africa questions shown
+               // (constants/regions.ts) and scrolls to them.
+               title: t("afriqueFrancophone"),
+               href: "/faq?region=afrique-francophone#afrique-francophone",
+            },
+            {
                title: t("gettingSetUp"),
                href: "/signup",
             },
