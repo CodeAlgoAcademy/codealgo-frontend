@@ -3,6 +3,10 @@
   "name": "codealgo-analytics",
   "main": "src/index.ts",
   "compatibility_date": "2026-08-01",
+  // The Engagement tab fetches prod-api.codealgoacademy.com, which is another
+  // Worker on this same zone. Without this flag Cloudflare refuses that fetch
+  // (error 1042) instead of sending it out like any other request.
+  "compatibility_flags": ["global_fetch_strictly_public"],
 
   // Off on purpose. Cloudflare Access protects admin.codealgoacademy.com, not
   // codealgo-analytics.<subdomain>.workers.dev. Leaving workers.dev on would be
