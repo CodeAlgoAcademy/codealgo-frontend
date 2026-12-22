@@ -8,7 +8,7 @@
   const TITLES = {
     overview: "Overview", realtime: "Live", acquisition: "Traffic sources", audience: "Audience", pages: "Pages",
     clicks: "Clicks", heatmaps: "Heatmaps", journeys: "Journeys", events: "Events", funnels: "Funnels",
-    retention: "Retention", visitors: "Visitors", performance: "Speed & errors",
+    retention: "Retention", visitors: "Visitors", performance: "Speed & errors", engagement: "Game engagement",
   };
 
   const $ = (sel, root) => (root || document).querySelector(sel);
@@ -868,6 +868,137 @@
       { key: "paths", label: "Pages", fmt: (v) => esc(String(v || "").split(",").slice(0, 3).join(", ")) },
       { key: "last_seen", label: "Last", fmt: ago },
     ], d.errors);
+  };
+
+
+  // Game side numbers come from the Django API (see /api/engagement in
+  // src/api.ts), which only takes whole day ranges. The header range is mapped
+  // onto the nearest one it has.
+  function engagementDays() {
+    switch (state.range) {
+      case "today": case "yesterday": return 1;
+      case "30d": return 30;
+      case "90d": case "365d": return 90;
+      case "custom": {
+        const [f, t] = window_();
+        const span = Math.max(1, Math.round((t - f) / DAY));
+        return [1, 7, 14, 30, 90].reduce((a, b) => (Math.abs(b - span) < Math.abs(a - span) ? b : a));
+      }
+      default: return 7;
+    }
+  }
+
+  VIEWS.engagement = async function (root) {
+    const days = engagementDays();
+    const res = await fetch(`/api/engagement?days=${days}`, { credentials: "same-origin" });
+    if (!res.ok) throw new Error(`engagement: ${res.status} ${await res.text()}`);
+    const d = await res.json();
+    const py = d.python, pp = d.python_prev, g = d.games, gp = d.games_prev, a = d.api, ap = d.api_prev;
+    const span = days === 1 ? "today" : `in the last ${days} days`;
+    const change = d.python_change.levels;
+    const verdict = change === null
+      ? "with nothing to compare against before that."
+      : change > 0 ? `up ${change}% on the ${days === 1 ? "day" : days + " days"} before.`
+      : change < 0 ? `down ${-change}% on the ${days === 1 ? "day" : days + " days"} before.`
+      : `the same as the ${days === 1 ? "day" : days + " days"} before.`;
+
+    root.innerHTML = `
+      <div class="card eg-hero" style="margin-bottom:14px">
+        <p class="eg-verdict">Students finished <b>${n(py.levels)}</b> Python levels ${span}, ${verdict}</p>
+        <p class="muted small">${n(py.students)} students played line coding, ${n(pp.students)} the period before. Counts every finished level including replays, as the game reports them.${days !== {"today":1,"yesterday":1,"7d":7,"30d":30,"90d":90}[state.range] && state.range !== "custom" ? ` Game numbers only go in 1, 7, 14, 30 or 90 day steps, so this shows ${days} days.` : ""}</p>
+      </div>
+      <div class="kpis" id="eg-py"></div>
+      <div class="card" style="margin-bottom:14px"><h3><span>Python levels finished per day</span></h3><div class="chart-box"><canvas id="eg-c"></canvas></div></div>
+      <div class="kpis" id="eg-game"></div>
+      <div class="grid g2" style="margin-bottom:14px">
+        ${card("Top Python students", `<div id="eg-stu"></div>`, csvBtn("eg-stu"))}
+        ${card("Most played Python levels", `<div id="eg-lv"></div>`, csvBtn("eg-lv"))}
+      </div>
+      <div class="kpis" id="eg-api"></div>
+      <div class="card" style="margin-bottom:14px"><h3><span>Active players and API requests per day</span></h3><div class="chart-box"><canvas id="eg-a"></canvas></div></div>
+      <div class="grid g2" style="margin-bottom:14px">
+        ${card("Most active users", `<div id="eg-users"></div>`, csvBtn("eg-users"))}
+        ${card("Busiest API endpoints", `<div id="eg-ep"></div>`, csvBtn("eg-ep"))}
+      </div>
+      ${card("Day by day", `<div id="eg-daily"></div>`, csvBtn("eg-daily"))}
+      <p class="hint">Python levels and minutes come from the results the game sends when a line coding level ends. Block levels only keep the latest pass per level, so replays there are not counted. Active players and API numbers come from the API request log, which keeps ${d.retention_days} days. Updated ${when(Date.parse(d.generated_at))}, cached ${d.cache_seconds}s. Days are ${esc(d.time_zone)}.</p>`;
+    wireCsv(root);
+
+    const kpi = (l, v, dl, cls) => `<div class="kpi ${cls || ""}"><div class="label">${l}</div><div class="value">${v}</div><div class="delta">${dl}</div></div>`;
+    const passRate = py.runs ? py.runs_passed / py.runs : null;
+    const prevPass = pp.runs ? pp.runs_passed / pp.runs : null;
+    $("#eg-py", root).innerHTML = [
+      kpi("Python levels finished", n(py.levels), delta(py.levels, pp.levels), "hero"),
+      kpi("Students coding Python", n(py.students), delta(py.students, pp.students)),
+      kpi("Minutes in line coding", n(py.minutes), delta(py.minutes, pp.minutes)),
+      kpi("Code runs", n(py.runs), delta(py.runs, pp.runs)),
+      kpi("Runs that passed", pct(passRate, 0), delta(passRate, prevPass)),
+      kpi("Hints used", n(py.hints), delta(py.hints, pp.hints)),
+    ].join("");
+    $("#eg-game", root).innerHTML = [
+      kpi(`<span class="live-dot"></span>In the game now`, n(d.live_now), "last 5 minutes"),
+      kpi("Active last 24h", n(d.dau), "signed in players"),
+      kpi("Active last 7 days", n(d.wau), ""),
+      kpi("Active last 30 days", n(d.mau), ""),
+      kpi("Block levels finished", n(g.block), delta(g.block, gp.block)),
+      kpi("Quests completed", n(g.quests), delta(g.quests, gp.quests)),
+      kpi("Math Quest players", n(g.math_students), delta(g.math_students, gp.math_students)),
+    ].join("");
+    $("#eg-api", root).innerHTML = [
+      kpi("API requests", n(a.requests), ap ? delta(a.requests, ap.requests) : "no earlier log"),
+      kpi("Signed in users calling the API", n(a.users), ap ? delta(a.users, ap.users) : "no earlier log"),
+      kpi("Server errors", `${dec(a.error_rate, 2)}%`, `${n(a.errors)} requests`),
+      kpi("Average response", `${n(a.avg_ms)} ms`, ap ? delta(a.avg_ms, ap.avg_ms, true) : ""),
+    ].join("");
+
+    const labels = d.daily.map((r) => new Date(r.date + "T12:00:00").toLocaleDateString([], { month: "short", day: "numeric" }));
+    barChart($("#eg-c", root), labels, d.daily.map((r) => r.python));
+    lineChart($("#eg-a", root), labels, [
+      { label: "Active players", data: d.daily.map((r) => r.active), yAxisID: "y" },
+      { label: "API requests", data: d.daily.map((r) => r.requests), yAxisID: "y1", color: "#412281", fill: false },
+    ], {
+      scales: {
+        y: { beginAtZero: true, ticks: { precision: 0 }, position: "left" },
+        y1: { beginAtZero: true, ticks: { precision: 0 }, position: "right", grid: { display: false } },
+        x: { grid: { display: false }, ticks: { maxTicksLimit: 12 } },
+      },
+    });
+
+    const flat = (rows) => rows.map((r) => Object.assign({}, r, { username: r.user.username, user_id: r.user.id, role: r.user.role || r.role }));
+    table($("#eg-stu", root), [
+      { key: "username", label: "Student", bar: "levels" },
+      { key: "levels", label: "Levels", num: true, fmt: n },
+      { key: "minutes", label: "Minutes", num: true, fmt: n },
+      { key: "attempts", label: "Attempts", num: true, fmt: n },
+    ], flat(d.top_python_students));
+    table($("#eg-lv", root), [
+      { key: "level_name", label: "Level", bar: "plays", fmt: (v, r) => `${esc(v || r.unit_level || "unnamed")}${v && r.unit_level ? ` <span class="muted">${esc(r.unit_level)}</span>` : ""}` },
+      { key: "plays", label: "Plays", num: true, fmt: n },
+      { key: "students", label: "Students", num: true, fmt: n },
+      { key: "avg_minutes", label: "Avg time", num: true, fmt: (v) => dec(v, 1) + " min" },
+      { key: "avg_attempts", label: "Avg attempts", num: true, fmt: (v) => dec(v, 1) },
+    ], d.top_python_levels);
+    table($("#eg-users", root), [
+      { key: "username", label: "User", bar: "requests" },
+      { key: "role", label: "Role" },
+      { key: "requests", label: "Requests", num: true, fmt: n },
+      { key: "errors", label: "5xx", num: true, fmt: (v) => (v ? `<span class="pill poor">${n(v)}</span>` : "0") },
+    ], flat(d.top_api_users));
+    table($("#eg-ep", root), [
+      { key: "path", label: "Endpoint", bar: "n", fmt: (v, r) => `<span class="mono">${esc(r.method)} ${esc(v)}</span>` },
+      { key: "n", label: "Requests", num: true, fmt: n },
+      { key: "avg_ms", label: "Avg ms", num: true, fmt: n },
+      { key: "errors", label: "5xx", num: true, fmt: (v) => (v ? `<span class="pill poor">${n(v)}</span>` : "0") },
+    ], d.top_endpoints);
+    table($("#eg-daily", root), [
+      { key: "date", label: "Day", fmt: (v) => new Date(v + "T12:00:00").toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" }) },
+      { key: "python", label: "Python levels", num: true, fmt: n },
+      { key: "runs", label: "Code runs", num: true, fmt: n },
+      { key: "block", label: "Block levels", num: true, fmt: n },
+      { key: "quests", label: "Quests", num: true, fmt: n },
+      { key: "active", label: "Active players", num: true, fmt: n },
+      { key: "requests", label: "API requests", num: true, fmt: n },
+    ], [...d.daily].reverse(), { long: true });
   };
 
   // ----------------------------------------------------------------- shell

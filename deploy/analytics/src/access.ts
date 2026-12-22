@@ -59,7 +59,7 @@ async function loadKeys(team: string, force = false): Promise<Map<string, Crypto
    return keys;
 }
 
-function readToken(request: Request): string {
+export function readToken(request: Request): string {
    const header = request.headers.get("Cf-Access-Jwt-Assertion");
    if (header) return header;
    const cookie = request.headers.get("Cookie") || "";
