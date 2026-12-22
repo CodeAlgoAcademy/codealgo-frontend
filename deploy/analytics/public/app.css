@@ -240,3 +240,8 @@ code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-
 .kpi.hero .up, .kpi.hero .down, .kpi.hero .flat { color: #fff; }
 .card td.key { max-width: 240px; }
 .card th, .card td { padding: 8px 8px; }
+
+/* Game engagement */
+.eg-hero { border-left: 6px solid #f2c230; }
+.eg-verdict { font-size: 22px; line-height: 1.3; font-weight: 600; color: var(--ink); margin: 0 0 6px; max-width: 60ch; }
+.eg-verdict b { color: var(--blue); }

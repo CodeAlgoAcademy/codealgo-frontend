@@ -1,3 +1,6 @@
 # Local dev only. Copy to .dev.vars. Skips the Access check for requests from
 # 127.0.0.1 so the dashboard opens at http://localhost:8787 without a login.
 DEV_NO_AUTH=1
+# Game engagement tab against a local Django: its EDGE_CRON_SECRET here, and
+# ENGAGEMENT_API=http://127.0.0.1:8000
+# DEV_EDGE_SECRET=

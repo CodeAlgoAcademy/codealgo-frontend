@@ -63,6 +63,9 @@
     // Raw events older than this are deleted nightly. Sessions and visitors
     // are kept, so traffic and retention history survive the prune, only the
     // click by click detail goes.
-    "RETENTION_DAYS": "395"
+    "RETENTION_DAYS": "395",
+    // Django API the Engagement tab reads game numbers from. The viewer's
+    // Access token is forwarded and checked there.
+    "ENGAGEMENT_API": "https://prod-api.codealgoacademy.com"
   }
 }
