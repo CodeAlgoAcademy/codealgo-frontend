@@ -22,27 +22,9 @@ class MyDocument extends Document {
                {/* gtag.js is loaded on every page (see <Script> below). */}
                <link rel="preconnect" href="https://www.googletagmanager.com" />
 
-               {/* <!-- Facebook Meta Tags --> */}
-               <meta property="og:url" content="https://www.codealgoacademy.com" />
-               <meta property="og:type" content="website" />
-               <meta property="og:title" content="CodeAlgo Academy" />
-               <meta
-                  property="og:description"
-                  content="3D games from CodeAlgo academy will bring students to computer sciences where they can teach themselves as they play."
-               />
-               <meta property="og:image" content="https://res.cloudinary.com/denettr1i/image/upload/v1742451547/codealgo.png" />
-               <meta property="og:image:alt" content="CodeAlgo Home Page" />
-
-               {/* <!-- Twitter Meta Tags --> */}
-               <meta name="twitter:card" content="summary_large_image" />
-               <meta property="twitter:domain" content="codealgoacademy.com" />
-               <meta property="twitter:url" content="https://www.codealgoacademy.com" />
-               <meta name="twitter:title" content="CodeAlgo Academy" />
-               <meta
-                  name="twitter:description"
-                  content="3D games from CodeAlgo academy will bring students to computer sciences where they can teach themselves as they play."
-               />
-               <meta name="twitter:image" content="https://res.cloudinary.com/denettr1i/image/upload/v1742451547/codealgo.png" />
+               {/* Share preview tags (og:, twitter:) live in _app.tsx with a
+                   key each, so a page can replace them. Tags here cannot be
+                   overridden and would be sent twice. */}
             </Head>
             <body>
                <Main />

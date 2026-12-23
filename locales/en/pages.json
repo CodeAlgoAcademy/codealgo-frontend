@@ -832,5 +832,41 @@
   },
   "verifiedSuccess": "Your account has been verified successfully",
   "verifyBackToLogin": "Back to login",
-  "verifyLinkInvalid": "Oops! This link is no longer valid — your account has already been verified."
+  "verifyLinkInvalid": "Oops! This link is no longer valid — your account has already been verified.",
+  "challenge": {
+    "pageTitle": "Free 7-Minute Challenge | CodeAlgo Academy",
+    "metaTitleScore": "I scored {{score}}/100 on the CodeAlgo 7-minute challenge. Can you beat me?",
+    "metaTitleInvite": "Can you solve what kids solve? Take the free 7-minute CodeAlgo challenge",
+    "metaDescription": "Patterns, logic and math puzzles from the games kids play on CodeAlgo. Free, about 7 minutes, no sign-up.",
+    "badge": "Free 7-minute challenge",
+    "tiers": {
+      "genius": "Genius Level",
+      "master": "Master Solver",
+      "sharp": "Sharp Thinker",
+      "rising": "Rising Star"
+    },
+    "scoreIntro": "Your friend scored",
+    "scoreOutOf": "out of 100",
+    "scoreHeadline": "Can you beat their score?",
+    "inviteHeadline": "Can you solve what kids solve?",
+    "inviteBody": "Kids on CodeAlgo solve puzzles like these every day. Take the same 7-minute challenge and see how you compare.",
+    "play": "Take the challenge",
+    "parentCta": "Create a parent account",
+    "playNote": "Free · About 7 minutes · No sign-up needed",
+    "testsTitle": "What the challenge tests",
+    "tests": [
+      {
+        "title": "Pattern recognition",
+        "body": "Spot the rule and work out what comes next."
+      },
+      {
+        "title": "Logical thinking",
+        "body": "Follow the steps, find the mistake and pick the right path."
+      },
+      {
+        "title": "Math and coding puzzles",
+        "body": "Real questions from the block coding, math and AI games kids play on CodeAlgo."
+      }
+    ]
+  }
 }

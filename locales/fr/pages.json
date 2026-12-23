@@ -832,5 +832,41 @@
   },
   "verifiedSuccess": "Votre compte a bien été vérifié",
   "verifyBackToLogin": "Retour à la connexion",
-  "verifyLinkInvalid": "Oups ! Ce lien n'est plus valide : votre compte a déjà été vérifié."
+  "verifyLinkInvalid": "Oups ! Ce lien n'est plus valide : votre compte a déjà été vérifié.",
+  "challenge": {
+    "pageTitle": "Défi gratuit de 7 minutes | CodeAlgo Academy",
+    "metaTitleScore": "J'ai obtenu {{score}}/100 au défi CodeAlgo de 7 minutes. Pouvez-vous faire mieux ?",
+    "metaTitleInvite": "Résoudrez-vous ce que les enfants résolvent ? Relevez le défi gratuit CodeAlgo de 7 minutes",
+    "metaDescription": "Des énigmes de logique, de suites et de maths tirées des jeux CodeAlgo. Gratuit, environ 7 minutes, sans inscription.",
+    "badge": "Défi gratuit de 7 minutes",
+    "tiers": {
+      "genius": "Niveau génie",
+      "master": "As de la logique",
+      "sharp": "Esprit vif",
+      "rising": "Étoile montante"
+    },
+    "scoreIntro": "Votre ami a obtenu",
+    "scoreOutOf": "sur 100",
+    "scoreHeadline": "Pouvez-vous battre son score ?",
+    "inviteHeadline": "Résoudrez-vous ce que les enfants résolvent ?",
+    "inviteBody": "Sur CodeAlgo, les enfants résolvent ce genre d'énigmes tous les jours. Relevez le même défi de 7 minutes et comparez vos résultats.",
+    "play": "Relever le défi",
+    "parentCta": "Créer un compte parent",
+    "playNote": "Gratuit · Environ 7 minutes · Sans inscription",
+    "testsTitle": "Ce que le défi évalue",
+    "tests": [
+      {
+        "title": "Reconnaissance de motifs",
+        "body": "Trouvez la règle et devinez ce qui vient ensuite."
+      },
+      {
+        "title": "Raisonnement logique",
+        "body": "Suivez les étapes, repérez l'erreur et choisissez le bon chemin."
+      },
+      {
+        "title": "Énigmes de maths et de code",
+        "body": "De vraies questions tirées des jeux de programmation par blocs, de maths et d'IA de CodeAlgo."
+      }
+    ]
+  }
 }
