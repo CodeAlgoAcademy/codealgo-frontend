@@ -832,5 +832,41 @@
   },
   "verifiedSuccess": "Tu cuenta se verificó correctamente",
   "verifyBackToLogin": "Volver a iniciar sesión",
-  "verifyLinkInvalid": "¡Ups! Este enlace ya no es válido: tu cuenta ya fue verificada."
+  "verifyLinkInvalid": "¡Ups! Este enlace ya no es válido: tu cuenta ya fue verificada.",
+  "challenge": {
+    "pageTitle": "Desafío gratis de 7 minutos | CodeAlgo Academy",
+    "metaTitleScore": "Saqué {{score}}/100 en el desafío de 7 minutos de CodeAlgo. ¿Puedes superarme?",
+    "metaTitleInvite": "¿Puedes resolver lo que resuelven los niños? Haz el desafío gratis de 7 minutos de CodeAlgo",
+    "metaDescription": "Acertijos de patrones, lógica y matemáticas de los juegos de CodeAlgo. Gratis, unos 7 minutos, sin registrarte.",
+    "badge": "Desafío gratis de 7 minutos",
+    "tiers": {
+      "genius": "Nivel genio",
+      "master": "Maestro de la lógica",
+      "sharp": "Mente aguda",
+      "rising": "Estrella en ascenso"
+    },
+    "scoreIntro": "Tu amigo sacó",
+    "scoreOutOf": "de 100",
+    "scoreHeadline": "¿Puedes superar su puntaje?",
+    "inviteHeadline": "¿Puedes resolver lo que resuelven los niños?",
+    "inviteBody": "En CodeAlgo, los niños resuelven acertijos como estos todos los días. Haz el mismo desafío de 7 minutos y compara tus resultados.",
+    "play": "Hacer el desafío",
+    "parentCta": "Crear una cuenta de padre",
+    "playNote": "Gratis · Unos 7 minutos · Sin registrarte",
+    "testsTitle": "Qué evalúa el desafío",
+    "tests": [
+      {
+        "title": "Reconocer patrones",
+        "body": "Descubre la regla y adivina lo que sigue."
+      },
+      {
+        "title": "Pensamiento lógico",
+        "body": "Sigue los pasos, encuentra el error y elige el camino correcto."
+      },
+      {
+        "title": "Acertijos de matemáticas y código",
+        "body": "Preguntas reales de los juegos de programación por bloques, matemáticas e IA de CodeAlgo."
+      }
+    ]
+  }
 }

@@ -34,10 +34,17 @@ function MyApp({ Component, pageProps }: AppProps) {
 
    useEffect(() => {
       const detected = detectLanguage();
-      if (detected !== i18n.language) {
-         i18n.changeLanguage(detected);
-      }
+      // On the next tick, not inside this effect: an update started while
+      // React is still finishing the first render can sit unapplied until
+      // something else re-renders. Static pages got that re-render from the
+      // router; server-rendered ones (/challenge) stayed in English.
+      const id = window.setTimeout(() => {
+         if (detected !== i18n.language) {
+            i18n.changeLanguage(detected);
+         }
+      }, 0);
       loadTranslations(detected);
+      return () => window.clearTimeout(id);
    }, []);
 
    useEffect(() => {
@@ -107,6 +114,20 @@ function MyApp({ Component, pageProps }: AppProps) {
                <title>CodeAlgo Academy | Online Coding Classes for Kids</title>
                <meta name="viewport" content="width=device-width, initial-scale=1" />
                <meta name="description" content="CodeAlgo Academy teaches kids in grades K-8 coding, math, and AI literacy through 3D games. Start a 3-day free trial, no credit card required." />
+               {/* Default share preview (WhatsApp, Facebook, X...). A page can
+                   replace any of these with a tag that has the same key. */}
+               <meta key="og:type" property="og:type" content="website" />
+               <meta key="og:url" property="og:url" content={pageUrl || SITE_URL} />
+               <meta key="og:title" property="og:title" content="CodeAlgo Academy" />
+               <meta key="og:description" property="og:description" content="3D games from CodeAlgo academy will bring students to computer sciences where they can teach themselves as they play." />
+               <meta key="og:image" property="og:image" content="https://res.cloudinary.com/denettr1i/image/upload/v1742451547/codealgo.png" />
+               <meta key="og:image:alt" property="og:image:alt" content="CodeAlgo Home Page" />
+               <meta key="twitter:card" name="twitter:card" content="summary_large_image" />
+               <meta key="twitter:domain" property="twitter:domain" content="codealgoacademy.com" />
+               <meta key="twitter:url" property="twitter:url" content={pageUrl || SITE_URL} />
+               <meta key="twitter:title" name="twitter:title" content="CodeAlgo Academy" />
+               <meta key="twitter:description" name="twitter:description" content="3D games from CodeAlgo academy will bring students to computer sciences where they can teach themselves as they play." />
+               <meta key="twitter:image" name="twitter:image" content="https://res.cloudinary.com/denettr1i/image/upload/v1742451547/codealgo.png" />
                {pageUrl && <link key="hreflang-en" rel="alternate" hrefLang="en" href={pageUrl} />}
                {pageUrl && <link key="hreflang-default" rel="alternate" hrefLang="x-default" href={pageUrl} />}
                {/* 20 thin press pages. Kept for people who follow a link, out of the index. */}

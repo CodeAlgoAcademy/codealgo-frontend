@@ -150,6 +150,10 @@ export function detectLanguage(): string {
    if (typeof window === "undefined") return "en";
    const stored = supported(window.localStorage.getItem("i18nextLng"));
    if (stored) return stored;
+   // A shared link can carry the sender's language (?lang=fr, e.g. the
+   // challenge share links). Only used until the visitor picks one.
+   const fromLink = supported(new URLSearchParams(window.location.search).get("lang"));
+   if (fromLink) return fromLink;
    return supported(window.navigator?.language) || "en";
 }
 
