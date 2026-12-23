@@ -1,5 +1,5 @@
 import type { Env } from "./env";
-import type { AccessIdentity } from "./access";
+import { isLocalDev, readToken, type AccessIdentity } from "./access";
 
 /**
  * Read side for the dashboard. Every endpoint takes the same query string:
@@ -738,6 +738,37 @@ async function realtime(env: Env) {
    return { active: active.n || 0, perMinute, feed, pagesNow, sourcesNow, now };
 }
 
+// ------------------------------------------------------------- engagement
+
+/**
+ * Game engagement lives in the Django database, not D1, so this passes the
+ * viewer's Access token to the API and hands back what it says. Django checks
+ * the token itself (codealgo/access_jwt.py in the backend repo), so the API
+ * never trusts this Worker on its word.
+ */
+async function engagement(request: Request, env: Env, url: URL): Promise<Response> {
+   if (!env.ENGAGEMENT_API) return json({ error: "ENGAGEMENT_API is not set on the Worker" }, 500);
+   const token = readToken(request);
+   const headers: Record<string, string> = { Accept: "application/json" };
+   if (token) headers["X-Access-Jwt"] = token;
+   // wrangler dev has no Access in front of it, so there is no token. Point
+   // ENGAGEMENT_API at a local Django and set DEV_EDGE_SECRET to its
+   // EDGE_CRON_SECRET in .dev.vars instead.
+   else if (isLocalDev(request, env) && env.DEV_EDGE_SECRET) headers["X-Edge-Cron-Secret"] = env.DEV_EDGE_SECRET;
+   else return json({ error: "no Access token on this request" }, 403);
+   const up = new URL("/__edge/engagement", env.ENGAGEMENT_API);
+   for (const k of ["days", "fresh"]) {
+      const v = url.searchParams.get(k);
+      if (v) up.searchParams.set(k, v);
+   }
+   const res = await fetch(up.toString(), { headers });
+   const body = await res.text();
+   return new Response(body, {
+      status: res.status,
+      headers: { "Content-Type": res.headers.get("Content-Type") || "application/json", "Cache-Control": "no-store" },
+   });
+}
+
 // ------------------------------------------------------------------ router
 
 function json(data: unknown, status = 200): Response {
@@ -781,6 +812,8 @@ export async function handleApi(request: Request, env: Env, who: AccessIdentity)
                return json(await visitor(env, q));
             case "realtime":
                return json(await realtime(env));
+            case "engagement":
+               return await engagement(request, env, url);
             case "funnels":
                return json({ rows: await all(env, `SELECT id, name, steps, created_by FROM funnels ORDER BY name`, []) });
             case "annotations":

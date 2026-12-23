@@ -7,5 +7,7 @@ export interface Env {
    ACCESS_TEAM_DOMAIN: string;
    ACCESS_AUD: string;
    RETENTION_DAYS: string;
+   ENGAGEMENT_API: string;
    DEV_NO_AUTH?: string;
+   DEV_EDGE_SECRET?: string;
 }
